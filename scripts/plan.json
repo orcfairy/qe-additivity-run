@@ -1,0 +1,8 @@
+{
+  "_note": "冒烟验证集（方法层，无氢）：H2 参考分子 + V 体相两个 k/ecut 检查点。目的只有一个：证明 Actions 里能编译/装载 QE、读到赝势、跑出能量并回传 artifact。",
+  "tasks": [
+    { "tag": "h2_ref_e50", "element": "H", "kind": "h2", "calc": "scf", "ecut": 50, "k": [1, 1, 1] },
+    { "tag": "V_bulk_k4",  "element": "V", "n": 1, "calc": "scf", "ecut": 50, "k": [4, 4, 4] },
+    { "tag": "V_bulk_e60", "element": "V", "n": 1, "calc": "scf", "ecut": 60, "k": [6, 6, 6] }
+  ]
+}

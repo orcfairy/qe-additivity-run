@@ -1,0 +1,7 @@
+RESULTS/
+calc/
+*.out
+tmp/
+engine.log
+scripts/state.json
+pp/*.UPF

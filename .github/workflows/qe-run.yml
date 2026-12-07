@@ -1,0 +1,65 @@
+name: qe-run
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: "wall clock budget (min)"
+        default: "330"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "pp/**"
+      - ".github/workflows/qe-run.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: qe-l0
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: setup QE (conda-forge)
+        uses: mamba-org/setup-micromamba@v2
+        with:
+          environment-name: qe
+          create-args: >-
+            -c conda-forge
+            qe=7.2
+          cache-environment: true
+          cache-downloads: true
+
+      - name: verify pw.x
+        run: |
+          which pw.x
+          pw.x -h 2>&1 | head -3 || true
+          python3 -V
+
+      - name: fetch pseudopotentials (md5 pinned)
+        run: bash scripts/get_pp.sh
+
+      - name: run task queue
+        env:
+          OMP_NUM_THREADS: "2"
+          MAX_MINUTES: ${{ inputs.max_minutes || '330' }}
+        run: python3 scripts/engine.py
+
+      - name: collect outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: results-${{ github.run_number }}
+          path: |
+            RESULTS/
+            scripts/state.json
+            engine.log
+          retention-days: 30
+          if-no-files-found: warn

@@ -1,0 +1,264 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""paper6 L0 计算引擎（GitHub Actions 版）
+顺序执行 scripts/plan.json 中的任务，一个算完自动接下一个；
+scripts/state.json 记录进度，重启不重算；结果写 RESULTS/energies.csv。
+预算由环境变量 MAX_MINUTES 控制（默认 330），超预算前不再起新任务。
+"""
+import json, os, re, shutil, subprocess, sys, time, datetime
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+BASE = os.path.dirname(ROOT)
+CFG = json.load(open(os.path.join(ROOT, "config.json")))
+PLAN = json.load(open(os.path.join(ROOT, "plan.json")))
+STATE_PATH = os.path.join(ROOT, "state.json")
+RESULTS = os.path.join(BASE, "RESULTS")
+CALC = os.path.join(BASE, "calc")
+LOG = os.path.join(BASE, "engine.log")
+os.makedirs(RESULTS, exist_ok=True)
+os.makedirs(CALC, exist_ok=True)
+
+PW_BIN = os.environ.get("PW_BIN") or CFG.get("pw_bin") or shutil.which("pw.x")
+PSEUDO_DIR = CFG.get("pseudo_dir") or os.path.join(BASE, "pp")
+LIBDIR = CFG.get("libdir") or ""
+if not os.path.isabs(PSEUDO_DIR):
+    PSEUDO_DIR = os.path.abspath(os.path.join(BASE, PSEUDO_DIR))
+
+
+def log(msg):
+    ts = datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+    line = f"[{ts}] {msg}"
+    print(line, flush=True)
+    with open(LOG, "a") as f:
+        f.write(line + "\n")
+
+
+def load_state():
+    if os.path.exists(STATE_PATH):
+        return json.load(open(STATE_PATH))
+    return {"done": {}, "failed": {}, "chunks": {}, "started_at": datetime.datetime.now().isoformat()}
+
+
+def save_state(st):
+    tmp = STATE_PATH + ".tmp"
+    with open(tmp, "w") as f:
+        json.dump(st, f, indent=2, ensure_ascii=False)
+    os.replace(tmp, STATE_PATH)
+
+
+def bcc_supercell(a, n):
+    A = a * n
+    cell = [[A, 0, 0], [0, A, 0], [0, 0, A]]
+    pos = []
+    for i in range(n):
+        for j in range(n):
+            for k in range(n):
+                pos.append((i / n, j / n, k / n))
+                pos.append(((i + 0.5) / n, (j + 0.5) / n, (k + 0.5) / n))
+    return cell, pos
+
+
+def interstitial(kind):
+    if kind == "O":
+        return (0.5, 0.5, 0.25)
+    if kind == "T":
+        return (0.25, 0.25, 0.25)
+    raise ValueError(kind)
+
+
+def est_mem_gb(nat, ecut, nks):
+    v_bohr = 14.0 * nat * 6.748
+    npw = v_bohr * (ecut ** 1.5) / (6 * 3.14159 ** 2)
+    nband = int(nat * 7) + 10
+    wfc = npw * nband * 16 / 1e9
+    grids = 4 * npw * 16 / 1e9
+    return wfc * nks * 2.2 + grids
+
+
+def make_input(task, restart=False):
+    el = task["element"]
+    ecut = task["ecut"]
+    ecutrho = ecut * CFG["dual"]
+    if task.get("kind") == "h2":
+        cell = [[15, 0, 0], [0, 15, 0], [0, 0, 15]]
+        pos = [(0.5, 0.5, 0.5), (0.5, 0.5, 0.5 + 0.74 / 15)]
+        species = ["H", "H"]
+    else:
+        n = task["n"]
+        cell, host = bcc_supercell(CFG["a0"][el], n)
+        species = [el] * len(host)
+        pos = list(host)
+        if task.get("site"):
+            pos.append(interstitial(task["site"]))
+            species.append("H")
+    nat = len(pos)
+    mem = est_mem_gb(nat, ecut, len(task["k"]))
+    if mem > CFG["mem_limit_gb"]:
+        raise RuntimeError(f"内存预估 {mem:.2f} GB > 上限 {CFG['mem_limit_gb']} GB")
+
+    lines = ["&CONTROL",
+             f"  calculation = '{task['calc']}'",
+             f"  prefix = '{task['tag']}'",
+             "  outdir = './tmp'",
+             f"  pseudo_dir = '{PSEUDO_DIR}'",
+             "  disk_io = 'now'",
+             "  verbosity = 'high'",
+             f"  restart_mode = '{'restart' if restart else 'from_scratch'}'",
+             f"  forc_conv_thr = {CFG['forc_conv_thr']}",
+             f"  etot_conv_thr = {CFG['etot_conv_thr']}"]
+    if task["calc"] in ("relax", "vc-relax") and CFG.get("chunk_s"):
+        lines.append(f"  max_seconds = {CFG['chunk_s']}")
+    lines += ["/", "&SYSTEM", "  ibrav = 0", f"  nat = {nat}", f"  ntyp = {len(set(species))}",
+              f"  ecutwfc = {ecut}", f"  ecutrho = {ecutrho}",
+              "  occupations = 'smearing'", "  smearing = 'mv'", f"  degauss = {CFG['degauss']}",
+              "/", "&ELECTRONS", f"  conv_thr = {CFG['conv_thr']}", "  mixing_beta = 0.3", "/"]
+    if task["calc"] in ("relax", "vc-relax"):
+        lines += ["&IONS", "  ion_dynamics = 'bfgs'", "/"]
+    if task["calc"] == "vc-relax":
+        lines += ["&CELL", "  cell_dynamics = 'bfgs'", "/"]
+    lines.append("ATOMIC_SPECIES")
+    for s in sorted(set(species)):
+        lines.append(f"  {s} {CFG['mass'][s]} {CFG['pseudo'][s]}")
+    lines.append("CELL_PARAMETERS angstrom")
+    for v in cell:
+        lines.append("  {:12.8f} {:12.8f} {:12.8f}".format(*v))
+    lines.append("ATOMIC_POSITIONS crystal")
+    for s, p in zip(species, pos):
+        lines.append("  {:<3s} {:10.8f} {:10.8f} {:10.8f}".format(s, *p))
+    lines.append("K_POINTS automatic")
+    lines.append("  {} {} {} 0 0 0".format(*task["k"]))
+    return "\n".join(lines) + "\n", nat, mem
+
+
+def parse_out(text):
+    d = {}
+    m = re.search(r"!    total energy              =\s+([-0-9.]+) Ry", text)
+    if m:
+        d["etot_ry"] = float(m.group(1))
+        d["etot_ev"] = float(m.group(1)) * 13.6056980659
+    m = re.search(r"convergence has been achieved in\s+([0-9]+) iterations", text)
+    d["scf_iter"] = int(m.group(1)) if m else None
+    d["job_done"] = "JOB DONE" in text
+    d["relax_done"] = bool(re.search(r"bfgs converged|End of BFGS Geometry Optimization", text))
+    d["time_cut"] = bool(re.search(r"Max(imum)? CPU time|max_seconds", text))
+    m = re.search(r"total magnetization\s+=\s+([-0-9.]+)", text)
+    if m:
+        d["mag_total"] = float(m.group(1))
+    m = re.search(r"Begin final coordinates.*?CELL_PARAMETERS \(angstrom\)\n((?:\s+[-0-9.]+\s+[-0-9.]+\s+[-0-9.]+\n){3})",
+                  text, re.S)
+    if m:
+        cell = [[float(x) for x in ln.split()] for ln in m.group(1).strip().split("\n")]
+        d["vol_ang3"] = abs(cell[0][0] * (cell[1][1] * cell[2][2] - cell[1][2] * cell[2][1])
+                            - cell[0][1] * (cell[1][0] * cell[2][2] - cell[1][2] * cell[2][0])
+                            + cell[0][2] * (cell[1][0] * cell[2][1] - cell[1][1] * cell[2][0]))
+    return d
+
+
+def append_csv(tag, task, d, wall):
+    path = os.path.join(RESULTS, "energies.csv")
+    new = not os.path.exists(path)
+    with open(path, "a") as f:
+        if new:
+            f.write("tag,element,calc,site,n,ecut,k,ecutrho,etot_ry,etot_ev,scf_iter,job_done,mag_total,vol_ang3,wall_s,utc\n")
+        f.write(",".join(str(x) for x in [
+            tag, task["element"], task["calc"], task.get("site", "-"), task.get("n", 0),
+            task["ecut"], "x".join(map(str, task["k"])), task["ecut"] * CFG["dual"],
+            d.get("etot_ry", ""), d.get("etot_ev", ""), d.get("scf_iter", ""),
+            d.get("job_done", ""), d.get("mag_total", ""), d.get("vol_ang3", ""),
+            round(wall, 1), datetime.datetime.utcnow().isoformat(timespec="seconds")]) + "\n")
+
+
+def run_task(tag, task, st):
+    wdir = os.path.join(CALC, tag)
+    os.makedirs(wdir, exist_ok=True)
+    training = task["calc"] in ("relax", "vc-relax")
+    n_chunk = st.setdefault("chunks", {}).get(tag, 0)
+    restart = training and n_chunk > 0 and os.path.isdir(os.path.join(wdir, "tmp"))
+    if training and not restart:
+        shutil.rmtree(os.path.join(wdir, "tmp"), ignore_errors=True)
+    inp, nat, mem = make_input(task, restart=restart)
+    open(os.path.join(wdir, "pw.in"), "w").write(inp)
+    log(f"START {tag} nat={nat} ecut={task['ecut']} k={task['k']} 片={n_chunk+1} restart={restart} mem~{mem:.2f}GB")
+    t0 = time.time()
+    env = dict(os.environ)
+    env["OMP_NUM_THREADS"] = str(CFG["omp"])
+    if LIBDIR:
+        env["LD_LIBRARY_PATH"] = LIBDIR + ":" + env.get("LD_LIBRARY_PATH", "")
+    of = os.path.join(wdir, f"out_{n_chunk+1}.txt")
+    with open(of, "w") as fo:
+        p = subprocess.run([PW_BIN, "-in", "pw.in"], cwd=wdir, env=env, stdout=fo, stderr=subprocess.STDOUT)
+    wall = time.time() - t0
+    text = open(of, errors="ignore").read()
+    d = parse_out(text)
+    d["returncode"] = p.returncode
+    if not training:
+        shutil.rmtree(os.path.join(wdir, "tmp"), ignore_errors=True)
+    append_csv(tag, task, d, wall)
+    if training:
+        st["chunks"][tag] = n_chunk + 1
+        save_state(st)
+        if d.get("relax_done"):
+            log(f"DONE {tag} E={d.get('etot_ry')} Ry 共 {n_chunk+1} 片 wall={wall/60:.1f} min")
+            return "done", d
+        if d.get("time_cut") or p.returncode == 0:
+            log(f"CHUNK {tag} 第 {n_chunk+1} 片 E={d.get('etot_ry')} wall={wall/60:.1f} min，待续")
+            return "partial", d
+    ok = d.get("job_done") and d.get("scf_iter")
+    log(f"{'DONE' if ok else 'FAIL'} {tag} E={d.get('etot_ry')} Ry wall={wall/60:.1f} min rc={p.returncode}")
+    return ("done" if ok else "fail"), d
+
+
+def main():
+    budget = float(os.environ.get("MAX_MINUTES", 330)) * 60
+    t_start = time.time()
+    if not PW_BIN or not os.path.exists(PW_BIN):
+        log(f"FATAL pw.x 找不到: {PW_BIN}")
+        sys.exit(2)
+    st = load_state()
+    tasks = PLAN["tasks"]
+    log(f"pw.x = {PW_BIN}; queue size={len(tasks)} done={len(st['done'])} budget={budget/60:.0f} min")
+    max_passes = CFG.get("max_passes", 200)
+    for p in range(max_passes):
+        if time.time() - t_start > budget:
+            log("预算用尽，停止起新任务")
+            break
+        progressed = False
+        ordered = sorted(tasks, key=lambda t: (0 if st.get("chunks", {}).get(t["tag"], 0) > 0 else 1,
+                                              -st.get("chunks", {}).get(t["tag"], 0)))
+        for task in ordered:
+            tag = task["tag"]
+            if tag in st["done"]:
+                continue
+            if st["failed"].get(tag, 0) >= CFG.get("max_retry", 3):
+                continue
+            if time.time() - t_start > budget:
+                break
+            try:
+                status, d = run_task(tag, task, st)
+            except Exception as e:
+                log(f"ERROR {tag}: {e}")
+                st["failed"][tag] = st["failed"].get(tag, 0) + 1
+                save_state(st)
+                continue
+            if status == "done":
+                st["done"][tag] = {"etot_ry": d.get("etot_ry"), "chunks": st.get("chunks", {}).get(tag, 0)}
+                progressed = True
+            elif status == "partial":
+                progressed = True
+            else:
+                st["failed"][tag] = st["failed"].get(tag, 0) + 1
+            save_state(st)
+        if not progressed:
+            log(f"第 {p+1} 轮无进展，退出")
+            break
+        left = [t for t in tasks if t["tag"] not in st["done"]
+                and st["failed"].get(t["tag"], 0) < CFG.get("max_retry", 3)]
+        if not left:
+            break
+    total = len(tasks)
+    log(f"结束 —— 完成 {len(st['done'])}/{total}")
+    sys.exit(0 if len(st["done"]) == total else 1)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# 从 Materials Cloud SSSP 1.2.1 (PBE efficiency) 下载赝势包，抽出本队列需要的 4 个 UPF
+# 并用 MD5 锁定版本：必须与云电脑上产生基准数据的那一份逐字节一致，否则拒绝继续。
+set -euo pipefail
+URL="https://archive.materialscloud.org/api/records/rcyfm-68h65/files/SSSP_1.2.1_PBE_efficiency.tar.gz/content"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+mkdir -p "$ROOT/pp"
+
+TP=/tmp/sssp.tgz
+for i in 1 2 3; do
+  if curl -fL --retry 3 --retry-delay 5 --connect-timeout 30 -C - -o "$TP" "$URL"; then break; fi
+  echo "download retry $i"; sleep 5
+done
+tar xzf "$TP" -C /tmp
+
+for f in v_pbe_v1.4.uspp.F.UPF ti_pbe_v1.4.uspp.F.UPF Nb.pbe-spn-kjpaw_psl.0.3.0.UPF H.pbe-rrkjus_psl.1.0.0.UPF; do
+  src="$(find /tmp -maxdepth 2 -name "$f" | head -1)"
+  [ -n "$src" ] || { echo "MISSING $f in SSSP archive"; exit 1; }
+  cp "$src" "$ROOT/pp/$f"
+done
+
+cat > "$ROOT/pp/MD5SUMS" <<'EOF'
+22b79981416ebb76fdaf5b1b8640f6fb  v_pbe_v1.4.uspp.F.UPF
+88a00a6731bd790ddea75d31a80cb452  ti_pbe_v1.4.uspp.F.UPF
+411d72ad547312f8017e2943ceca08cc  Nb.pbe-spn-kjpaw_psl.0.3.0.UPF
+f52b6d4d1c606e5624b1dc7b2218f220  H.pbe-rrkjus_psl.1.0.0.UPF
+EOF
+cd "$ROOT/pp" && md5sum -c MD5SUMS
