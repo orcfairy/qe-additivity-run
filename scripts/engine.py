@@ -19,6 +19,11 @@ os.makedirs(RESULTS, exist_ok=True)
 os.makedirs(CALC, exist_ok=True)
 
 PW_BIN = os.environ.get("PW_BIN") or CFG.get("pw_bin") or shutil.which("pw.x")
+if not PW_BIN:
+    for cand in (os.path.expanduser("~/qe/build/bin/pw.x"),):
+        if os.path.exists(cand):
+            PW_BIN = cand
+            break
 PSEUDO_DIR = CFG.get("pseudo_dir") or os.path.join(BASE, "pp")
 LIBDIR = CFG.get("libdir") or ""
 if not os.path.isabs(PSEUDO_DIR):

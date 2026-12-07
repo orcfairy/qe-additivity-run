@@ -43,11 +43,8 @@ jobs:
 
       - name: verify pw.x
         run: |
-          set -x
-          echo "MAMBA_ROOT_PREFIX=$MAMBA_ROOT_PREFIX"
-          export PW_BIN="$HOME/qe/build/bin/pw.x"
-          ls -l "$PW_BIN"
-          "$PW_BIN" -h 2>&1 | head -3 || true
+          ls -l /home/runner/qe/build/bin/pw.x
+          /home/runner/qe/build/bin/pw.x -h 2>&1 | head -3 || true
           python3 -V
 
       - name: fetch pseudopotentials (md5 pinned)
@@ -56,6 +53,7 @@ jobs:
       - name: run task queue
         env:
           OMP_NUM_THREADS: "2"
+          PW_BIN: /home/runner/qe/build/bin/pw.x
           MAX_MINUTES: ${{ inputs.max_minutes || '330' }}
         run: python3 scripts/engine.py
 
