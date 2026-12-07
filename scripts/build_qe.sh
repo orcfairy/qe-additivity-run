@@ -23,5 +23,13 @@ fi
 if ! make -j"$(nproc)" > make.log 2>&1; then
   annot "make" make.log; tail -30 make.log; exit 1
 fi
-test -x build/bin/pw.x || { echo "::error title=build::no pw.x produced"; ls -l build 2>/dev/null; exit 1; }
+PWX="$(find "$QE_ROOT" -maxdepth 3 -name pw.x -type f | head -1)"
+if [ -z "$PWX" ]; then
+  echo "::error title=build::no pw.x anywhere under QE_ROOT"
+  tail -10 make.log
+  ls -l "$QE_ROOT/bin" 2>&1 | head -10
+  exit 1
+fi
+chmod +x "$PWX"
+echo "PWX=$PWX"
 echo "built ok: $(du -sh "$QE_ROOT" | cut -f1)"

@@ -43,11 +43,12 @@ jobs:
       - name: build QE (pw.x only)
         run: bash scripts/build_qe.sh
 
-      - name: verify pw.x
+      - name: locate pw.x
         run: |
-          ls -l /home/runner/qe/build/bin/pw.x
-          /home/runner/qe/build/bin/pw.x -h 2>&1 | head -3 || true
-          python3 -V
+          PWX="$(find $HOME/qe -maxdepth 3 -name pw.x -type f | head -1)"
+          echo "found: $PWX"
+          echo "PW_BIN=$PWX" >> "$GITHUB_ENV"
+          "$PWX" -h 2>&1 | head -3 || true
 
       - name: fetch pseudopotentials (md5 pinned)
         run: bash scripts/get_pp.sh
@@ -55,7 +56,6 @@ jobs:
       - name: run task queue
         env:
           OMP_NUM_THREADS: "2"
-          PW_BIN: /home/runner/qe/build/bin/pw.x
           MAX_MINUTES: ${{ inputs.max_minutes || '330' }}
         run: python3 scripts/engine.py
 
