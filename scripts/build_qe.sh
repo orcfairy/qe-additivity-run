@@ -20,10 +20,7 @@ cd "$QE_ROOT"
 if ! ./configure --disable-parallel --enable-openmp=no > configure.log 2>&1; then
   annot "configure" configure.log; exit 1
 fi
-if ! make -j"$(nproc)" libs > libs.log 2>&1; then
-  annot "libs" libs.log; exit 1
-fi
-if ! make -j"$(nproc)" pw > make.log 2>&1; then
+if ! make -j"$(nproc)" > make.log 2>&1; then
   annot "make" make.log; tail -30 make.log; exit 1
 fi
 test -x build/bin/pw.x || { echo "::error title=build::no pw.x produced"; ls -l build 2>/dev/null; exit 1; }
