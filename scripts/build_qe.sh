@@ -2,7 +2,7 @@
 # 编译 Quantum ESPRESSO 7.2（只建 pw.x），串行 + 系统 openblas/fftw3
 # 失败时用 ::error:: 把日志关键行写进 GitHub 的公开 annotation，便于无登录排查
 set -uo pipefail
-QE_ROOT="${QE_ROOT:-$HOME/qe"
+QE_ROOT="${QE_ROOT:-$HOME/qe}"
 QE_ROOT="${QE_ROOT%/}"
 VER="qe-7.2"
 
