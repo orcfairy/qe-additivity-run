@@ -31,15 +31,16 @@ jobs:
         uses: mamba-org/setup-micromamba@v2
         with:
           environment-name: qe
-          create-args: >-
-            -c conda-forge
-            qe=7.2
+          channels: conda-forge
+          create-args: qe=7.2
           cache-environment: true
           cache-downloads: true
 
       - name: verify pw.x
         run: |
-          which pw.x
+          set -x
+          echo "MAMBA_ROOT_PREFIX=$MAMBA_ROOT_PREFIX"
+          which pw.x || ls -l "$MAMBA_ROOT_PREFIX/envs/qe/bin" | head -20
           pw.x -h 2>&1 | head -3 || true
           python3 -V
 
