@@ -29,17 +29,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: install QE (conda-forge via micromamba)
+      - name: unpack prebuilt pw.x (QE 7.6 serial, bundled libs)
         run: |
-          set -euo pipefail
-          curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest -o /tmp/mm.tar.bz2
-          mkdir -p /tmp/mm && tar -xjf /tmp/mm.tar.bz2 -C /tmp/mm bin/micromamba
-          /tmp/mm/bin/micromamba create -y -p "$HOME/qeinst" -c conda-forge qe=7.2
-          ls -l "$HOME/qeinst/bin" | grep -E "pw.x" || (echo "::error title=install::no pw.x in env"; exit 1)
-
+          mkdir -p "$HOME/qeinst"
+          tar xzf qe-bin/qe72_serial_linux64.tar.gz -C "$HOME/qeinst"
+          chmod +x "$HOME/qeinst/bin/pw.x"
       - name: locate pw.x
         run: |
-          PWX="$(find $HOME/qeinst /home/runner/qeinst -maxdepth 3 -name pw.x -type f 2>/dev/null | head -1)"
+          PWX="$HOME/qeinst/bin/pw.x"
           echo "found: $PWX"
           echo "PW_BIN=$PWX" >> "$GITHUB_ENV"
           "$PWX" -h 2>&1 | head -3 || true
