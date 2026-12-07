@@ -31,9 +31,11 @@ jobs:
 
       - name: unpack prebuilt pw.x (QE 7.6 serial, bundled libs)
         run: |
+          set -e
           mkdir -p "$HOME/qeinst"
-          tar xzf qe-bin/qe72_serial_linux64.tar.gz -C "$HOME/qeinst"
+          tar xzf qe-bin/qe72_serial_linux64.tar.gz -C "$HOME/qeinst" || { echo "::error title=unpack::tar failed"; exit 1; }
           chmod +x "$HOME/qeinst/bin/pw.x"
+          ls -l "$HOME/qeinst/bin/pw.x" "$HOME/qeinst"/*.UPF || { echo "::error title=unpack::pw.x or UPF missing"; exit 1; }
       - name: locate pw.x
         run: |
           PWX="$HOME/qeinst/bin/pw.x"
@@ -41,8 +43,11 @@ jobs:
           echo "PW_BIN=$PWX" >> "$GITHUB_ENV"
           "$PWX" -h 2>&1 | head -3 || true
 
-      - name: fetch pseudopotentials (md5 pinned)
-        run: bash scripts/get_pp.sh
+      - name: stage pseudopotentials
+        run: |
+          mkdir -p pp
+          cp "$HOME/qeinst"/*.UPF pp/
+          md5sum pp/*.UPF
 
       - name: run task queue
         env:
