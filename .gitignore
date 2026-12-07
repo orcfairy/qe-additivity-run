@@ -5,3 +5,5 @@ tmp/
 engine.log
 scripts/state.json
 pp/*.UPF
+__pycache__/
+*.pyc
