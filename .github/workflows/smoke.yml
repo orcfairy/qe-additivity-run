@@ -1,0 +1,33 @@
+name: smoke
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "smoke/**"
+      - ".github/workflows/smoke.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: hello from runner
+        run: |
+          mkdir -p RESULTS
+          {
+            echo "utc=$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "runner=${RUNNER_NAME}"
+            echo "cpu=$(nproc) mem_gb=$(free -g | awk '/Mem:/{print $2}')"
+            echo "repo=${GITHUB_REPOSITORY} sha=${GITHUB_SHA}"
+          } | tee RESULTS/smoke.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smoke-${{ github.run_number }}
+          path: RESULTS/smoke.txt
+          retention-days: 7
