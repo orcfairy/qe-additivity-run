@@ -1,0 +1,216 @@
+{
+  "done": {
+    "h2_ref_e40": {
+      "etot_ry": -2.33215312,
+      "chunks": 0
+    },
+    "h2_ref_e50": {
+      "etot_ry": -2.33296219,
+      "chunks": 0
+    },
+    "h2_ref_e60": {
+      "etot_ry": -2.33308279,
+      "chunks": 0
+    },
+    "h2_ref_e70": {
+      "etot_ry": -2.33309192,
+      "chunks": 0
+    },
+    "V_bulk_vc_k6": {
+      "etot_ry": -290.14670405,
+      "chunks": 1
+    },
+    "V_bulk_vc_k8": {
+      "etot_ry": -290.14772782,
+      "chunks": 1
+    },
+    "V_bulk_e30": {
+      "etot_ry": -290.13043554,
+      "chunks": 0
+    },
+    "V_bulk_e40": {
+      "etot_ry": -290.14652754,
+      "chunks": 0
+    },
+    "V_bulk_e60": {
+      "etot_ry": -290.14679463,
+      "chunks": 0
+    },
+    "V_bulk_e70": {
+      "etot_ry": -290.14690157,
+      "chunks": 0
+    },
+    "V_bulk_k4": {
+      "etot_ry": -290.15416615,
+      "chunks": 0
+    },
+    "V_bulk_k8": {
+      "etot_ry": -290.14772782,
+      "chunks": 0
+    },
+    "V_bulk_k10": {
+      "etot_ry": -290.14776166,
+      "chunks": 0
+    },
+    "V_bulk_dg01": {
+      "etot_ry": -290.14585299,
+      "chunks": 0
+    },
+    "V_bulk_dg05": {
+      "etot_ry": -290.14517079,
+      "chunks": 0
+    },
+    "V_bulk_dg10": {
+      "etot_ry": -290.14488928,
+      "chunks": 0
+    },
+    "V16_host": {
+      "etot_ry": -2321.23332909,
+      "chunks": 1
+    },
+    "V54_gamma": {
+      "etot_ry": -7834.02111425,
+      "chunks": 0
+    },
+    "V54_relax": {
+      "etot_ry": -7834.02111425,
+      "chunks": 1
+    },
+    "Ti_bulk_vc_k6": {
+      "etot_ry": -238.48261669,
+      "chunks": 1
+    },
+    "Ti_bulk_vc_k8": {
+      "etot_ry": -238.48321742,
+      "chunks": 1
+    },
+    "Ti_bulk_e30": {
+      "etot_ry": -238.48077879,
+      "chunks": 0
+    },
+    "Ti_bulk_e40": {
+      "etot_ry": -238.48252587,
+      "chunks": 0
+    },
+    "Ti_bulk_e60": {
+      "etot_ry": -238.48264648,
+      "chunks": 0
+    },
+    "Ti_bulk_e70": {
+      "etot_ry": -238.48285063,
+      "chunks": 0
+    },
+    "Ti_bulk_k4": {
+      "etot_ry": -238.4807227,
+      "chunks": 0
+    },
+    "Ti_bulk_k8": {
+      "etot_ry": -238.48321742,
+      "chunks": 0
+    },
+    "Ti_bulk_k10": {
+      "etot_ry": -238.48325878,
+      "chunks": 0
+    },
+    "Ti_bulk_dg01": {
+      "etot_ry": -238.48305421,
+      "chunks": 0
+    },
+    "Ti_bulk_dg05": {
+      "etot_ry": -238.48853966,
+      "chunks": 0
+    },
+    "Ti_bulk_dg10": {
+      "etot_ry": -238.50979728,
+      "chunks": 0
+    },
+    "Ti16_host": {
+      "etot_ry": -1907.8457816,
+      "chunks": 1
+    },
+    "Ti54_gamma": {
+      "etot_ry": -6439.11898706,
+      "chunks": 0
+    },
+    "Ti54_relax": {
+      "etot_ry": -6439.11898706,
+      "chunks": 1
+    },
+    "Nb_bulk_vc_k6": {
+      "etot_ry": -668.53559042,
+      "chunks": 1
+    },
+    "Nb_bulk_vc_k8": {
+      "etot_ry": -668.53371441,
+      "chunks": 1
+    },
+    "Nb_bulk_e30": {
+      "etot_ry": -668.51614797,
+      "chunks": 0
+    },
+    "Nb_bulk_e40": {
+      "etot_ry": -668.53250102,
+      "chunks": 0
+    },
+    "Nb_bulk_e60": {
+      "etot_ry": -668.53696171,
+      "chunks": 0
+    },
+    "Nb_bulk_e70": {
+      "etot_ry": -668.53743448,
+      "chunks": 0
+    },
+    "Nb_bulk_k4": {
+      "etot_ry": -668.54385907,
+      "chunks": 0
+    },
+    "Nb_bulk_k8": {
+      "etot_ry": -668.53371441,
+      "chunks": 0
+    },
+    "Nb_bulk_k10": {
+      "etot_ry": -668.53343051,
+      "chunks": 0
+    },
+    "Nb_bulk_dg01": {
+      "etot_ry": -668.53649743,
+      "chunks": 0
+    },
+    "Nb_bulk_dg05": {
+      "etot_ry": -668.53315977,
+      "chunks": 0
+    },
+    "Nb_bulk_dg10": {
+      "etot_ry": -668.52769351,
+      "chunks": 0
+    },
+    "Nb16_host": {
+      "etot_ry": -5348.35087258,
+      "chunks": 1
+    },
+    "Nb54_gamma": {
+      "etot_ry": -18049.92896357,
+      "chunks": 0
+    },
+    "Nb54_relax": {
+      "etot_ry": -18049.92896357,
+      "chunks": 1
+    }
+  },
+  "failed": {},
+  "chunks": {
+    "V_bulk_vc_k6": 1,
+    "V_bulk_vc_k8": 1,
+    "V16_host": 1,
+    "V54_relax": 1,
+    "Ti_bulk_vc_k6": 1,
+    "Ti_bulk_vc_k8": 1,
+    "Ti16_host": 1,
+    "Ti54_relax": 1,
+    "Nb_bulk_vc_k6": 1,
+    "Nb_bulk_vc_k8": 1,
+    "Nb16_host": 1,
+    "Nb54_relax": 1
+  },
+  "started_at": "2026-12-07T15:06:00.034630"
+}

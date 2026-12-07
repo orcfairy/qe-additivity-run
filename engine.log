@@ -1,0 +1,100 @@
+[2026-12-07 15:06:00] pw.x = /home/runner/qeinst/bin/pw.x; queue size=49 done=0 budget=330 min
+[2026-12-07 15:06:00] START h2_ref_e40 nat=2 ecut=40 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:06:26] DONE h2_ref_e40 E=-2.33215312 Ry wall=0.4 min rc=0
+[2026-12-07 15:06:26] START h2_ref_e50 nat=2 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:07:02] DONE h2_ref_e50 E=-2.33296219 Ry wall=0.6 min rc=0
+[2026-12-07 15:07:02] START h2_ref_e60 nat=2 ecut=60 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:07:47] DONE h2_ref_e60 E=-2.33308279 Ry wall=0.7 min rc=0
+[2026-12-07 15:07:47] START h2_ref_e70 nat=2 ecut=70 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:08:56] DONE h2_ref_e70 E=-2.33309192 Ry wall=1.2 min rc=0
+[2026-12-07 15:08:56] START V_bulk_vc_k6 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:09:26] DONE V_bulk_vc_k6 E=-290.14670405 Ry 共 1 片 wall=0.5 min
+[2026-12-07 15:09:26] START V_bulk_vc_k8 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:10:05] DONE V_bulk_vc_k8 E=-290.14772782 Ry 共 1 片 wall=0.7 min
+[2026-12-07 15:10:05] START V_bulk_e30 nat=2 ecut=30 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:10:08] DONE V_bulk_e30 E=-290.13043554 Ry wall=0.1 min rc=0
+[2026-12-07 15:10:08] START V_bulk_e40 nat=2 ecut=40 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:10:25] DONE V_bulk_e40 E=-290.14652754 Ry wall=0.3 min rc=0
+[2026-12-07 15:10:25] START V_bulk_e60 nat=2 ecut=60 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:10:41] DONE V_bulk_e60 E=-290.14679463 Ry wall=0.3 min rc=0
+[2026-12-07 15:10:41] START V_bulk_e70 nat=2 ecut=70 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:10:56] DONE V_bulk_e70 E=-290.14690157 Ry wall=0.2 min rc=0
+[2026-12-07 15:10:56] START V_bulk_k4 nat=2 ecut=50 k=[4, 4, 4] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:11:01] DONE V_bulk_k4 E=-290.15416615 Ry wall=0.1 min rc=0
+[2026-12-07 15:11:01] START V_bulk_k8 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:11:10] DONE V_bulk_k8 E=-290.14772782 Ry wall=0.2 min rc=0
+[2026-12-07 15:11:10] START V_bulk_k10 nat=2 ecut=50 k=[10, 10, 10] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:11:26] DONE V_bulk_k10 E=-290.14776166 Ry wall=0.3 min rc=0
+[2026-12-07 15:11:26] START V_bulk_dg01 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:11:34] DONE V_bulk_dg01 E=-290.14585299 Ry wall=0.1 min rc=0
+[2026-12-07 15:11:34] START V_bulk_dg05 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:11:41] DONE V_bulk_dg05 E=-290.14517079 Ry wall=0.1 min rc=0
+[2026-12-07 15:11:41] START V_bulk_dg10 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:11:47] DONE V_bulk_dg10 E=-290.14488928 Ry wall=0.1 min rc=0
+[2026-12-07 15:11:47] START V16_host nat=16 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.12GB
+[2026-12-07 15:14:13] DONE V16_host E=-2321.23332909 Ry 共 1 片 wall=2.4 min
+[2026-12-07 15:14:13] START V54_gamma nat=54 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~1.25GB
+[2026-12-07 15:28:08] DONE V54_gamma E=-7834.02111425 Ry wall=13.9 min rc=0
+[2026-12-07 15:28:08] START V54_relax nat=54 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~1.25GB
+[2026-12-07 15:42:17] DONE V54_relax E=-7834.02111425 Ry 共 1 片 wall=14.2 min
+[2026-12-07 15:42:17] START Ti_bulk_vc_k6 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:43:26] DONE Ti_bulk_vc_k6 E=-238.48261669 Ry 共 1 片 wall=1.1 min
+[2026-12-07 15:43:26] START Ti_bulk_vc_k8 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:45:06] DONE Ti_bulk_vc_k8 E=-238.48321742 Ry 共 1 片 wall=1.7 min
+[2026-12-07 15:45:06] START Ti_bulk_e30 nat=2 ecut=30 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:45:13] DONE Ti_bulk_e30 E=-238.48077879 Ry wall=0.1 min rc=0
+[2026-12-07 15:45:13] START Ti_bulk_e40 nat=2 ecut=40 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:45:19] DONE Ti_bulk_e40 E=-238.48252587 Ry wall=0.1 min rc=0
+[2026-12-07 15:45:19] START Ti_bulk_e60 nat=2 ecut=60 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:45:31] DONE Ti_bulk_e60 E=-238.48264648 Ry wall=0.2 min rc=0
+[2026-12-07 15:45:31] START Ti_bulk_e70 nat=2 ecut=70 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:45:53] DONE Ti_bulk_e70 E=-238.48285063 Ry wall=0.4 min rc=0
+[2026-12-07 15:45:53] START Ti_bulk_k4 nat=2 ecut=50 k=[4, 4, 4] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:46:04] DONE Ti_bulk_k4 E=-238.4807227 Ry wall=0.2 min rc=0
+[2026-12-07 15:46:04] START Ti_bulk_k8 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:46:28] DONE Ti_bulk_k8 E=-238.48321742 Ry wall=0.4 min rc=0
+[2026-12-07 15:46:28] START Ti_bulk_k10 nat=2 ecut=50 k=[10, 10, 10] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:47:05] DONE Ti_bulk_k10 E=-238.48325878 Ry wall=0.6 min rc=0
+[2026-12-07 15:47:05] START Ti_bulk_dg01 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:47:19] DONE Ti_bulk_dg01 E=-238.48305421 Ry wall=0.2 min rc=0
+[2026-12-07 15:47:19] START Ti_bulk_dg05 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:47:32] DONE Ti_bulk_dg05 E=-238.48853966 Ry wall=0.2 min rc=0
+[2026-12-07 15:47:32] START Ti_bulk_dg10 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 15:47:45] DONE Ti_bulk_dg10 E=-238.50979728 Ry wall=0.2 min rc=0
+[2026-12-07 15:47:45] START Ti16_host nat=16 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.12GB
+[2026-12-07 15:50:54] DONE Ti16_host E=-1907.8457816 Ry 共 1 片 wall=3.1 min
+[2026-12-07 15:50:54] START Ti54_gamma nat=54 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~1.25GB
+[2026-12-07 16:07:09] DONE Ti54_gamma E=-6439.11898706 Ry wall=16.3 min rc=0
+[2026-12-07 16:07:09] START Ti54_relax nat=54 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~1.25GB
+[2026-12-07 16:23:33] DONE Ti54_relax E=-6439.11898706 Ry 共 1 片 wall=16.4 min
+[2026-12-07 16:23:33] START Nb_bulk_vc_k6 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:24:19] DONE Nb_bulk_vc_k6 E=-668.53559042 Ry 共 1 片 wall=0.8 min
+[2026-12-07 16:24:19] START Nb_bulk_vc_k8 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:25:56] DONE Nb_bulk_vc_k8 E=-668.53371441 Ry 共 1 片 wall=1.6 min
+[2026-12-07 16:25:56] START Nb_bulk_e30 nat=2 ecut=30 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:26:07] DONE Nb_bulk_e30 E=-668.51614797 Ry wall=0.2 min rc=0
+[2026-12-07 16:26:07] START Nb_bulk_e40 nat=2 ecut=40 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:26:15] DONE Nb_bulk_e40 E=-668.53250102 Ry wall=0.1 min rc=0
+[2026-12-07 16:26:15] START Nb_bulk_e60 nat=2 ecut=60 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:26:29] DONE Nb_bulk_e60 E=-668.53696171 Ry wall=0.2 min rc=0
+[2026-12-07 16:26:29] START Nb_bulk_e70 nat=2 ecut=70 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:26:52] DONE Nb_bulk_e70 E=-668.53743448 Ry wall=0.4 min rc=0
+[2026-12-07 16:26:52] START Nb_bulk_k4 nat=2 ecut=50 k=[4, 4, 4] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:27:03] DONE Nb_bulk_k4 E=-668.54385907 Ry wall=0.2 min rc=0
+[2026-12-07 16:27:03] START Nb_bulk_k8 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:27:43] DONE Nb_bulk_k8 E=-668.53371441 Ry wall=0.7 min rc=0
+[2026-12-07 16:27:43] START Nb_bulk_k10 nat=2 ecut=50 k=[10, 10, 10] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:28:32] DONE Nb_bulk_k10 E=-668.53343051 Ry wall=0.8 min rc=0
+[2026-12-07 16:28:32] START Nb_bulk_dg01 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:28:47] DONE Nb_bulk_dg01 E=-668.53649743 Ry wall=0.2 min rc=0
+[2026-12-07 16:28:47] START Nb_bulk_dg05 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:29:01] DONE Nb_bulk_dg05 E=-668.53315977 Ry wall=0.2 min rc=0
+[2026-12-07 16:29:01] START Nb_bulk_dg10 nat=2 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.00GB
+[2026-12-07 16:29:15] DONE Nb_bulk_dg10 E=-668.52769351 Ry wall=0.2 min rc=0
+[2026-12-07 16:29:15] START Nb16_host nat=16 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.12GB
+[2026-12-07 16:32:14] DONE Nb16_host E=-5348.35087258 Ry 共 1 片 wall=3.0 min
+[2026-12-07 16:32:14] START Nb54_gamma nat=54 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~1.25GB
+[2026-12-07 16:47:05] DONE Nb54_gamma E=-18049.92896357 Ry wall=14.8 min rc=0
+[2026-12-07 16:47:05] START Nb54_relax nat=54 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~1.25GB
+[2026-12-07 17:02:05] DONE Nb54_relax E=-18049.92896357 Ry 共 1 片 wall=15.0 min
+[2026-12-07 17:02:05] 结束 —— 完成 49/49
