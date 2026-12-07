@@ -63,11 +63,15 @@ def bcc_supercell(a, n):
     return cell, pos
 
 
-def interstitial(kind):
+def interstitial(kind, n):
+    """间隙位坐标：先按常规 bcc 立方轴（单位 a）给出，再除以 n 转成分数坐标。
+    注意：bcc 的八面体位于面心 (0.5,0,0)a；四面体位于 (0.25,0.25,0.25)a。
+    早期版本把超胞分数坐标当成常规晶格坐标直接填 (0.25,0.25,0.25)，
+    在 n=2 时正好落在体心原子位，pw.x 会报 atoms overlap —— 已修正。"""
     if kind == "O":
-        return (0.5, 0.5, 0.25)
+        return (0.5 / n, 0.0, 0.0)
     if kind == "T":
-        return (0.25, 0.25, 0.25)
+        return (0.25 / n, 0.25 / n, 0.25 / n)
     raise ValueError(kind)
 
 
@@ -94,7 +98,19 @@ def make_input(task, restart=False):
         species = [el] * len(host)
         pos = list(host)
         if task.get("site"):
-            pos.append(interstitial(task["site"]))
+            site_frac = interstitial(task["site"], n)
+            A = cell[0][0]
+            dmin = 1e9
+            for hp in host:
+                d2 = 0.0
+                for k in range(3):
+                    d = abs(site_frac[k] - hp[k])
+                    d = min(d, 1.0 - d) * A
+                    d2 += d * d
+                dmin = min(dmin, d2 ** 0.5)
+            if dmin < 0.9:
+                raise RuntimeError(f"{task['tag']}: 间隙位与宿主原子重合 dmin={dmin:.3f} A")
+            pos.append(site_frac)
             species.append("H")
     nat = len(pos)
     mem = est_mem_gb(nat, ecut, len(task["k"]))
