@@ -27,23 +27,27 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: setup QE (conda-forge)
-        uses: mamba-org/setup-micromamba@v2
+      - name: build deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq gfortran make cmake libopenblas-dev libfftw3-dev
+
+      - name: cache QE build
+        uses: actions/cache@v4
         with:
-          environment-name: qe
-          condarc: |
-            channels:
-              - conda-forge
-            channel_priority: strict
-          create-args: qe=7.2
-          cache-downloads: true
+          path: ~/qe
+          key: qe-7.2-serial-${{ hashFiles('scripts/build_qe.sh') }}
+
+      - name: build QE (pw.x only)
+        run: bash scripts/build_qe.sh
 
       - name: verify pw.x
         run: |
           set -x
           echo "MAMBA_ROOT_PREFIX=$MAMBA_ROOT_PREFIX"
-          which pw.x || ls -l "$MAMBA_ROOT_PREFIX/envs/qe/bin" | head -20
-          pw.x -h 2>&1 | head -3 || true
+          export PW_BIN="$HOME/qe/build/bin/pw.x"
+          ls -l "$PW_BIN"
+          "$PW_BIN" -h 2>&1 | head -3 || true
           python3 -V
 
       - name: fetch pseudopotentials (md5 pinned)
