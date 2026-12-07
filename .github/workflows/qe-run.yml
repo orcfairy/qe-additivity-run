@@ -29,23 +29,17 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: build deps
+      - name: install QE (conda-forge via micromamba)
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq gfortran make cmake libopenblas-dev libfftw3-dev
-
-      - name: cache QE build
-        uses: actions/cache@v4
-        with:
-          path: ~/qe
-          key: qe-7.2-serial-${{ hashFiles('scripts/build_qe.sh') }}
-
-      - name: build QE (pw.x only)
-        run: bash scripts/build_qe.sh
+          set -euo pipefail
+          curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest -o /tmp/mm.tar.bz2
+          mkdir -p /tmp/mm && tar -xjf /tmp/mm.tar.bz2 -C /tmp/mm bin/micromamba
+          /tmp/mm/bin/micromamba create -y -p "$HOME/qeinst" -c conda-forge qe=7.2
+          ls -l "$HOME/qeinst/bin" | grep -E "pw.x" || (echo "::error title=install::no pw.x in env"; exit 1)
 
       - name: locate pw.x
         run: |
-          PWX="$(find $HOME/qe -maxdepth 3 -name pw.x -type f | head -1)"
+          PWX="$(find $HOME/qeinst /home/runner/qeinst -maxdepth 3 -name pw.x -type f 2>/dev/null | head -1)"
           echo "found: $PWX"
           echo "PW_BIN=$PWX" >> "$GITHUB_ENV"
           "$PWX" -h 2>&1 | head -3 || true
@@ -56,6 +50,7 @@ jobs:
       - name: run task queue
         env:
           OMP_NUM_THREADS: "2"
+          LD_LIBRARY_PATH: /home/runner/qeinst/lib
           MAX_MINUTES: ${{ inputs.max_minutes || '330' }}
         run: python3 scripts/engine.py
 
