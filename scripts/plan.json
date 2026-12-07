@@ -1,42 +1,602 @@
 {
-  "_note": "冒烟验证集（方法层，无氢）：H2 参考分子 + V 体相两个 k/ecut 检查点。目的只有一个：证明 Actions 里能编译/装载 QE、读到赝势、跑出能量并回传 artifact。",
-  "tasks": [
-    {
-      "tag": "h2_ref_e50",
-      "element": "H",
-      "kind": "h2",
-      "calc": "scf",
-      "ecut": 50,
-      "k": [
-        1,
-        1,
-        1
-      ]
-    },
-    {
-      "tag": "V_bulk_k4",
-      "element": "V",
-      "n": 1,
-      "calc": "scf",
-      "ecut": 50,
-      "k": [
-        4,
-        4,
-        4
-      ]
-    },
-    {
-      "tag": "V_bulk_e60",
-      "element": "V",
-      "n": 1,
-      "calc": "scf",
-      "ecut": 60,
-      "k": [
-        6,
-        6,
-        6
-      ]
-    }
-  ],
-  "_rev": "smoke-2"
+ "_note": "公开仓库：只含方法层（纯金属 + H2 参考），不含任何含氢固溶体结果。 队列设计目标：单通道不间断跑满 ≥48 小时。",
+ "tasks": [
+  {
+   "tag": "h2_ref_e40",
+   "element": "H",
+   "kind": "h2",
+   "calc": "scf",
+   "ecut": 40,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "tag": "h2_ref_e50",
+   "element": "H",
+   "kind": "h2",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "tag": "h2_ref_e60",
+   "element": "H",
+   "kind": "h2",
+   "calc": "scf",
+   "ecut": 60,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "tag": "h2_ref_e70",
+   "element": "H",
+   "kind": "h2",
+   "calc": "scf",
+   "ecut": 70,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "tag": "V_bulk_vc_k6",
+   "element": "V",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "V_bulk_vc_k8",
+   "element": "V",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "tag": "V_bulk_e30",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 30,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "V_bulk_e40",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 40,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "V_bulk_e60",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 60,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "V_bulk_e70",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 70,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "V_bulk_k4",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "tag": "V_bulk_k8",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "tag": "V_bulk_k10",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "tag": "V_bulk_dg01",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "degauss": 0.01
+  },
+  {
+   "tag": "V_bulk_dg05",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "degauss": 0.05
+  },
+  {
+   "tag": "V_bulk_dg10",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "degauss": 0.1
+  },
+  {
+   "tag": "V16_host",
+   "element": "V",
+   "n": 2,
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V54_gamma",
+   "element": "V",
+   "n": 3,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "tag": "V54_relax",
+   "element": "V",
+   "n": 3,
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "tag": "Ti_bulk_vc_k6",
+   "element": "Ti",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Ti_bulk_vc_k8",
+   "element": "Ti",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "tag": "Ti_bulk_e30",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 30,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Ti_bulk_e40",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 40,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Ti_bulk_e60",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 60,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Ti_bulk_e70",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 70,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Ti_bulk_k4",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "tag": "Ti_bulk_k8",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "tag": "Ti_bulk_k10",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "tag": "Ti_bulk_dg01",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "degauss": 0.01
+  },
+  {
+   "tag": "Ti_bulk_dg05",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "degauss": 0.05
+  },
+  {
+   "tag": "Ti_bulk_dg10",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "degauss": 0.1
+  },
+  {
+   "tag": "Ti16_host",
+   "element": "Ti",
+   "n": 2,
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "Ti54_gamma",
+   "element": "Ti",
+   "n": 3,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "tag": "Ti54_relax",
+   "element": "Ti",
+   "n": 3,
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "tag": "Nb_bulk_vc_k6",
+   "element": "Nb",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Nb_bulk_vc_k8",
+   "element": "Nb",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "tag": "Nb_bulk_e30",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 30,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Nb_bulk_e40",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 40,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Nb_bulk_e60",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 60,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Nb_bulk_e70",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 70,
+   "k": [
+    6,
+    6,
+    6
+   ]
+  },
+  {
+   "tag": "Nb_bulk_k4",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "tag": "Nb_bulk_k8",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ]
+  },
+  {
+   "tag": "Nb_bulk_k10",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    10,
+    10,
+    10
+   ]
+  },
+  {
+   "tag": "Nb_bulk_dg01",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "degauss": 0.01
+  },
+  {
+   "tag": "Nb_bulk_dg05",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "degauss": 0.05
+  },
+  {
+   "tag": "Nb_bulk_dg10",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    6,
+    6,
+    6
+   ],
+   "degauss": 0.1
+  },
+  {
+   "tag": "Nb16_host",
+   "element": "Nb",
+   "n": 2,
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "Nb54_gamma",
+   "element": "Nb",
+   "n": 3,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  },
+  {
+   "tag": "Nb54_relax",
+   "element": "Nb",
+   "n": 3,
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ]
+  }
+ ]
 }

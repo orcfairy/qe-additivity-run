@@ -51,16 +51,37 @@ def save_state(st):
     os.replace(tmp, STATE_PATH)
 
 
-def bcc_supercell(a, n):
+def bcc_supercell(a, n, comp=None):
+    """n*n*n bcc 超胞。
+    comp=None 时返回纯元素位置；给定 comp（如 {"V":8,"Ti":8}）时按两个子晶格
+    （顶角 A / 体心 B）分配元素，得到有序近似（B2 型），不是随机构型（非 SQS）。
+    该近似的局限在输出里用 ordered_approx 标记，正文需说明未做构型平均。"""
     A = a * n
     cell = [[A, 0, 0], [0, A, 0], [0, 0, A]]
-    pos = []
+    posA, posB = [], []
     for i in range(n):
         for j in range(n):
             for k in range(n):
-                pos.append((i / n, j / n, k / n))
-                pos.append(((i + 0.5) / n, (j + 0.5) / n, (k + 0.5) / n))
-    return cell, pos
+                posA.append((i / n, j / n, k / n))
+                posB.append(((i + 0.5) / n, (j + 0.5) / n, (k + 0.5) / n))
+    pos = posA + posB
+    if not comp:
+        return cell, pos, None
+
+    # 两子晶格各占一半：元素按计数依次铺，保证总数与 comp 一致
+    host_species = []
+    for sub, nsub in ((posA, len(posA)), (posB, len(posB))):
+        left = {el: cnt / 2.0 for el, cnt in comp.items()}
+        filled = []
+        for el in sorted(comp):
+            k_take = int(round(left[el]))
+            filled.extend([el] * k_take)
+        # 补齐/截断到子晶格原子数
+        while len(filled) < nsub:
+            filled.append(sorted(comp)[0])
+        filled = filled[:nsub]
+        host_species.extend(filled)
+    return cell, pos, host_species
 
 
 def interstitial(kind, n):
@@ -88,14 +109,17 @@ def make_input(task, restart=False):
     el = task["element"]
     ecut = task["ecut"]
     ecutrho = ecut * CFG["dual"]
+    degauss = task.get("degauss", CFG["degauss"])
     if task.get("kind") == "h2":
         cell = [[15, 0, 0], [0, 15, 0], [0, 0, 15]]
         pos = [(0.5, 0.5, 0.5), (0.5, 0.5, 0.5 + 0.74 / 15)]
         species = ["H", "H"]
     else:
         n = task["n"]
-        cell, host = bcc_supercell(CFG["a0"][el], n)
-        species = [el] * len(host)
+        a0 = task.get("a0") or CFG["a0"][el]
+        a0 = a0 * task.get("strain", 1.0)
+        cell, host, host_species = bcc_supercell(a0, n, task.get("comp"))
+        species = list(host_species) if host_species else [el] * len(host)
         pos = list(host)
         if task.get("site"):
             site_frac = interstitial(task["site"], n)
@@ -131,7 +155,7 @@ def make_input(task, restart=False):
         lines.append(f"  max_seconds = {CFG['chunk_s']}")
     lines += ["/", "&SYSTEM", "  ibrav = 0", f"  nat = {nat}", f"  ntyp = {len(set(species))}",
               f"  ecutwfc = {ecut}", f"  ecutrho = {ecutrho}",
-              "  occupations = 'smearing'", "  smearing = 'mv'", f"  degauss = {CFG['degauss']}",
+              "  occupations = 'smearing'", "  smearing = 'mv'", f"  degauss = {degauss}",
               "/", "&ELECTRONS", f"  conv_thr = {CFG['conv_thr']}", "  mixing_beta = 0.3", "/"]
     if task["calc"] in ("relax", "vc-relax"):
         lines += ["&IONS", "  ion_dynamics = 'bfgs'", "/"]
