@@ -705,6 +705,34 @@
    ]
   },
   {
+   "tag": "V16_O_s98",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.98
+  },
+  {
+   "tag": "V16_O_s102",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.02
+  },
+  {
    "tag": "Ti8Nb8_vc",
    "element": "Ti",
    "n": 2,
@@ -758,9 +786,70 @@
    ]
   },
   {
-   "tag": "V16_O_s98",
+   "tag": "V16_O_s94",
    "element": "V",
    "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.94
+  },
+  {
+   "tag": "V16_O_s106",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.06
+  },
+  {
+   "tag": "V16_T_s100",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.0
+  },
+  {
+   "tag": "V16_T_s104",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.04
+  },
+  {
+   "tag": "V8Ti8_O_s98",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "a0": 3.17,
    "site": "O",
    "calc": "relax",
    "ecut": 50,
@@ -772,9 +861,14 @@
    "strain": 0.98
   },
   {
-   "tag": "V16_O_s102",
+   "tag": "V8Nb8_O_s102",
    "element": "V",
    "n": 2,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "a0": 3.16,
    "site": "O",
    "calc": "relax",
    "ecut": 50,
@@ -784,6 +878,339 @@
     2
    ],
    "strain": 1.02
+  },
+  {
+   "tag": "Ti8Nb8_O_s98",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "a0": 3.3,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.98
+  },
+  {
+   "tag": "V8Ti8_T_s102",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "a0": 3.17,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.02
+  },
+  {
+   "tag": "V16_O_ce60",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V16_O_s96",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.96
+  },
+  {
+   "tag": "V16_O_s100",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.0
+  },
+  {
+   "tag": "V16_O_s104",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.04
+  },
+  {
+   "tag": "V16_T_s98",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.98
+  },
+  {
+   "tag": "V16_T_s102",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.02
+  },
+  {
+   "tag": "V16_O_ce70",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V16_O_ce80",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 80,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V16_O_ck3",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "V16_T_a70k3",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "V8Ti8_O_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "a0": 3.17,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "V8Nb8_O_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "a0": 3.16,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Ti8Nb8_O_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "a0": 3.3,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "V16_O_a70k3",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Ti16_T_a70k3",
+   "element": "Ti",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Nb16_T_a70k3",
+   "element": "Nb",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "V8Ti8_T_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "a0": 3.17,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "V8Nb8_T_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "a0": 3.16,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Ti8Nb8_T_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "a0": 3.3,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "V16_O_ck4",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    4,
+    4,
+    4
+   ]
   }
  ]
 }
