@@ -597,6 +597,193 @@
     1,
     1
    ]
+  },
+  {
+   "tag": "V8Ti8_vc",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "a0": 3.17,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V8Ti8_O",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "a0": 3.17,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V8Ti8_T",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "a0": 3.17,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V8Nb8_vc",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "a0": 3.16,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V8Nb8_O",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "a0": 3.16,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V8Nb8_T",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "a0": 3.16,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "Ti8Nb8_vc",
+   "element": "Ti",
+   "n": 2,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "a0": 3.3,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "Ti8Nb8_O",
+   "element": "Ti",
+   "n": 2,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "a0": 3.3,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "Ti8Nb8_T",
+   "element": "Ti",
+   "n": 2,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "a0": 3.3,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V16_O_s98",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.98
+  },
+  {
+   "tag": "V16_O_s102",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.02
   }
  ]
 }
