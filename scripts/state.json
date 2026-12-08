@@ -195,6 +195,38 @@
     "Nb54_relax": {
       "etot_ry": -18049.92896357,
       "chunks": 1
+    },
+    "V8Nb8_vc": {
+      "etot_ry": -3834.69767313,
+      "chunks": 1
+    },
+    "V8Nb8_O": {
+      "etot_ry": -3835.82257574,
+      "chunks": 1
+    },
+    "V8Nb8_T": {
+      "etot_ry": -3835.5821673,
+      "chunks": 1
+    },
+    "V16_O_s98": {
+      "etot_ry": -2322.3806792,
+      "chunks": 1
+    },
+    "V16_O_s102": {
+      "etot_ry": -2322.32507361,
+      "chunks": 1
+    },
+    "V8Ti8_vc": {
+      "etot_ry": -2114.54679072,
+      "chunks": 2
+    },
+    "V8Ti8_O": {
+      "etot_ry": -2115.72885763,
+      "chunks": 2
+    },
+    "V8Ti8_T": {
+      "etot_ry": -2115.6714073,
+      "chunks": 2
     }
   },
   "failed": {},
@@ -210,7 +242,18 @@
     "Nb_bulk_vc_k6": 1,
     "Nb_bulk_vc_k8": 1,
     "Nb16_host": 1,
-    "Nb54_relax": 1
+    "Nb54_relax": 1,
+    "V8Ti8_vc": 2,
+    "V8Ti8_O": 2,
+    "V8Ti8_T": 2,
+    "V8Nb8_vc": 1,
+    "V8Nb8_O": 1,
+    "V8Nb8_T": 1,
+    "Ti8Nb8_vc": 1,
+    "Ti8Nb8_O": 1,
+    "Ti8Nb8_T": 1,
+    "V16_O_s98": 1,
+    "V16_O_s102": 1
   },
   "started_at": "2026-12-07T15:06:00.034630"
 }

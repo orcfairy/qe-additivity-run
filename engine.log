@@ -98,3 +98,34 @@
 [2026-12-07 16:47:05] START Nb54_relax nat=54 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~1.25GB
 [2026-12-07 17:02:05] DONE Nb54_relax E=-18049.92896357 Ry 共 1 片 wall=15.0 min
 [2026-12-07 17:02:05] 结束 —— 完成 49/49
+[2026-12-08 00:12:17] pw.x = /home/runner/qeinst/bin/pw.x; queue size=60 done=49 budget=330 min
+[2026-12-08 00:12:17] START V8Ti8_vc nat=16 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.12GB
+[2026-12-08 00:42:19] CHUNK V8Ti8_vc 第 1 片 E=-2114.4044022 wall=30.0 min，待续
+[2026-12-08 00:42:19] START V8Ti8_O nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-08 01:12:21] CHUNK V8Ti8_O 第 1 片 E=-2115.58070094 wall=30.0 min，待续
+[2026-12-08 01:12:21] START V8Ti8_T nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-08 01:42:21] CHUNK V8Ti8_T 第 1 片 E=-2115.41789233 wall=30.0 min，待续
+[2026-12-08 01:42:21] START V8Nb8_vc nat=16 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.12GB
+[2026-12-08 02:06:02] DONE V8Nb8_vc E=-3834.69767313 Ry 共 1 片 wall=23.7 min
+[2026-12-08 02:06:02] START V8Nb8_O nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-08 02:31:24] DONE V8Nb8_O E=-3835.82257574 Ry 共 1 片 wall=25.4 min
+[2026-12-08 02:31:24] START V8Nb8_T nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-08 02:57:32] DONE V8Nb8_T E=-3835.5821673 Ry 共 1 片 wall=26.1 min
+[2026-12-08 02:57:32] START Ti8Nb8_vc nat=16 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.12GB
+[2026-12-08 03:27:32] CHUNK Ti8Nb8_vc 第 1 片 E=-3628.10122082 wall=30.0 min，待续
+[2026-12-08 03:27:32] START Ti8Nb8_O nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-08 03:57:33] CHUNK Ti8Nb8_O 第 1 片 E=-3629.25761231 wall=30.0 min，待续
+[2026-12-08 03:57:33] START Ti8Nb8_T nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-08 04:27:35] CHUNK Ti8Nb8_T 第 1 片 E=-3629.0880137 wall=30.0 min，待续
+[2026-12-08 04:27:35] START V16_O_s98 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-08 04:40:54] DONE V16_O_s98 E=-2322.3806792 Ry 共 1 片 wall=13.3 min
+[2026-12-08 04:40:54] START V16_O_s102 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-08 04:56:52] DONE V16_O_s102 E=-2322.32507361 Ry 共 1 片 wall=16.0 min
+[2026-12-08 04:56:52] START V8Ti8_vc nat=16 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.12GB
+[2026-12-08 05:18:57] DONE V8Ti8_vc E=-2114.54679072 Ry 共 2 片 wall=22.1 min
+[2026-12-08 05:18:57] START V8Ti8_O nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
+[2026-12-08 05:34:38] DONE V8Ti8_O E=-2115.72885763 Ry 共 2 片 wall=15.7 min
+[2026-12-08 05:34:38] START V8Ti8_T nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
+[2026-12-08 05:44:15] DONE V8Ti8_T E=-2115.6714073 Ry 共 2 片 wall=9.6 min
+[2026-12-08 05:44:15] 预算用尽，停止起新任务
+[2026-12-08 05:44:15] 结束 —— 完成 57/60
