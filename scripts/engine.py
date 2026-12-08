@@ -302,7 +302,8 @@ def main():
             break
     total = len(tasks)
     log(f"结束 —— 完成 {len(st['done'])}/{total}")
-    sys.exit(0 if len(st["done"]) == total else 1)
+    # 预算到点/队列未跑完属于正常工作状态，不能算失败（否则 GitHub 每轮都发失败邮件）
+    sys.exit(0)
 
 
 if __name__ == "__main__":
