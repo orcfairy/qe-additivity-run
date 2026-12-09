@@ -115,8 +115,10 @@ def make_input(task, restart=False):
     ecutrho = ecut * CFG["dual"]
     degauss = task.get("degauss", CFG["degauss"])
     if task.get("kind") == "h2":
-        cell = [[15, 0, 0], [0, 15, 0], [0, 0, 15]]
-        pos = [(0.5, 0.5, 0.5), (0.5, 0.5, 0.5 + 0.74 / 15)]
+        box = task.get("box", 15.0)
+        bond = task.get("bond", 0.74)
+        cell = [[box, 0, 0], [0, box, 0], [0, 0, box]]
+        pos = [(0.5, 0.5, 0.5), (0.5, 0.5, 0.5 + bond / box)]
         species = ["H", "H"]
     elif task.get("structure") == "hcp":
         a = task.get("a0") or 2.95
@@ -154,6 +156,16 @@ def make_input(task, restart=False):
                 dmin = min(dmin, d2 ** 0.5)
             if dmin < 0.9:
                 raise RuntimeError(f"{task['tag']}: 间隙位与宿主原子重合 dmin={dmin:.3f} A")
+            hd = task.get("h_disp", 0.0)
+            if hd:
+                site_frac = (site_frac[0] + hd / cell[0][0], site_frac[1], site_frac[2])
+                dmin = 1e9
+                for hp in host:
+                    d2 = sum((min(abs(site_frac[k] - hp[k]), 1 - abs(site_frac[k] - hp[k])) * cell[k][k]) ** 2
+                             for k in range(3))
+                    dmin = min(dmin, d2 ** 0.5)
+                if dmin < 0.9:
+                    raise RuntimeError(f"{task['tag']}: H 位移后与宿主重合 dmin={dmin:.3f}")
             pos.append(site_frac)
             species.append("H")
     nat = len(pos)
@@ -175,8 +187,13 @@ def make_input(task, restart=False):
         lines.append(f"  max_seconds = {CFG['chunk_s']}")
     lines += ["/", "&SYSTEM", "  ibrav = 0", f"  nat = {nat}", f"  ntyp = {len(set(species))}",
               f"  ecutwfc = {ecut}", f"  ecutrho = {ecutrho}",
-              "  occupations = 'smearing'", "  smearing = 'mv'", f"  degauss = {degauss}",
-              "/", "&ELECTRONS", f"  conv_thr = {CFG['conv_thr']}", "  mixing_beta = 0.3", "/"]
+              "  occupations = 'smearing'", "  smearing = 'mv'", f"  degauss = {degauss}"]
+    if task.get("nspin") == 2:
+        lines += ["  nspin = 2"]
+        for i, sp in enumerate(dict.fromkeys(species), start=1):
+            lines.append(f"  starting_magnetization({i}) = {task.get('mag', 0.3)}")
+    lines += ["/", "&ELECTRONS", f"  conv_thr = {task.get('conv', CFG['conv_thr'])}",
+              f"  mixing_beta = {task.get('mixing', 0.3)}", "/"]
     if task["calc"] in ("relax", "vc-relax"):
         lines += ["&IONS", "  ion_dynamics = 'bfgs'", "/"]
     if task["calc"] == "vc-relax":
