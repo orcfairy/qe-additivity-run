@@ -158,7 +158,8 @@ def make_input(task, restart=False):
                 raise RuntimeError(f"{task['tag']}: 间隙位与宿主原子重合 dmin={dmin:.3f} A")
             hd = task.get("h_disp", 0.0)
             if hd:
-                site_frac = (site_frac[0] + hd / cell[0][0], site_frac[1], site_frac[2])
+                hvec = hd if isinstance(hd, (list, tuple)) else (hd, 0.0, 0.0)
+                site_frac = tuple(site_frac[k] + hvec[k] / cell[k][k] for k in range(3))
                 dmin = 1e9
                 for hp in host:
                     d2 = sum((min(abs(site_frac[k] - hp[k]), 1 - abs(site_frac[k] - hp[k])) * cell[k][k]) ** 2
@@ -200,7 +201,8 @@ def make_input(task, restart=False):
         lines += ["&CELL", "  cell_dynamics = 'bfgs'", "/"]
     lines.append("ATOMIC_SPECIES")
     for s in sorted(set(species)):
-        lines.append(f"  {s} {CFG['mass'][s]} {CFG['pseudo'][s]}")
+        ppname = (task.get("pp") or {}).get(s, CFG['pseudo'][s])
+        lines.append(f"  {s} {CFG['mass'][s]} {ppname}")
     lines.append("CELL_PARAMETERS angstrom")
     for v in cell:
         lines.append("  {:12.8f} {:12.8f} {:12.8f}".format(*v))

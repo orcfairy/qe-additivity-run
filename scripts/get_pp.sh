@@ -27,4 +27,16 @@ f52b6d4d1c606e5624b1dc7b2218f220  H.pbe-rrkjus_psl.1.0.0.UPF
 5db81b1e868ab7776c4564c113de050b  Zr_pbe_v1.uspp.F.UPF
 f8bbe9446314a3b8ea5d9f3e3836c939  Ta_pbe_v1.uspp.F.UPF
 EOF
+# 第二组：GBRV PBEsol 与 Nb-USPP（泛函/赝势家族交叉验证）
+GB="https://www.physics.rutgers.edu/gbrv"
+for f in v_pbesol_v1.4.uspp.F.UPF ti_pbesol_v1.4.uspp.F.UPF h_pbesol_v1.4.uspp.F.UPF nb_pbesol_v1.uspp.F.UPF nb_pbe_v1.uspp.F.UPF; do
+  curl -fL --retry 3 --connect-timeout 30 -o "$ROOT/pp/$f" "$GB/$f" || { echo "MISSING $f"; exit 1; }
+done
+cat >> "$ROOT/pp/MD5SUMS" <<'EOF2'
+681edcf157a34edce6362944b47969ab  v_pbesol_v1.4.uspp.F.UPF
+531645e322d654b80ea37800a7b4dc0d  ti_pbesol_v1.4.uspp.F.UPF
+ff26bc21b6066a3eda418b480c2a5ec0  h_pbesol_v1.4.uspp.F.UPF
+cc75c0469d1a0058e680afa1ffec7b3d  nb_pbesol_v1.uspp.F.UPF
+f07a8fa7c1049ef141ee5d23e212814b  nb_pbe_v1.uspp.F.UPF
+EOF2
 cd "$ROOT/pp" && md5sum -c MD5SUMS

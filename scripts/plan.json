@@ -5542,6 +5542,640 @@
    "mixing": 0.2,
    "_why": "数值路径 1e-9/mixing0.2",
    "_fam": "xval_num"
+  },
+  {
+   "tag": "V_bulk_pb",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "pp": {
+    "V": "v_pbesol_v1.4.uspp.F.UPF"
+   },
+   "_why": "PBEsol 泛函交叉 bulk",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "V_bulk_vc_pb",
+   "element": "V",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "pp": {
+    "V": "v_pbesol_v1.4.uspp.F.UPF"
+   },
+   "_why": "PBEsol 体积",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "V16_O_pb",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "pp": {
+    "V": "v_pbesol_v1.4.uspp.F.UPF"
+   },
+   "_why": "PBEsol O位溶解焓",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "Ti_bulk_pb",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "pp": {
+    "Ti": "ti_pbesol_v1.4.uspp.F.UPF"
+   },
+   "_why": "PBEsol 泛函交叉 bulk",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "Ti_bulk_vc_pb",
+   "element": "Ti",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "pp": {
+    "Ti": "ti_pbesol_v1.4.uspp.F.UPF"
+   },
+   "_why": "PBEsol 体积",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "Ti16_O_pb",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "pp": {
+    "Ti": "ti_pbesol_v1.4.uspp.F.UPF"
+   },
+   "_why": "PBEsol O位溶解焓",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "Nb_bulk_pb",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "pp": {
+    "Nb": "nb_pbesol_v1.uspp.F.UPF"
+   },
+   "_why": "PBEsol 泛函交叉 bulk",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "Nb_bulk_vc_pb",
+   "element": "Nb",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "pp": {
+    "Nb": "nb_pbesol_v1.uspp.F.UPF"
+   },
+   "_why": "PBEsol 体积",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "Nb16_O_pb",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "pp": {
+    "Nb": "nb_pbesol_v1.uspp.F.UPF"
+   },
+   "_why": "PBEsol O位溶解焓",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "h2_pb",
+   "kind": "h2",
+   "element": "H",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ],
+   "pp": {
+    "H": "h_pbesol_v1.4.uspp.F.UPF"
+   },
+   "_why": "PBEsol H2 参考",
+   "_fam": "xval_func"
+  },
+  {
+   "tag": "Nb_bulk_uspp",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "pp": {
+    "Nb": "nb_pbe_v1.uspp.F.UPF"
+   },
+   "_why": "USPP vs PAW",
+   "_fam": "xval_pp"
+  },
+  {
+   "tag": "Nb16_O_uspp",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "pp": {
+    "Nb": "nb_pbe_v1.uspp.F.UPF"
+   },
+   "_why": "USPP vs PAW",
+   "_fam": "xval_pp"
+  },
+  {
+   "tag": "V16_O_ph0",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "_why": "声子零点",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phx+",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phx-",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    -0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phy+",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phy-",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    -0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phz+",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phz-",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    -0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_ph0",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "_why": "声子零点",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phx+",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phx-",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    -0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phy+",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phy-",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    -0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phz+",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phz-",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    -0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_ph0",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "_why": "声子零点",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phx+",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phx-",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    -0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phy+",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phy-",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    -0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phz+",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phz-",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    -0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
   }
  ]
 }
