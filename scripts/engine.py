@@ -92,7 +92,11 @@ def interstitial(kind, n):
     if kind == "O":
         return (0.5 / n, 0.0, 0.0)
     if kind == "T":
-        return (0.25 / n, 0.25 / n, 0.25 / n)
+        # bcc 四面体：常规胞 (1/2,1/4,0)，4 个最近邻，距离 0.559a。
+        # 旧版写 (0.25,0.25,0.25) 是 fcc 的 T 位；在 bcc 中该点落在
+        # <111> 最近邻键中点（2 配位、0.433a），H-M 仅 1.31-1.43 A，
+        # 属结构性错误（2026-12-09 修正，旧 T 结果作废）。
+        return (0.5 / n, 0.25 / n, 0.0)
     raise ValueError(kind)
 
 
@@ -114,11 +118,27 @@ def make_input(task, restart=False):
         cell = [[15, 0, 0], [0, 15, 0], [0, 0, 15]]
         pos = [(0.5, 0.5, 0.5), (0.5, 0.5, 0.5 + 0.74 / 15)]
         species = ["H", "H"]
+    elif task.get("structure") == "hcp":
+        a = task.get("a0") or 2.95
+        c = task.get("c") or a * (task.get("c_over_a") or 1.588)
+        cell = [[a, 0, 0], [-a / 2, a * (3 ** 0.5) / 2, 0], [0, 0, c]]
+        pos = [(0, 0, 0), (1.0 / 3, 2.0 / 3, 0.5)]
+        species = [el, el]
+        nat_h = len(pos)
     else:
         n = task["n"]
         a0 = task.get("a0") or CFG["a0"][el]
         a0 = a0 * task.get("strain", 1.0)
         cell, host, host_species = bcc_supercell(a0, n, task.get("comp"))
+        if task.get("arrangement"):          # L2 构型采样：显式给出 16 个位点的元素
+            arr = list(task["arrangement"])
+            if len(arr) != len(host):
+                raise RuntimeError(f"{task['tag']}: arrangement 长度 {len(arr)} != 宿主 {len(host)}")
+            host_species = arr
+            uniq = {e: arr.count(e) for e in set(arr)}
+            for e, c in task.get("comp", {}).items():
+                if uniq.get(e, 0) != c:
+                    raise RuntimeError(f"{task['tag']}: 成分不符 {uniq} vs comp {task['comp']}")
         species = list(host_species) if host_species else [el] * len(host)
         pos = list(host)
         if task.get("site"):
@@ -168,8 +188,14 @@ def make_input(task, restart=False):
     for v in cell:
         lines.append("  {:12.8f} {:12.8f} {:12.8f}".format(*v))
     lines.append("ATOMIC_POSITIONS crystal")
+    fix_host = bool(task.get("fix_host"))
     for s, p in zip(species, pos):
-        lines.append("  {:<3s} {:10.8f} {:10.8f} {:10.8f}".format(s, *p))
+        if fix_host and s != "H":
+            lines.append("  {:<3s} {:10.8f} {:10.8f} {:10.8f}  0 0 0".format(s, *p))
+        elif fix_host:
+            lines.append("  {:<3s} {:10.8f} {:10.8f} {:10.8f}  1 1 1".format(s, *p))
+        else:
+            lines.append("  {:<3s} {:10.8f} {:10.8f} {:10.8f}".format(s, *p))
     lines.append("K_POINTS automatic")
     lines.append("  {} {} {} 0 0 0".format(*task["k"]))
     return "\n".join(lines) + "\n", nat, mem
@@ -229,10 +255,19 @@ def run_task(tag, task, st):
     env["OMP_NUM_THREADS"] = str(CFG["omp"])
     if LIBDIR:
         env["LD_LIBRARY_PATH"] = LIBDIR + ":" + env.get("LD_LIBRARY_PATH", "")
+    st["chunks"][tag] = n_chunk + 1
+    save_state(st)   # 先持久化分片计数：沙箱随时可能被回收，保证下次能 restart 续算
     of = os.path.join(wdir, f"out_{n_chunk+1}.txt")
     with open(of, "w") as fo:
         p = subprocess.run([PW_BIN, "-in", "pw.in"], cwd=wdir, env=env, stdout=fo, stderr=subprocess.STDOUT)
     wall = time.time() - t0
+    # 留档：把 QE 的结构快照 data-file-schema.xml 复制到任务目录，避免 tmp 被清理后丢失最终结构/晶胞
+    schema = os.path.join(wdir, "tmp", tag + ".save", "data-file-schema.xml")
+    if os.path.exists(schema):
+        try:
+            shutil.copyfile(schema, os.path.join(wdir, "schema.xml"))
+        except Exception:
+            pass
     text = open(of, errors="ignore").read()
     d = parse_out(text)
     d["returncode"] = p.returncode
@@ -284,7 +319,7 @@ def main():
                 log(f"ERROR {tag}: {e}")
                 st["failed"][tag] = st["failed"].get(tag, 0) + 1
                 save_state(st)
-                continue
+                break
             if status == "done":
                 st["done"][tag] = {"etot_ry": d.get("etot_ry"), "chunks": st.get("chunks", {}).get(tag, 0)}
                 progressed = True
@@ -293,6 +328,9 @@ def main():
             else:
                 st["failed"][tag] = st["failed"].get(tag, 0) + 1
             save_state(st)
+            # 深度优先：一轮只推一个任务，直到它 bfgs 收敛再换下一个，
+            # 避免 18 个任务全停在半成品、云电脑停机时无一条完整结果可用。
+            break
         if not progressed:
             log(f"第 {p+1} 轮无进展，退出")
             break
@@ -302,8 +340,7 @@ def main():
             break
     total = len(tasks)
     log(f"结束 —— 完成 {len(st['done'])}/{total}")
-    # 预算到点/队列未跑完属于正常工作状态，不能算失败（否则 GitHub 每轮都发失败邮件）
-    sys.exit(0)
+    sys.exit(0 if len(st["done"]) == total else 1)
 
 
 if __name__ == "__main__":

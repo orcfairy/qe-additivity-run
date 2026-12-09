@@ -13,7 +13,7 @@ for i in 1 2 3; do
 done
 tar xzf "$TP" -C /tmp
 
-for f in v_pbe_v1.4.uspp.F.UPF ti_pbe_v1.4.uspp.F.UPF Nb.pbe-spn-kjpaw_psl.0.3.0.UPF H.pbe-rrkjus_psl.1.0.0.UPF; do
+for f in v_pbe_v1.4.uspp.F.UPF ti_pbe_v1.4.uspp.F.UPF Nb.pbe-spn-kjpaw_psl.0.3.0.UPF H.pbe-rrkjus_psl.1.0.0.UPF Zr_pbe_v1.uspp.F.UPF Ta_pbe_v1.uspp.F.UPF; do
   src="$(find /tmp -maxdepth 2 -name "$f" | head -1)"
   [ -n "$src" ] || { echo "MISSING $f in SSSP archive"; exit 1; }
   cp "$src" "$ROOT/pp/$f"
@@ -24,5 +24,7 @@ cat > "$ROOT/pp/MD5SUMS" <<'EOF'
 88a00a6731bd790ddea75d31a80cb452  ti_pbe_v1.4.uspp.F.UPF
 411d72ad547312f8017e2943ceca08cc  Nb.pbe-spn-kjpaw_psl.0.3.0.UPF
 f52b6d4d1c606e5624b1dc7b2218f220  H.pbe-rrkjus_psl.1.0.0.UPF
+5db81b1e868ab7776c4564c113de050b  Zr_pbe_v1.uspp.F.UPF
+f8bbe9446314a3b8ea5d9f3e3836c939  Ta_pbe_v1.uspp.F.UPF
 EOF
 cd "$ROOT/pp" && md5sum -c MD5SUMS
