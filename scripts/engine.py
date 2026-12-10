@@ -359,7 +359,15 @@ def main():
             break
     total = len(tasks)
     log(f"结束 —— 完成 {len(st['done'])}/{total}")
-    sys.exit(0 if len(st["done"]) == total else 1)
+    # 预算/轮次到点属正常收工：未完成任务留待下一次 run；
+    # 仅当存在真正失败（重试次数用尽）时才返回非零，便于把“真异常”与“没跑完”区分开。
+    pending = [t for t in tasks if t["tag"] not in st["done"]]
+    dead = [t["tag"] for t in pending if st["failed"].get(t["tag"], 0) >= CFG.get("max_retry", 3)]
+    if dead:
+        log(f"失败任务（重试用尽）{len(dead)} 项: {dead[:5]}")
+        sys.exit(1)
+    log("预算/轮次到点，正常返回 0")
+    sys.exit(0 if len(st["done"]) == total else 0)
 
 
 if __name__ == "__main__":
