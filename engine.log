@@ -297,3 +297,33 @@
 [2026-12-11 11:25:32] 预算用尽，停止起新任务
 [2026-12-11 11:25:32] 结束 —— 完成 75/297
 [2026-12-11 11:25:32] 预算/轮次到点，正常返回 0
+[2026-12-11 23:34:19] pw.x = /home/runner/qeinst/bin/pw.x; queue size=297 done=75 budget=330 min
+[2026-12-11 23:34:19] START V16_O_ce80 nat=17 ecut=80 k=[2, 2, 2] 片=1 restart=False mem~0.27GB
+[2026-12-12 00:04:19] CHUNK V16_O_ce80 第 1 片 E=-2322.38553511 wall=30.0 min，待续
+[2026-12-12 00:04:19] START V16_O_ce80 nat=17 ecut=80 k=[2, 2, 2] 片=2 restart=True mem~0.27GB
+[2026-12-12 00:15:40] DONE V16_O_ce80 E=-2322.42517446 Ry 共 2 片 wall=11.3 min
+[2026-12-12 00:15:40] START V16_O_ck3 nat=17 ecut=70 k=[3, 3, 3] 片=1 restart=False mem~0.22GB
+[2026-12-12 00:41:31] DONE V16_O_ck3 E=-2322.31731224 Ry 共 1 片 wall=25.9 min
+[2026-12-12 00:41:31] START V16_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=1 restart=False mem~0.22GB
+[2026-12-12 01:03:33] DONE V16_T_a70k3 E=-2322.35907084 Ry 共 1 片 wall=22.0 min
+[2026-12-12 01:03:33] START V8Ti8_O_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=1 restart=False mem~0.22GB
+[2026-12-12 01:33:34] CHUNK V8Ti8_O_a70k3 第 1 片 E=-2115.59056898 wall=30.0 min，待续
+[2026-12-12 01:33:34] START V8Ti8_O_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=2 restart=True mem~0.22GB
+[2026-12-12 02:03:35] CHUNK V8Ti8_O_a70k3 第 2 片 E=-2115.72982929 wall=30.0 min，待续
+[2026-12-12 02:03:35] START V8Ti8_O_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=3 restart=True mem~0.22GB
+[2026-12-12 02:09:30] DONE V8Ti8_O_a70k3 E=-2115.73663163 Ry 共 3 片 wall=5.9 min
+[2026-12-12 02:09:30] START V8Nb8_O_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=1 restart=False mem~0.22GB
+[2026-12-12 02:39:30] CHUNK V8Nb8_O_a70k3 第 1 片 E=-3835.75333787 wall=30.0 min，待续
+[2026-12-12 02:39:30] START V8Nb8_O_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=2 restart=True mem~0.22GB
+[2026-12-12 03:06:01] DONE V8Nb8_O_a70k3 E=-3835.85411847 Ry 共 2 片 wall=26.5 min
+[2026-12-12 03:06:01] START Ti8Nb8_O_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=1 restart=False mem~0.22GB
+[2026-12-12 03:36:02] CHUNK Ti8Nb8_O_a70k3 第 1 片 E=-3629.23792157 wall=30.0 min，待续
+[2026-12-12 03:36:02] START Ti8Nb8_O_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=2 restart=True mem~0.22GB
+[2026-12-12 04:06:03] CHUNK Ti8Nb8_O_a70k3 第 2 片 E=-3629.26992869 wall=30.0 min，待续
+[2026-12-12 04:06:03] START Ti8Nb8_O_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=3 restart=True mem~0.22GB
+[2026-12-12 04:36:05] CHUNK Ti8Nb8_O_a70k3 第 3 片 E=-3629.28241002 wall=30.0 min，待续
+[2026-12-12 04:36:05] START Ti8Nb8_O_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=4 restart=True mem~0.22GB
+[2026-12-12 05:06:07] CHUNK Ti8Nb8_O_a70k3 第 4 片 E=-3629.28374612 wall=30.0 min，待续
+[2026-12-12 05:06:07] 预算用尽，停止起新任务
+[2026-12-12 05:06:07] 结束 —— 完成 80/297
+[2026-12-12 05:06:07] 预算/轮次到点，正常返回 0
