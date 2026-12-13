@@ -308,6 +308,7 @@ def run_task(tag, task, st):
 
 
 def main():
+    global PLAN
     budget = float(os.environ.get("MAX_MINUTES", 330)) * 60
     t_start = time.time()
     if not PW_BIN or not os.path.exists(PW_BIN):

@@ -64,7 +64,12 @@ jobs:
           git add -f RESULTS scripts/state.json scripts/plan.json engine.log 2>/dev/null || true
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "results: run ${{ github.run_number }}"
-          git push
+          if ! git push; then
+            echo "push 被拒，fetch+rebase 后重试"
+            git fetch origin main
+            git rebase -X theirs origin/main || { git rebase --abort; exit 1; }
+            git push
+          fi
 
       - name: collect outputs
         if: always()
