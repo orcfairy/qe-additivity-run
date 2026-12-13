@@ -61,7 +61,7 @@ jobs:
         run: |
           git config user.name qe-bot
           git config user.email qe-bot@users.noreply.github.com
-          git add -f RESULTS scripts/state.json engine.log 2>/dev/null || true
+          git add -f RESULTS scripts/state.json scripts/plan.json engine.log 2>/dev/null || true
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "results: run ${{ github.run_number }}"
           git push

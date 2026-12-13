@@ -314,6 +314,15 @@ def main():
         log(f"FATAL pw.x 找不到: {PW_BIN}")
         sys.exit(2)
     st = load_state()
+    # 队列自动续料：待办不足时按既有维度补料（失败不阻断计算）
+    try:
+        import refill
+        n_add = refill.maybe_refill(os.path.join(ROOT, "plan.json"),
+                                    os.path.join(ROOT, "state.json"), log=log)
+        if n_add:
+            PLAN = json.load(open(os.path.join(ROOT, "plan.json")))
+    except Exception as e:
+        log(f"[refill] 跳过（{type(e).__name__}: {e}）")
     tasks = PLAN["tasks"]
     log(f"pw.x = {PW_BIN}; queue size={len(tasks)} done={len(st['done'])} budget={budget/60:.0f} min")
     max_passes = CFG.get("max_passes", 200)
