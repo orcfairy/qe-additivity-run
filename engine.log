@@ -385,3 +385,29 @@
 [2026-12-13 17:24:22] 预算用尽，停止起新任务
 [2026-12-13 17:24:22] 结束 —— 完成 86/303
 [2026-12-13 17:24:22] 预算/轮次到点，正常返回 0
+[2026-12-13 21:40:38] pw.x = /home/runner/qeinst/bin/pw.x; queue size=303 done=86 budget=330 min
+[2026-12-13 21:40:38] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=4 restart=False mem~1.30GB
+[2026-12-13 22:10:49] CHUNK Ti54_O 第 4 片 E=-6440.31028384 wall=30.2 min，待续
+[2026-12-13 22:10:49] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=5 restart=True mem~1.30GB
+[2026-12-13 22:41:05] CHUNK Ti54_O 第 5 片 E=-6440.32134274 wall=30.3 min，待续
+[2026-12-13 22:41:05] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=6 restart=True mem~1.30GB
+[2026-12-13 23:11:06] CHUNK Ti54_O 第 6 片 E=-6440.33024134 wall=30.0 min，待续
+[2026-12-13 23:11:06] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=7 restart=True mem~1.30GB
+[2026-12-13 23:41:13] CHUNK Ti54_O 第 7 片 E=-6440.33866751 wall=30.1 min，待续
+[2026-12-13 23:41:13] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=8 restart=True mem~1.30GB
+[2026-12-14 00:11:36] CHUNK Ti54_O 第 8 片 E=-6440.3463193 wall=30.4 min，待续
+[2026-12-14 00:11:36] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=9 restart=True mem~1.30GB
+[2026-12-14 00:41:40] CHUNK Ti54_O 第 9 片 E=-6440.35085303 wall=30.1 min，待续
+[2026-12-14 00:41:40] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=10 restart=True mem~1.30GB
+[2026-12-14 01:11:54] CHUNK Ti54_O 第 10 片 E=-6440.35878282 wall=30.2 min，待续
+[2026-12-14 01:11:54] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=11 restart=True mem~1.30GB
+[2026-12-14 01:42:16] CHUNK Ti54_O 第 11 片 E=-6440.36855634 wall=30.4 min，待续
+[2026-12-14 01:42:16] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=12 restart=True mem~1.30GB
+[2026-12-14 02:12:28] CHUNK Ti54_O 第 12 片 E=-6440.38307698 wall=30.2 min，待续
+[2026-12-14 02:12:28] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=13 restart=True mem~1.30GB
+[2026-12-14 02:44:14] CHUNK Ti54_O 第 13 片 E=-6440.39411087 wall=31.8 min，待续
+[2026-12-14 02:44:14] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=14 restart=True mem~1.30GB
+[2026-12-14 03:14:23] CHUNK Ti54_O 第 14 片 E=-6440.41287467 wall=30.1 min，待续
+[2026-12-14 03:14:23] 预算用尽，停止起新任务
+[2026-12-14 03:14:23] 结束 —— 完成 86/303
+[2026-12-14 03:14:23] 预算/轮次到点，正常返回 0
