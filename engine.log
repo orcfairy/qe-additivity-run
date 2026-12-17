@@ -515,3 +515,29 @@
 [2026-12-16 22:48:22] 预算用尽，停止起新任务
 [2026-12-16 22:48:22] 结束 —— 完成 86/303
 [2026-12-16 22:48:22] 预算/轮次到点，正常返回 0
+[2026-12-17 00:06:52] pw.x = /home/runner/qeinst/bin/pw.x; queue size=303 done=86 budget=330 min
+[2026-12-17 00:06:52] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=59 restart=False mem~1.30GB
+[2026-12-17 00:37:05] CHUNK Ti54_O 第 59 片 E=-6440.31028384 wall=30.2 min，待续
+[2026-12-17 00:37:05] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=60 restart=True mem~1.30GB
+[2026-12-17 01:07:06] CHUNK Ti54_O 第 60 片 E=-6440.32134274 wall=30.0 min，待续
+[2026-12-17 01:07:06] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=61 restart=True mem~1.30GB
+[2026-12-17 01:37:12] CHUNK Ti54_O 第 61 片 E=-6440.33866726 wall=30.1 min，待续
+[2026-12-17 01:37:12] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=62 restart=True mem~1.30GB
+[2026-12-17 02:07:13] CHUNK Ti54_O 第 62 片 E=-6440.3463221 wall=30.0 min，待续
+[2026-12-17 02:07:13] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=63 restart=True mem~1.30GB
+[2026-12-17 02:37:18] CHUNK Ti54_O 第 63 片 E=-6440.35881232 wall=30.1 min，待续
+[2026-12-17 02:37:18] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=64 restart=True mem~1.30GB
+[2026-12-17 03:07:24] CHUNK Ti54_O 第 64 片 E=-6440.37652176 wall=30.1 min，待续
+[2026-12-17 03:07:24] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=65 restart=True mem~1.30GB
+[2026-12-17 03:37:37] CHUNK Ti54_O 第 65 片 E=-6440.39511269 wall=30.2 min，待续
+[2026-12-17 03:37:37] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=66 restart=True mem~1.30GB
+[2026-12-17 04:08:03] CHUNK Ti54_O 第 66 片 E=-6440.41381893 wall=30.4 min，待续
+[2026-12-17 04:08:03] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=67 restart=True mem~1.30GB
+[2026-12-17 04:39:02] CHUNK Ti54_O 第 67 片 E=-6440.43182843 wall=31.0 min，待续
+[2026-12-17 04:39:02] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=68 restart=True mem~1.30GB
+[2026-12-17 05:09:08] CHUNK Ti54_O 第 68 片 E=-6440.44716141 wall=30.1 min，待续
+[2026-12-17 05:09:08] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=69 restart=True mem~1.30GB
+[2026-12-17 05:39:11] CHUNK Ti54_O 第 69 片 E=-6440.45655356 wall=30.0 min，待续
+[2026-12-17 05:39:11] 预算用尽，停止起新任务
+[2026-12-17 05:39:11] 结束 —— 完成 86/303
+[2026-12-17 05:39:11] 预算/轮次到点，正常返回 0
