@@ -62,6 +62,8 @@ jobs:
           git config user.name qe-bot
           git config user.email qe-bot@users.noreply.github.com
           git add -f RESULTS scripts/state.json scripts/plan.json engine.log 2>/dev/null || true
+          # 原始 QE 输出（out_*.txt / pw.in）同样入库，供每小时归档到飞书云盘
+          find calc -maxdepth 2 -type f \( -name 'out_*.txt' -o -name 'pw.in' \) -print0 2>/dev/null | xargs -0 -r git add -f
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
           git commit -m "results: run ${{ github.run_number }}"
           if ! git push; then
@@ -80,5 +82,7 @@ jobs:
             RESULTS/
             scripts/state.json
             engine.log
+            calc/**/out_*.txt
+            calc/**/pw.in
           retention-days: 30
           if-no-files-found: warn
