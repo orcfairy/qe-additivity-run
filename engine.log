@@ -671,55 +671,55 @@
 [2026-12-19 04:47:52] 预算用尽，停止起新任务
 [2026-12-19 04:47:52] 结束 —— 完成 86/303
 [2026-12-19 04:47:52] 预算/轮次到点，正常返回 0
-[2026-12-19 05:15:28] pw.x = /home/runner/qeinst/bin/pw.x; queue size=303 done=86 budget=330 min
-[2026-12-19 05:15:28] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=125 restart=False mem~1.30GB
-[2026-12-19 05:45:36] CHUNK Ti54_O 第 125 片 E=-6440.31028384 wall=30.1 min，待续
-[2026-12-19 05:45:36] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=126 restart=True mem~1.30GB
-[2026-12-19 06:15:43] CHUNK Ti54_O 第 126 片 E=-6440.32134274 wall=30.1 min，待续
-[2026-12-19 06:15:43] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=127 restart=True mem~1.30GB
-[2026-12-19 06:46:03] CHUNK Ti54_O 第 127 片 E=-6440.33024137 wall=30.3 min，待续
-[2026-12-19 06:46:03] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=128 restart=True mem~1.30GB
-[2026-12-19 07:16:15] CHUNK Ti54_O 第 128 片 E=-6440.34331107 wall=30.2 min，待续
-[2026-12-19 07:16:15] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=129 restart=True mem~1.30GB
-[2026-12-19 07:46:16] CHUNK Ti54_O 第 129 片 E=-6440.34632288 wall=30.0 min，待续
-[2026-12-19 07:46:16] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=130 restart=True mem~1.30GB
-[2026-12-19 08:16:44] CHUNK Ti54_O 第 130 片 E=-6440.35880934 wall=30.5 min，待续
-[2026-12-19 08:16:44] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=131 restart=True mem~1.30GB
-[2026-12-19 08:46:52] CHUNK Ti54_O 第 131 片 E=-6440.37651863 wall=30.1 min，待续
-[2026-12-19 08:46:52] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=132 restart=True mem~1.30GB
-[2026-12-19 09:16:56] CHUNK Ti54_O 第 132 片 E=-6440.3835854 wall=30.1 min，待续
-[2026-12-19 09:16:56] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=133 restart=True mem~1.30GB
-[2026-12-19 09:46:59] CHUNK Ti54_O 第 133 片 E=-6440.40508431 wall=30.1 min，待续
-[2026-12-19 09:46:59] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=134 restart=True mem~1.30GB
-[2026-12-19 10:17:04] CHUNK Ti54_O 第 134 片 E=-6440.42210346 wall=30.1 min，待续
-[2026-12-19 10:17:04] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=135 restart=True mem~1.30GB
-[2026-12-19 10:47:23] CHUNK Ti54_O 第 135 片 E=-6440.43168397 wall=30.3 min，待续
-[2026-12-19 10:47:23] 预算用尽，停止起新任务
-[2026-12-19 10:47:23] 结束 —— 完成 86/303
-[2026-12-19 10:47:23] 预算/轮次到点，正常返回 0
-[2026-12-19 16:20:02] pw.x = /home/runner/qeinst/bin/pw.x; queue size=303 done=86 budget=330 min
-[2026-12-19 16:20:02] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=136 restart=False mem~1.30GB
-[2026-12-19 16:50:14] CHUNK Ti54_O 第 136 片 E=-6440.31028384 wall=30.2 min，待续
-[2026-12-19 16:50:14] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=137 restart=True mem~1.30GB
-[2026-12-19 17:20:33] CHUNK Ti54_O 第 137 片 E=-6440.32134274 wall=30.3 min，待续
-[2026-12-19 17:20:33] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=138 restart=True mem~1.30GB
-[2026-12-19 17:50:41] CHUNK Ti54_O 第 138 片 E=-6440.33024134 wall=30.1 min，待续
-[2026-12-19 17:50:41] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=139 restart=True mem~1.30GB
-[2026-12-19 18:21:23] CHUNK Ti54_O 第 139 片 E=-6440.33866751 wall=30.7 min，待续
-[2026-12-19 18:21:23] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=140 restart=True mem~1.30GB
-[2026-12-19 18:51:45] CHUNK Ti54_O 第 140 片 E=-6440.34632221 wall=30.4 min，待续
-[2026-12-19 18:51:45] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=141 restart=True mem~1.30GB
-[2026-12-19 19:21:50] CHUNK Ti54_O 第 141 片 E=-6440.35086476 wall=30.1 min，待续
-[2026-12-19 19:21:50] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=142 restart=True mem~1.30GB
-[2026-12-19 19:52:01] CHUNK Ti54_O 第 142 片 E=-6440.35881105 wall=30.2 min，待续
-[2026-12-19 19:52:01] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=143 restart=True mem~1.30GB
-[2026-12-19 20:22:38] CHUNK Ti54_O 第 143 片 E=-6440.36856908 wall=30.6 min，待续
-[2026-12-19 20:22:38] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=144 restart=True mem~1.30GB
-[2026-12-19 20:52:53] CHUNK Ti54_O 第 144 片 E=-6440.38340832 wall=30.3 min，待续
-[2026-12-19 20:52:53] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=145 restart=True mem~1.30GB
-[2026-12-19 21:23:09] CHUNK Ti54_O 第 145 片 E=-6440.39474081 wall=30.3 min，待续
-[2026-12-19 21:23:09] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=146 restart=True mem~1.30GB
-[2026-12-19 21:53:19] CHUNK Ti54_O 第 146 片 E=-6440.4047788 wall=30.2 min，待续
-[2026-12-19 21:53:19] 预算用尽，停止起新任务
-[2026-12-19 21:53:19] 结束 —— 完成 86/303
-[2026-12-19 21:53:19] 预算/轮次到点，正常返回 0
+[2026-12-19 10:47:37] pw.x = /home/runner/qeinst/bin/pw.x; queue size=303 done=86 budget=330 min
+[2026-12-19 10:47:37] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=125 restart=False mem~1.30GB
+[2026-12-19 11:17:38] CHUNK Ti54_O 第 125 片 E=-6440.31028384 wall=30.0 min，待续
+[2026-12-19 11:17:38] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=126 restart=True mem~1.30GB
+[2026-12-19 11:47:56] CHUNK Ti54_O 第 126 片 E=-6440.32134274 wall=30.3 min，待续
+[2026-12-19 11:47:56] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=127 restart=True mem~1.30GB
+[2026-12-19 12:18:12] CHUNK Ti54_O 第 127 片 E=-6440.33866726 wall=30.3 min，待续
+[2026-12-19 12:18:12] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=128 restart=True mem~1.30GB
+[2026-12-19 12:48:26] CHUNK Ti54_O 第 128 片 E=-6440.34331171 wall=30.2 min，待续
+[2026-12-19 12:48:26] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=129 restart=True mem~1.30GB
+[2026-12-19 13:18:36] CHUNK Ti54_O 第 129 片 E=-6440.35085937 wall=30.2 min，待续
+[2026-12-19 13:18:36] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=130 restart=True mem~1.30GB
+[2026-12-19 13:48:39] CHUNK Ti54_O 第 130 片 E=-6440.35880765 wall=30.0 min，待续
+[2026-12-19 13:48:39] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=131 restart=True mem~1.30GB
+[2026-12-19 14:18:58] CHUNK Ti54_O 第 131 片 E=-6440.37651688 wall=30.3 min，待续
+[2026-12-19 14:18:58] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=132 restart=True mem~1.30GB
+[2026-12-19 14:49:18] CHUNK Ti54_O 第 132 片 E=-6440.38352566 wall=30.3 min，待续
+[2026-12-19 14:49:18] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=133 restart=True mem~1.30GB
+[2026-12-19 15:19:30] CHUNK Ti54_O 第 133 片 E=-6440.40499452 wall=30.2 min，待续
+[2026-12-19 15:19:30] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=134 restart=True mem~1.30GB
+[2026-12-19 15:49:36] CHUNK Ti54_O 第 134 片 E=-6440.41375806 wall=30.1 min，待续
+[2026-12-19 15:49:36] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=135 restart=True mem~1.30GB
+[2026-12-19 16:19:47] CHUNK Ti54_O 第 135 片 E=-6440.43140603 wall=30.2 min，待续
+[2026-12-19 16:19:47] 预算用尽，停止起新任务
+[2026-12-19 16:19:47] 结束 —— 完成 86/303
+[2026-12-19 16:19:47] 预算/轮次到点，正常返回 0
+[2026-12-19 21:53:35] pw.x = /home/runner/qeinst/bin/pw.x; queue size=303 done=86 budget=330 min
+[2026-12-19 21:53:35] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=136 restart=False mem~1.30GB
+[2026-12-19 22:23:57] CHUNK Ti54_O 第 136 片 E=-6440.31028384 wall=30.4 min，待续
+[2026-12-19 22:23:57] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=137 restart=True mem~1.30GB
+[2026-12-19 22:54:01] CHUNK Ti54_O 第 137 片 E=-6440.32134274 wall=30.1 min，待续
+[2026-12-19 22:54:01] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=138 restart=True mem~1.30GB
+[2026-12-19 23:24:13] CHUNK Ti54_O 第 138 片 E=-6440.33024134 wall=30.2 min，待续
+[2026-12-19 23:24:13] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=139 restart=True mem~1.30GB
+[2026-12-19 23:54:32] CHUNK Ti54_O 第 139 片 E=-6440.34331137 wall=30.3 min，待续
+[2026-12-19 23:54:32] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=140 restart=True mem~1.30GB
+[2026-12-20 00:24:46] CHUNK Ti54_O 第 140 片 E=-6440.34632172 wall=30.2 min，待续
+[2026-12-20 00:24:46] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=141 restart=True mem~1.30GB
+[2026-12-20 00:54:51] CHUNK Ti54_O 第 141 片 E=-6440.35881691 wall=30.1 min，待续
+[2026-12-20 00:54:51] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=142 restart=True mem~1.30GB
+[2026-12-20 01:24:58] CHUNK Ti54_O 第 142 片 E=-6440.36856064 wall=30.1 min，待续
+[2026-12-20 01:24:58] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=143 restart=True mem~1.30GB
+[2026-12-20 01:55:04] CHUNK Ti54_O 第 143 片 E=-6440.37651441 wall=30.1 min，待续
+[2026-12-20 01:55:04] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=144 restart=True mem~1.30GB
+[2026-12-20 02:25:20] CHUNK Ti54_O 第 144 片 E=-6440.39515926 wall=30.3 min，待续
+[2026-12-20 02:25:20] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=145 restart=True mem~1.30GB
+[2026-12-20 02:55:31] CHUNK Ti54_O 第 145 片 E=-6440.40516902 wall=30.2 min，待续
+[2026-12-20 02:55:31] START Ti54_O nat=55 ecut=50 k=[1, 1, 1] 片=146 restart=True mem~1.30GB
+[2026-12-20 03:25:33] CHUNK Ti54_O 第 146 片 E=-6440.42224768 wall=30.0 min，待续
+[2026-12-20 03:25:33] 预算用尽，停止起新任务
+[2026-12-20 03:25:33] 结束 —— 完成 86/303
+[2026-12-20 03:25:33] 预算/轮次到点，正常返回 0
