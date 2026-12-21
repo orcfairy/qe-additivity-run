@@ -1,5 +1,5 @@
 
-     Program PWSCF v.7.6 starts on 20Dec2026 at 20:21:43 
+     Program PWSCF v.7.6 starts on 21Dec2026 at  1:55: 1 
         Git branch: develop
         Last git commit: 61569eb480231b649c47f631df9c5c83537df461
         Last git commit date: Thu Jul 9 07:49:41 2026 +0000
@@ -15,7 +15,7 @@
      http://www.quantum-espresso.org/quote
 
      Serial multi-threaded version, running on    2 processor cores
-     13254 MiB available memory on the printing compute node when the environment starts
+     13139 MiB available memory on the printing compute node when the environment starts
 
      Reading input from pw.in
 
@@ -462,232 +462,28 @@
 
      negative rho (up, down):  3.632E-02 0.000E+00
      Starting wfcs from file
-     Calculation restarted from scf iteration #    17
+     Calculation restarted from scf iteration #    29
 
-     total cpu time spent up to now is        7.0 secs
+     total cpu time spent up to now is        5.8 secs
 
-     per-process dynamical memory:  1194.6 Mb
+     per-process dynamical memory:  1194.7 Mb
 
      Self-consistent Calculation
 
-     iteration # 17     ecut=    50.00 Ry     beta= 0.30
+     iteration # 29     ecut=    50.00 Ry     beta= 0.30
      Calculation restarted from end of k-point loop
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          3521 MiB given to the printing process from OS
+          3522 MiB given to the printing process from OS
           1166 MiB allocation reported by mallinfo(arena+hblkhd)
-         12450 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  3.39E-09,  avg # of iterations =  4.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is       18.5 secs
-
-     total energy              =   -6440.33023972 Ry
-     estimated scf accuracy    <       0.00003399 Ry
-
-     iteration # 18     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4492 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11678 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  3.39E-09,  avg # of iterations =  2.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is       53.9 secs
-
-     total energy              =   -6440.33023999 Ry
-     estimated scf accuracy    <       0.00001688 Ry
-
-     iteration # 19     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11375 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  2.60E-09,  avg # of iterations =  4.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is       89.5 secs
-
-     total energy              =   -6440.33024042 Ry
-     estimated scf accuracy    <       0.00000767 Ry
-
-     iteration # 20     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11721 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  1.18E-09,  avg # of iterations =  5.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is      130.1 secs
-
-     total energy              =   -6440.33024125 Ry
-     estimated scf accuracy    <       0.00000530 Ry
-
-     iteration # 21     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11707 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  8.17E-10,  avg # of iterations =  2.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is      165.7 secs
-
-     total energy              =   -6440.33024123 Ry
-     estimated scf accuracy    <       0.00000559 Ry
-
-     iteration # 22     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11484 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  8.17E-10,  avg # of iterations =  1.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is      197.7 secs
-
-     total energy              =   -6440.33024122 Ry
-     estimated scf accuracy    <       0.00000423 Ry
-
-     iteration # 23     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11394 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  6.52E-10,  avg # of iterations =  2.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is      233.0 secs
-
-     total energy              =   -6440.33024115 Ry
-     estimated scf accuracy    <       0.00000139 Ry
-
-     iteration # 24     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11703 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  2.15E-10,  avg # of iterations =  5.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is      270.6 secs
-
-     total energy              =   -6440.33024122 Ry
-     estimated scf accuracy    <       0.00000256 Ry
-
-     iteration # 25     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11498 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  2.15E-10,  avg # of iterations =  5.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is      311.1 secs
-
-     total energy              =   -6440.33024137 Ry
-     estimated scf accuracy    <       0.00000168 Ry
-
-     iteration # 26     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11932 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  2.15E-10,  avg # of iterations =  1.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is      343.3 secs
-
-     total energy              =   -6440.33024136 Ry
-     estimated scf accuracy    <       0.00000102 Ry
-
-     iteration # 27     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11546 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  1.58E-10,  avg # of iterations =  1.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is      375.2 secs
-
-     total energy              =   -6440.33024127 Ry
-     estimated scf accuracy    <       0.00000070 Ry
-
-     iteration # 28     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11449 MiB available memory on the node where the printing process lives
-------------------
-     ethr =  1.08E-10,  avg # of iterations =  5.0
-
-     negative rho (up, down):  3.632E-02 0.000E+00
-
-     total cpu time spent up to now is      414.4 secs
-
-     total energy              =   -6440.33024132 Ry
-     estimated scf accuracy    <       0.00000044 Ry
-
-     iteration # 29     ecut=    50.00 Ry     beta= 0.30
-     Davidson diagonalization with overlap
-
----- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
-          1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11708 MiB available memory on the node where the printing process lives
+         12308 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  6.85E-11,  avg # of iterations =  4.0
 
      negative rho (up, down):  3.632E-02 0.000E+00
 
-     total cpu time spent up to now is      450.7 secs
+     total cpu time spent up to now is       15.5 secs
 
      total energy              =   -6440.33024134 Ry
      estimated scf accuracy    <       0.00000012 Ry
@@ -696,15 +492,15 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
+          4493 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11681 MiB available memory on the node where the printing process lives
+         11353 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.86E-11,  avg # of iterations =  4.0
 
      negative rho (up, down):  3.632E-02 0.000E+00
 
-     total cpu time spent up to now is      488.0 secs
+     total cpu time spent up to now is       48.3 secs
 
      total energy              =   -6440.33024134 Ry
      estimated scf accuracy    <       0.00000004 Ry
@@ -713,15 +509,15 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
+          4498 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11808 MiB available memory on the node where the printing process lives
+         12009 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  6.85E-12,  avg # of iterations =  4.0
 
      negative rho (up, down):  3.632E-02 0.000E+00
 
-     total cpu time spent up to now is      526.0 secs
+     total cpu time spent up to now is       81.5 secs
 
      total energy              =   -6440.33024134 Ry
      estimated scf accuracy    <       0.00000004 Ry
@@ -730,49 +526,49 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
+          4498 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11440 MiB available memory on the node where the printing process lives
+         11700 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  6.77E-12,  avg # of iterations =  2.0
 
      negative rho (up, down):  3.632E-02 0.000E+00
 
-     total cpu time spent up to now is      560.7 secs
+     total cpu time spent up to now is      112.6 secs
 
-     total energy              =   -6440.33024135 Ry
+     total energy              =   -6440.33024134 Ry
      estimated scf accuracy    <       0.00000001 Ry
 
      iteration # 33     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
+          4498 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11676 MiB available memory on the node where the printing process lives
+         11909 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.79E-12,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.632E-02 0.000E+00
 
-     total cpu time spent up to now is      599.3 secs
+     total cpu time spent up to now is      146.7 secs
 
-     total energy              =   -6440.33024135 Ry
+     total energy              =   -6440.33024134 Ry
      estimated scf accuracy    <       0.00000002 Ry
 
      iteration # 34     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
+          4498 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11402 MiB available memory on the node where the printing process lives
+         11461 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.79E-12,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.632E-02 0.000E+00
 
-     total cpu time spent up to now is      639.5 secs
+     total cpu time spent up to now is      182.6 secs
 
      total energy              =   -6440.33024134 Ry
      estimated scf accuracy    <       0.00000010 Ry
@@ -781,15 +577,15 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          4497 MiB given to the printing process from OS
+          4498 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11149 MiB available memory on the node where the printing process lives
+         11342 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.79E-12,  avg # of iterations =  3.0
 
      negative rho (up, down):  3.632E-02 0.000E+00
 
-     total cpu time spent up to now is      675.4 secs
+     total cpu time spent up to now is      214.3 secs
 
      End of self-consistent calculation
 
@@ -917,7 +713,7 @@
 
      atom    1 type  2   force =    -0.03958038    0.00000000    0.00000000
      atom    2 type  2   force =     0.00191463    0.00000000    0.00255941
-     atom    3 type  2   force =     0.00191463    0.00000000   -0.00255941
+     atom    3 type  2   force =     0.00191463   -0.00000000   -0.00255941
      atom    4 type  2   force =     0.00191463    0.00255941    0.00000000
      atom    5 type  2   force =    -0.00056786    0.00002216    0.00002216
      atom    6 type  2   force =    -0.00056786    0.00002216   -0.00002216
@@ -930,7 +726,7 @@
      atom   13 type  2   force =    -0.00191463    0.00255941   -0.00000000
      atom   14 type  2   force =     0.00056786    0.00002216    0.00002216
      atom   15 type  2   force =     0.00056786    0.00002216   -0.00002216
-     atom   16 type  2   force =    -0.00191463   -0.00255941    0.00000000
+     atom   16 type  2   force =    -0.00191463   -0.00255941   -0.00000000
      atom   17 type  2   force =     0.00056786   -0.00002216    0.00002216
      atom   18 type  2   force =     0.00056786   -0.00002216   -0.00002216
      atom   19 type  2   force =     0.00000000    0.00000000    0.00000000
@@ -971,136 +767,136 @@
      atom   54 type  2   force =    -0.00387617   -0.00233045   -0.00233045
      atom   55 type  1   force =     0.00000000    0.00000000    0.00000000
      The non-local contrib.  to forces
-     atom    1 type  2   force =     0.07474659    0.00000000    0.00000000
-     atom    2 type  2   force =     0.00072253   -0.00000000   -0.00349738
-     atom    3 type  2   force =     0.00072253    0.00000000    0.00349738
-     atom    4 type  2   force =     0.00072253   -0.00349738   -0.00000000
-     atom    5 type  2   force =     0.00000906    0.00010939    0.00010939
-     atom    6 type  2   force =     0.00000906    0.00010939   -0.00010939
-     atom    7 type  2   force =     0.00072253    0.00349738    0.00000000
-     atom    8 type  2   force =     0.00000906   -0.00010939    0.00010939
-     atom    9 type  2   force =     0.00000906   -0.00010939   -0.00010939
-     atom   10 type  2   force =    -0.07474659    0.00000000    0.00000000
-     atom   11 type  2   force =    -0.00072253    0.00000000   -0.00349738
-     atom   12 type  2   force =    -0.00072253   -0.00000000    0.00349738
-     atom   13 type  2   force =    -0.00072253   -0.00349738    0.00000000
-     atom   14 type  2   force =    -0.00000906    0.00010939    0.00010939
-     atom   15 type  2   force =    -0.00000906    0.00010939   -0.00010939
-     atom   16 type  2   force =    -0.00072253    0.00349738   -0.00000000
-     atom   17 type  2   force =    -0.00000906   -0.00010939    0.00010939
-     atom   18 type  2   force =    -0.00000906   -0.00010939   -0.00010939
+     atom    1 type  2   force =     0.07474658    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00072253   -0.00000000   -0.00349737
+     atom    3 type  2   force =     0.00072253    0.00000000    0.00349737
+     atom    4 type  2   force =     0.00072253   -0.00349737    0.00000000
+     atom    5 type  2   force =     0.00000905    0.00010939    0.00010939
+     atom    6 type  2   force =     0.00000905    0.00010939   -0.00010939
+     atom    7 type  2   force =     0.00072253    0.00349737    0.00000000
+     atom    8 type  2   force =     0.00000905   -0.00010939    0.00010939
+     atom    9 type  2   force =     0.00000905   -0.00010939   -0.00010939
+     atom   10 type  2   force =    -0.07474658    0.00000000    0.00000000
+     atom   11 type  2   force =    -0.00072253    0.00000000   -0.00349737
+     atom   12 type  2   force =    -0.00072253   -0.00000000    0.00349737
+     atom   13 type  2   force =    -0.00072253   -0.00349737    0.00000000
+     atom   14 type  2   force =    -0.00000905    0.00010939    0.00010939
+     atom   15 type  2   force =    -0.00000905    0.00010939   -0.00010939
+     atom   16 type  2   force =    -0.00072253    0.00349737    0.00000000
+     atom   17 type  2   force =    -0.00000905   -0.00010939    0.00010939
+     atom   18 type  2   force =    -0.00000905   -0.00010939   -0.00010939
      atom   19 type  2   force =     0.00000000    0.00000000    0.00000000
-     atom   20 type  2   force =     0.00000000    0.00000000   -0.00172376
-     atom   21 type  2   force =     0.00000000    0.00000000    0.00172376
-     atom   22 type  2   force =     0.00000000   -0.00172376    0.00000000
+     atom   20 type  2   force =    -0.00000000    0.00000000   -0.00172376
+     atom   21 type  2   force =    -0.00000000    0.00000000    0.00172376
+     atom   22 type  2   force =     0.00000000   -0.00172376   -0.00000000
      atom   23 type  2   force =     0.00000000    0.00070631    0.00070631
      atom   24 type  2   force =     0.00000000    0.00070631   -0.00070631
-     atom   25 type  2   force =     0.00000000    0.00172376   -0.00000000
+     atom   25 type  2   force =     0.00000000    0.00172376    0.00000000
      atom   26 type  2   force =     0.00000000   -0.00070631    0.00070631
      atom   27 type  2   force =     0.00000000   -0.00070631   -0.00070631
      atom   28 type  2   force =     0.00000000   -0.01494211   -0.01494211
-     atom   29 type  2   force =    -0.00000000   -0.00011708    0.00000000
-     atom   30 type  2   force =    -0.00000000   -0.01494211    0.01494211
-     atom   31 type  2   force =    -0.00000000    0.00000000   -0.00011708
+     atom   29 type  2   force =     0.00000000   -0.00011708    0.00000000
+     atom   30 type  2   force =     0.00000000   -0.01494211    0.01494211
+     atom   31 type  2   force =     0.00000000    0.00000000   -0.00011708
      atom   32 type  2   force =     0.00000000    0.00000000    0.00000000
-     atom   33 type  2   force =    -0.00000000    0.00000000    0.00011708
-     atom   34 type  2   force =    -0.00000000    0.01494211   -0.01494211
-     atom   35 type  2   force =    -0.00000000    0.00011708    0.00000000
+     atom   33 type  2   force =     0.00000000    0.00000000    0.00011708
+     atom   34 type  2   force =     0.00000000    0.01494211   -0.01494211
+     atom   35 type  2   force =     0.00000000    0.00011708    0.00000000
      atom   36 type  2   force =     0.00000000    0.01494211    0.01494211
      atom   37 type  2   force =    -0.00224265   -0.00156934   -0.00156934
      atom   38 type  2   force =     0.00065228   -0.00069080   -0.00000000
      atom   39 type  2   force =    -0.00224265   -0.00156934    0.00156934
-     atom   40 type  2   force =     0.00065228   -0.00000000   -0.00069080
+     atom   40 type  2   force =     0.00065228    0.00000000   -0.00069080
      atom   41 type  2   force =     0.00155041    0.00000000    0.00000000
      atom   42 type  2   force =     0.00065228   -0.00000000    0.00069080
      atom   43 type  2   force =    -0.00224265    0.00156934   -0.00156934
      atom   44 type  2   force =     0.00065228    0.00069080    0.00000000
      atom   45 type  2   force =    -0.00224265    0.00156934    0.00156934
      atom   46 type  2   force =     0.00224265   -0.00156934   -0.00156934
-     atom   47 type  2   force =    -0.00065228   -0.00069080   -0.00000000
+     atom   47 type  2   force =    -0.00065228   -0.00069080    0.00000000
      atom   48 type  2   force =     0.00224265   -0.00156934    0.00156934
-     atom   49 type  2   force =    -0.00065228   -0.00000000   -0.00069080
+     atom   49 type  2   force =    -0.00065228    0.00000000   -0.00069080
      atom   50 type  2   force =    -0.00155041    0.00000000    0.00000000
-     atom   51 type  2   force =    -0.00065228    0.00000000    0.00069080
+     atom   51 type  2   force =    -0.00065228   -0.00000000    0.00069080
      atom   52 type  2   force =     0.00224265    0.00156934   -0.00156934
-     atom   53 type  2   force =    -0.00065228    0.00069080   -0.00000000
+     atom   53 type  2   force =    -0.00065228    0.00069080    0.00000000
      atom   54 type  2   force =     0.00224265    0.00156934    0.00156934
      atom   55 type  1   force =     0.00000000    0.00000000    0.00000000
      The ionic contribution  to forces
-     atom    1 type  2   force =    -0.11379335   -0.00000000   -0.00000000
-     atom    2 type  2   force =     0.06172306    0.00000000    0.12625392
-     atom    3 type  2   force =     0.06172306    0.00000000   -0.12625392
-     atom    4 type  2   force =     0.06172306    0.12625392   -0.00000000
-     atom    5 type  2   force =     0.05105020    0.03610953    0.03610953
-     atom    6 type  2   force =     0.05105020    0.03610953   -0.03610953
-     atom    7 type  2   force =     0.06172306   -0.12625392    0.00000000
-     atom    8 type  2   force =     0.05105020   -0.03610953    0.03610953
-     atom    9 type  2   force =     0.05105020   -0.03610953   -0.03610953
-     atom   10 type  2   force =     0.11379474   -0.00000000   -0.00000000
-     atom   11 type  2   force =    -0.06172206    0.00000000    0.12625393
-     atom   12 type  2   force =    -0.06172206    0.00000000   -0.12625393
-     atom   13 type  2   force =    -0.06172206    0.12625393    0.00000000
-     atom   14 type  2   force =    -0.05104919    0.03610953    0.03610953
-     atom   15 type  2   force =    -0.05104919    0.03610953   -0.03610953
-     atom   16 type  2   force =    -0.06172206   -0.12625393    0.00000000
-     atom   17 type  2   force =    -0.05104919   -0.03610953    0.03610953
-     atom   18 type  2   force =    -0.05104919   -0.03610953   -0.03610953
-     atom   19 type  2   force =    -0.00000104   -0.00000000   -0.00000000
-     atom   20 type  2   force =    -0.00000100    0.00000000    0.33266762
-     atom   21 type  2   force =    -0.00000100    0.00000000   -0.33266762
-     atom   22 type  2   force =    -0.00000100    0.33266762    0.00000000
+     atom    1 type  2   force =    -0.11379334   -0.00000000   -0.00000000
+     atom    2 type  2   force =     0.06172308   -0.00000000    0.12625392
+     atom    3 type  2   force =     0.06172308   -0.00000000   -0.12625392
+     atom    4 type  2   force =     0.06172308    0.12625392   -0.00000000
+     atom    5 type  2   force =     0.05105021    0.03610952    0.03610952
+     atom    6 type  2   force =     0.05105021    0.03610952   -0.03610952
+     atom    7 type  2   force =     0.06172308   -0.12625392   -0.00000000
+     atom    8 type  2   force =     0.05105021   -0.03610952    0.03610952
+     atom    9 type  2   force =     0.05105021   -0.03610952   -0.03610952
+     atom   10 type  2   force =     0.11379473   -0.00000000   -0.00000000
+     atom   11 type  2   force =    -0.06172207   -0.00000000    0.12625393
+     atom   12 type  2   force =    -0.06172207   -0.00000000   -0.12625393
+     atom   13 type  2   force =    -0.06172207    0.12625393   -0.00000000
+     atom   14 type  2   force =    -0.05104920    0.03610953    0.03610953
+     atom   15 type  2   force =    -0.05104920    0.03610953   -0.03610953
+     atom   16 type  2   force =    -0.06172207   -0.12625393   -0.00000000
+     atom   17 type  2   force =    -0.05104920   -0.03610953    0.03610953
+     atom   18 type  2   force =    -0.05104920   -0.03610953   -0.03610953
+     atom   19 type  2   force =    -0.00000104    0.00000000    0.00000000
+     atom   20 type  2   force =    -0.00000100   -0.00000000    0.33266762
+     atom   21 type  2   force =    -0.00000100   -0.00000000   -0.33266762
+     atom   22 type  2   force =    -0.00000100    0.33266762   -0.00000000
      atom   23 type  2   force =    -0.00000100    0.04492339    0.04492339
      atom   24 type  2   force =    -0.00000100    0.04492339   -0.04492339
-     atom   25 type  2   force =    -0.00000100   -0.33266762    0.00000000
+     atom   25 type  2   force =    -0.00000100   -0.33266762   -0.00000000
      atom   26 type  2   force =    -0.00000100   -0.04492339    0.04492339
      atom   27 type  2   force =    -0.00000100   -0.04492339   -0.04492339
      atom   28 type  2   force =    -0.00000103    0.19909130    0.19909130
-     atom   29 type  2   force =    -0.00000101    0.05714804   -0.00000000
+     atom   29 type  2   force =    -0.00000101    0.05714803    0.00000000
      atom   30 type  2   force =    -0.00000103    0.19909130   -0.19909130
-     atom   31 type  2   force =    -0.00000101   -0.00000000    0.05714804
-     atom   32 type  2   force =    -0.00000101   -0.00000000    0.00000000
-     atom   33 type  2   force =    -0.00000101   -0.00000000   -0.05714804
+     atom   31 type  2   force =    -0.00000101    0.00000000    0.05714803
+     atom   32 type  2   force =    -0.00000101    0.00000000    0.00000000
+     atom   33 type  2   force =    -0.00000101   -0.00000000   -0.05714803
      atom   34 type  2   force =    -0.00000103   -0.19909130    0.19909130
-     atom   35 type  2   force =    -0.00000101   -0.05714804   -0.00000000
+     atom   35 type  2   force =    -0.00000101   -0.05714803    0.00000000
      atom   36 type  2   force =    -0.00000103   -0.19909130   -0.19909130
-     atom   37 type  2   force =    -0.01181223    0.41446201    0.41446201
-     atom   38 type  2   force =     0.02322120   -0.01756945    0.00000000
-     atom   39 type  2   force =    -0.01181223    0.41446201   -0.41446201
-     atom   40 type  2   force =     0.02322120    0.00000000   -0.01756945
-     atom   41 type  2   force =    -0.06248819    0.00000000    0.00000000
-     atom   42 type  2   force =     0.02322120    0.00000000    0.01756945
-     atom   43 type  2   force =    -0.01181223   -0.41446201    0.41446201
-     atom   44 type  2   force =     0.02322120    0.01756945    0.00000000
-     atom   45 type  2   force =    -0.01181223   -0.41446201   -0.41446201
-     atom   46 type  2   force =     0.01181325    0.41446200    0.41446200
-     atom   47 type  2   force =    -0.02322019   -0.01756946    0.00000000
-     atom   48 type  2   force =     0.01181325    0.41446200   -0.41446200
-     atom   49 type  2   force =    -0.02322019    0.00000000   -0.01756946
-     atom   50 type  2   force =     0.06248920    0.00000000   -0.00000000
-     atom   51 type  2   force =    -0.02322019    0.00000000    0.01756946
-     atom   52 type  2   force =     0.01181325   -0.41446200    0.41446200
-     atom   53 type  2   force =    -0.02322019    0.01756946    0.00000000
-     atom   54 type  2   force =     0.01181325   -0.41446200   -0.41446200
-     atom   55 type  1   force =    -0.00000031    0.00000000   -0.00000000
+     atom   37 type  2   force =    -0.01181225    0.41446201    0.41446201
+     atom   38 type  2   force =     0.02322118   -0.01756945   -0.00000000
+     atom   39 type  2   force =    -0.01181225    0.41446201   -0.41446201
+     atom   40 type  2   force =     0.02322118   -0.00000000   -0.01756945
+     atom   41 type  2   force =    -0.06248820   -0.00000000   -0.00000000
+     atom   42 type  2   force =     0.02322118   -0.00000000    0.01756945
+     atom   43 type  2   force =    -0.01181225   -0.41446201    0.41446201
+     atom   44 type  2   force =     0.02322118    0.01756945   -0.00000000
+     atom   45 type  2   force =    -0.01181225   -0.41446201   -0.41446201
+     atom   46 type  2   force =     0.01181326    0.41446200    0.41446200
+     atom   47 type  2   force =    -0.02322017   -0.01756946    0.00000000
+     atom   48 type  2   force =     0.01181326    0.41446200   -0.41446200
+     atom   49 type  2   force =    -0.02322017    0.00000000   -0.01756946
+     atom   50 type  2   force =     0.06248921   -0.00000000   -0.00000000
+     atom   51 type  2   force =    -0.02322017    0.00000000    0.01756946
+     atom   52 type  2   force =     0.01181326   -0.41446200    0.41446200
+     atom   53 type  2   force =    -0.02322017    0.01756946    0.00000000
+     atom   54 type  2   force =     0.01181326   -0.41446200   -0.41446200
+     atom   55 type  1   force =    -0.00000031   -0.00000000   -0.00000000
      The local contribution  to forces
-     atom    1 type  2   force =     0.00224137    0.00000000    0.00000000
-     atom    2 type  2   force =    -0.06078926    0.00000000   -0.12076142
-     atom    3 type  2   force =    -0.06078926    0.00000000    0.12076142
-     atom    4 type  2   force =    -0.06078926   -0.12076142    0.00000000
-     atom    5 type  2   force =    -0.05126358   -0.03628695   -0.03628695
-     atom    6 type  2   force =    -0.05126358   -0.03628695    0.03628695
-     atom    7 type  2   force =    -0.06078926    0.12076142    0.00000000
-     atom    8 type  2   force =    -0.05126358    0.03628695   -0.03628695
-     atom    9 type  2   force =    -0.05126358    0.03628695    0.03628695
-     atom   10 type  2   force =    -0.00224137    0.00000000    0.00000000
-     atom   11 type  2   force =     0.06078926    0.00000000   -0.12076142
-     atom   12 type  2   force =     0.06078926    0.00000000    0.12076142
-     atom   13 type  2   force =     0.06078926   -0.12076142    0.00000000
-     atom   14 type  2   force =     0.05126358   -0.03628695   -0.03628695
-     atom   15 type  2   force =     0.05126358   -0.03628695    0.03628695
-     atom   16 type  2   force =     0.06078926    0.12076142    0.00000000
-     atom   17 type  2   force =     0.05126358    0.03628695   -0.03628695
-     atom   18 type  2   force =     0.05126358    0.03628695    0.03628695
+     atom    1 type  2   force =     0.00224141    0.00000000    0.00000000
+     atom    2 type  2   force =    -0.06078923    0.00000000   -0.12076143
+     atom    3 type  2   force =    -0.06078923    0.00000000    0.12076143
+     atom    4 type  2   force =    -0.06078923   -0.12076143    0.00000000
+     atom    5 type  2   force =    -0.05126357   -0.03628697   -0.03628697
+     atom    6 type  2   force =    -0.05126357   -0.03628697    0.03628697
+     atom    7 type  2   force =    -0.06078923    0.12076143    0.00000000
+     atom    8 type  2   force =    -0.05126357    0.03628697   -0.03628697
+     atom    9 type  2   force =    -0.05126357    0.03628697    0.03628697
+     atom   10 type  2   force =    -0.00224141    0.00000000    0.00000000
+     atom   11 type  2   force =     0.06078923    0.00000000   -0.12076143
+     atom   12 type  2   force =     0.06078923    0.00000000    0.12076143
+     atom   13 type  2   force =     0.06078923   -0.12076143    0.00000000
+     atom   14 type  2   force =     0.05126357   -0.03628697   -0.03628697
+     atom   15 type  2   force =     0.05126357   -0.03628697    0.03628697
+     atom   16 type  2   force =     0.06078923    0.12076143    0.00000000
+     atom   17 type  2   force =     0.05126357    0.03628697   -0.03628697
+     atom   18 type  2   force =     0.05126357    0.03628697    0.03628697
      atom   19 type  2   force =    -0.00000747    0.00000000    0.00000000
      atom   20 type  2   force =    -0.00000752    0.00000000   -0.33222194
      atom   21 type  2   force =    -0.00000752    0.00000000    0.33222194
@@ -1110,79 +906,79 @@
      atom   25 type  2   force =    -0.00000752    0.33222194    0.00000000
      atom   26 type  2   force =    -0.00000752    0.04429330   -0.04429330
      atom   27 type  2   force =    -0.00000752    0.04429330    0.04429330
-     atom   28 type  2   force =    -0.00000752   -0.18639967   -0.18639967
-     atom   29 type  2   force =    -0.00000752   -0.05489348    0.00000000
-     atom   30 type  2   force =    -0.00000752   -0.18639967    0.18639967
-     atom   31 type  2   force =    -0.00000752    0.00000000   -0.05489348
+     atom   28 type  2   force =    -0.00000752   -0.18639969   -0.18639969
+     atom   29 type  2   force =    -0.00000752   -0.05489351    0.00000000
+     atom   30 type  2   force =    -0.00000752   -0.18639969    0.18639969
+     atom   31 type  2   force =    -0.00000752    0.00000000   -0.05489351
      atom   32 type  2   force =    -0.00000752    0.00000000    0.00000000
-     atom   33 type  2   force =    -0.00000752    0.00000000    0.05489348
-     atom   34 type  2   force =    -0.00000752    0.18639967   -0.18639967
-     atom   35 type  2   force =    -0.00000752    0.05489348    0.00000000
-     atom   36 type  2   force =    -0.00000752    0.18639967    0.18639967
-     atom   37 type  2   force =     0.01768009   -0.41092723   -0.41092723
-     atom   38 type  2   force =    -0.02431257    0.01920195   -0.00000000
-     atom   39 type  2   force =     0.01768009   -0.41092723    0.41092723
-     atom   40 type  2   force =    -0.02431257   -0.00000000    0.01920195
-     atom   41 type  2   force =     0.06179037   -0.00000000   -0.00000000
-     atom   42 type  2   force =    -0.02431257    0.00000000   -0.01920195
-     atom   43 type  2   force =     0.01768009    0.41092723   -0.41092723
-     atom   44 type  2   force =    -0.02431257   -0.01920195    0.00000000
-     atom   45 type  2   force =     0.01768009    0.41092723    0.41092723
-     atom   46 type  2   force =    -0.01768009   -0.41092723   -0.41092723
-     atom   47 type  2   force =     0.02431257    0.01920195   -0.00000000
-     atom   48 type  2   force =    -0.01768009   -0.41092723    0.41092723
-     atom   49 type  2   force =     0.02431257   -0.00000000    0.01920195
-     atom   50 type  2   force =    -0.06179037    0.00000000    0.00000000
-     atom   51 type  2   force =     0.02431257   -0.00000000   -0.01920195
-     atom   52 type  2   force =    -0.01768009    0.41092723   -0.41092723
-     atom   53 type  2   force =     0.02431257   -0.01920195    0.00000000
-     atom   54 type  2   force =    -0.01768009    0.41092723    0.41092723
+     atom   33 type  2   force =    -0.00000752    0.00000000    0.05489351
+     atom   34 type  2   force =    -0.00000752    0.18639969   -0.18639969
+     atom   35 type  2   force =    -0.00000752    0.05489351    0.00000000
+     atom   36 type  2   force =    -0.00000752    0.18639969    0.18639969
+     atom   37 type  2   force =     0.01768008   -0.41092724   -0.41092724
+     atom   38 type  2   force =    -0.02431257    0.01920194    0.00000000
+     atom   39 type  2   force =     0.01768008   -0.41092724    0.41092724
+     atom   40 type  2   force =    -0.02431257    0.00000000    0.01920194
+     atom   41 type  2   force =     0.06179038    0.00000000    0.00000000
+     atom   42 type  2   force =    -0.02431257    0.00000000   -0.01920194
+     atom   43 type  2   force =     0.01768008    0.41092724   -0.41092724
+     atom   44 type  2   force =    -0.02431257   -0.01920194    0.00000000
+     atom   45 type  2   force =     0.01768008    0.41092724    0.41092724
+     atom   46 type  2   force =    -0.01768008   -0.41092724   -0.41092724
+     atom   47 type  2   force =     0.02431257    0.01920194    0.00000000
+     atom   48 type  2   force =    -0.01768008   -0.41092724    0.41092724
+     atom   49 type  2   force =     0.02431257   -0.00000000    0.01920194
+     atom   50 type  2   force =    -0.06179038    0.00000000    0.00000000
+     atom   51 type  2   force =     0.02431257   -0.00000000   -0.01920194
+     atom   52 type  2   force =    -0.01768008    0.41092724   -0.41092724
+     atom   53 type  2   force =     0.02431257   -0.01920194    0.00000000
+     atom   54 type  2   force =    -0.01768008    0.41092724    0.41092724
      atom   55 type  1   force =    -0.00000000    0.00000000    0.00000000
      The core correction contribution to forces
-     atom    1 type  2   force =    -0.00289223   -0.00000000   -0.00000000
-     atom    2 type  2   force =     0.00018795   -0.00000000    0.00056670
-     atom    3 type  2   force =     0.00018795   -0.00000000   -0.00056670
-     atom    4 type  2   force =     0.00018795    0.00056670   -0.00000000
+     atom    1 type  2   force =    -0.00289223    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00018795    0.00000000    0.00056670
+     atom    3 type  2   force =     0.00018795    0.00000000   -0.00056670
+     atom    4 type  2   force =     0.00018795    0.00056670    0.00000000
      atom    5 type  2   force =    -0.00041961    0.00009986    0.00009986
      atom    6 type  2   force =    -0.00041961    0.00009986   -0.00009986
-     atom    7 type  2   force =     0.00018795   -0.00056670   -0.00000000
+     atom    7 type  2   force =     0.00018795   -0.00056670    0.00000000
      atom    8 type  2   force =    -0.00041961   -0.00009986    0.00009986
      atom    9 type  2   force =    -0.00041961   -0.00009986   -0.00009986
-     atom   10 type  2   force =     0.00289223   -0.00000000   -0.00000000
-     atom   11 type  2   force =    -0.00018795   -0.00000000    0.00056670
-     atom   12 type  2   force =    -0.00018795   -0.00000000   -0.00056670
-     atom   13 type  2   force =    -0.00018795    0.00056670   -0.00000000
+     atom   10 type  2   force =     0.00289223    0.00000000    0.00000000
+     atom   11 type  2   force =    -0.00018795    0.00000000    0.00056670
+     atom   12 type  2   force =    -0.00018795    0.00000000   -0.00056670
+     atom   13 type  2   force =    -0.00018795    0.00056670    0.00000000
      atom   14 type  2   force =     0.00041961    0.00009986    0.00009986
      atom   15 type  2   force =     0.00041961    0.00009986   -0.00009986
-     atom   16 type  2   force =    -0.00018795   -0.00056670   -0.00000000
+     atom   16 type  2   force =    -0.00018795   -0.00056670    0.00000000
      atom   17 type  2   force =     0.00041961   -0.00009986    0.00009986
      atom   18 type  2   force =     0.00041961   -0.00009986   -0.00009986
-     atom   19 type  2   force =     0.00000020    0.00000000   -0.00000000
-     atom   20 type  2   force =     0.00000020   -0.00000000   -0.00003570
-     atom   21 type  2   force =     0.00000020   -0.00000000    0.00003570
-     atom   22 type  2   force =     0.00000020   -0.00003570   -0.00000000
+     atom   19 type  2   force =     0.00000020   -0.00000000   -0.00000000
+     atom   20 type  2   force =     0.00000020    0.00000000   -0.00003570
+     atom   21 type  2   force =     0.00000020    0.00000000    0.00003570
+     atom   22 type  2   force =     0.00000020   -0.00003570    0.00000000
      atom   23 type  2   force =     0.00000020    0.00002620    0.00002620
      atom   24 type  2   force =     0.00000020    0.00002620   -0.00002620
-     atom   25 type  2   force =     0.00000020    0.00003570   -0.00000000
+     atom   25 type  2   force =     0.00000020    0.00003570    0.00000000
      atom   26 type  2   force =     0.00000020   -0.00002620    0.00002620
      atom   27 type  2   force =     0.00000020   -0.00002620   -0.00002620
      atom   28 type  2   force =     0.00000020   -0.00127203   -0.00127203
-     atom   29 type  2   force =     0.00000020    0.00005182    0.00000000
+     atom   29 type  2   force =     0.00000020    0.00005182   -0.00000000
      atom   30 type  2   force =     0.00000020   -0.00127203    0.00127203
-     atom   31 type  2   force =     0.00000020    0.00000000    0.00005182
+     atom   31 type  2   force =     0.00000020   -0.00000000    0.00005182
      atom   32 type  2   force =     0.00000020   -0.00000000   -0.00000000
-     atom   33 type  2   force =     0.00000020    0.00000000   -0.00005182
+     atom   33 type  2   force =     0.00000020   -0.00000000   -0.00005182
      atom   34 type  2   force =     0.00000020    0.00127203   -0.00127203
      atom   35 type  2   force =     0.00000020   -0.00005182   -0.00000000
      atom   36 type  2   force =     0.00000020    0.00127203    0.00127203
      atom   37 type  2   force =     0.00031762    0.00033297    0.00033297
-     atom   38 type  2   force =    -0.00002653    0.00005619   -0.00000000
+     atom   38 type  2   force =    -0.00002653    0.00005619    0.00000000
      atom   39 type  2   force =     0.00031762    0.00033297   -0.00033297
-     atom   40 type  2   force =    -0.00002653   -0.00000000    0.00005619
+     atom   40 type  2   force =    -0.00002653    0.00000000    0.00005619
      atom   41 type  2   force =    -0.00012587   -0.00000000   -0.00000000
-     atom   42 type  2   force =    -0.00002653   -0.00000000   -0.00005619
+     atom   42 type  2   force =    -0.00002653    0.00000000   -0.00005619
      atom   43 type  2   force =     0.00031762   -0.00033297    0.00033297
-     atom   44 type  2   force =    -0.00002653   -0.00005619   -0.00000000
+     atom   44 type  2   force =    -0.00002653   -0.00005619    0.00000000
      atom   45 type  2   force =     0.00031762   -0.00033297   -0.00033297
      atom   46 type  2   force =    -0.00031762    0.00033297    0.00033297
      atom   47 type  2   force =     0.00002653    0.00005619   -0.00000000
@@ -1251,61 +1047,61 @@
      atom   54 type  2   force =     0.00000000    0.00000000    0.00000000
      atom   55 type  1   force =     0.00000000    0.00000000    0.00000000
      The SCF correction term to forces
-     atom    1 type  2   force =     0.00011794    0.00000000    0.00000000
-     atom    2 type  2   force =     0.00007084    0.00000000   -0.00000242
-     atom    3 type  2   force =     0.00007084    0.00000000    0.00000242
-     atom    4 type  2   force =     0.00007084   -0.00000242    0.00000000
-     atom    5 type  2   force =     0.00005657   -0.00000966   -0.00000966
-     atom    6 type  2   force =     0.00005657   -0.00000966    0.00000966
-     atom    7 type  2   force =     0.00007084    0.00000242    0.00000000
-     atom    8 type  2   force =     0.00005657    0.00000966   -0.00000966
-     atom    9 type  2   force =     0.00005657    0.00000966    0.00000966
-     atom   10 type  2   force =    -0.00011794   -0.00000000   -0.00000000
-     atom   11 type  2   force =    -0.00007084   -0.00000000   -0.00000242
-     atom   12 type  2   force =    -0.00007084   -0.00000000    0.00000242
-     atom   13 type  2   force =    -0.00007084   -0.00000242   -0.00000000
-     atom   14 type  2   force =    -0.00005657   -0.00000966   -0.00000966
-     atom   15 type  2   force =    -0.00005657   -0.00000966    0.00000966
-     atom   16 type  2   force =    -0.00007084    0.00000242   -0.00000000
-     atom   17 type  2   force =    -0.00005657    0.00000966   -0.00000966
-     atom   18 type  2   force =    -0.00005657    0.00000966    0.00000966
-     atom   19 type  2   force =     0.00000000   -0.00000000   -0.00000000
-     atom   20 type  2   force =     0.00000000    0.00000000    0.00003866
-     atom   21 type  2   force =     0.00000000   -0.00000000   -0.00003866
-     atom   22 type  2   force =     0.00000000    0.00003866   -0.00000000
+     atom    1 type  2   force =     0.00011790   -0.00000000    0.00000000
+     atom    2 type  2   force =     0.00007081   -0.00000000   -0.00000241
+     atom    3 type  2   force =     0.00007081   -0.00000000    0.00000241
+     atom    4 type  2   force =     0.00007081   -0.00000241    0.00000000
+     atom    5 type  2   force =     0.00005655   -0.00000964   -0.00000964
+     atom    6 type  2   force =     0.00005655   -0.00000964    0.00000964
+     atom    7 type  2   force =     0.00007081    0.00000241    0.00000000
+     atom    8 type  2   force =     0.00005655    0.00000964   -0.00000964
+     atom    9 type  2   force =     0.00005655    0.00000964    0.00000964
+     atom   10 type  2   force =    -0.00011790   -0.00000000    0.00000000
+     atom   11 type  2   force =    -0.00007081    0.00000000   -0.00000241
+     atom   12 type  2   force =    -0.00007081   -0.00000000    0.00000241
+     atom   13 type  2   force =    -0.00007081   -0.00000241   -0.00000000
+     atom   14 type  2   force =    -0.00005655   -0.00000964   -0.00000964
+     atom   15 type  2   force =    -0.00005655   -0.00000964    0.00000964
+     atom   16 type  2   force =    -0.00007081    0.00000241    0.00000000
+     atom   17 type  2   force =    -0.00005655    0.00000964   -0.00000964
+     atom   18 type  2   force =    -0.00005655    0.00000964    0.00000964
+     atom   19 type  2   force =     0.00000000   -0.00000000    0.00000000
+     atom   20 type  2   force =     0.00000000   -0.00000000    0.00003866
+     atom   21 type  2   force =     0.00000000    0.00000000   -0.00003866
+     atom   22 type  2   force =     0.00000000    0.00003866    0.00000000
      atom   23 type  2   force =    -0.00000000    0.00000505    0.00000505
      atom   24 type  2   force =    -0.00000000    0.00000505   -0.00000505
-     atom   25 type  2   force =     0.00000000   -0.00003866    0.00000000
+     atom   25 type  2   force =     0.00000000   -0.00003866   -0.00000000
      atom   26 type  2   force =    -0.00000000   -0.00000505    0.00000505
      atom   27 type  2   force =    -0.00000000   -0.00000505   -0.00000505
-     atom   28 type  2   force =    -0.00000000    0.00000496    0.00000496
-     atom   29 type  2   force =    -0.00000000    0.00000694   -0.00000000
-     atom   30 type  2   force =    -0.00000000    0.00000496   -0.00000496
-     atom   31 type  2   force =    -0.00000000    0.00000000    0.00000694
-     atom   32 type  2   force =     0.00000000   -0.00000000   -0.00000000
-     atom   33 type  2   force =    -0.00000000   -0.00000000   -0.00000694
-     atom   34 type  2   force =    -0.00000000   -0.00000496    0.00000496
-     atom   35 type  2   force =    -0.00000000   -0.00000694   -0.00000000
-     atom   36 type  2   force =    -0.00000000   -0.00000496   -0.00000496
-     atom   37 type  2   force =    -0.00006615    0.00003205    0.00003205
-     atom   38 type  2   force =    -0.00004108    0.00000835    0.00000000
-     atom   39 type  2   force =    -0.00006615    0.00003205   -0.00003205
-     atom   40 type  2   force =    -0.00004108    0.00000000    0.00000835
-     atom   41 type  2   force =    -0.00004176    0.00000000    0.00000000
-     atom   42 type  2   force =    -0.00004108    0.00000000   -0.00000835
-     atom   43 type  2   force =    -0.00006615   -0.00003205    0.00003205
-     atom   44 type  2   force =    -0.00004108   -0.00000835   -0.00000000
-     atom   45 type  2   force =    -0.00006615   -0.00003205   -0.00003205
-     atom   46 type  2   force =     0.00006615    0.00003205    0.00003205
-     atom   47 type  2   force =     0.00004108    0.00000835   -0.00000000
-     atom   48 type  2   force =     0.00006615    0.00003205   -0.00003205
-     atom   49 type  2   force =     0.00004108   -0.00000000    0.00000835
+     atom   28 type  2   force =    -0.00000000    0.00000498    0.00000498
+     atom   29 type  2   force =    -0.00000000    0.00000698   -0.00000000
+     atom   30 type  2   force =    -0.00000000    0.00000498   -0.00000498
+     atom   31 type  2   force =    -0.00000000    0.00000000    0.00000698
+     atom   32 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   33 type  2   force =    -0.00000000   -0.00000000   -0.00000698
+     atom   34 type  2   force =    -0.00000000   -0.00000498    0.00000498
+     atom   35 type  2   force =    -0.00000000   -0.00000698    0.00000000
+     atom   36 type  2   force =    -0.00000000   -0.00000498   -0.00000498
+     atom   37 type  2   force =    -0.00006612    0.00003205    0.00003205
+     atom   38 type  2   force =    -0.00004107    0.00000837   -0.00000000
+     atom   39 type  2   force =    -0.00006612    0.00003205   -0.00003205
+     atom   40 type  2   force =    -0.00004107   -0.00000000    0.00000837
+     atom   41 type  2   force =    -0.00004176   -0.00000000    0.00000000
+     atom   42 type  2   force =    -0.00004107    0.00000000   -0.00000837
+     atom   43 type  2   force =    -0.00006612   -0.00003205    0.00003205
+     atom   44 type  2   force =    -0.00004107   -0.00000837    0.00000000
+     atom   45 type  2   force =    -0.00006612   -0.00003205   -0.00003205
+     atom   46 type  2   force =     0.00006612    0.00003205    0.00003205
+     atom   47 type  2   force =     0.00004107    0.00000837    0.00000000
+     atom   48 type  2   force =     0.00006612    0.00003205   -0.00003205
+     atom   49 type  2   force =     0.00004107   -0.00000000    0.00000837
      atom   50 type  2   force =     0.00004176    0.00000000    0.00000000
-     atom   51 type  2   force =     0.00004108    0.00000000   -0.00000835
-     atom   52 type  2   force =     0.00006615   -0.00003205    0.00003205
-     atom   53 type  2   force =     0.00004108   -0.00000835    0.00000000
-     atom   54 type  2   force =     0.00006615   -0.00003205   -0.00003205
-     atom   55 type  1   force =    -0.00000000   -0.00000000    0.00000000
+     atom   51 type  2   force =     0.00004107    0.00000000   -0.00000837
+     atom   52 type  2   force =     0.00006612   -0.00003205    0.00003205
+     atom   53 type  2   force =     0.00004107   -0.00000837   -0.00000000
+     atom   54 type  2   force =     0.00006612   -0.00003205   -0.00003205
+     atom   55 type  1   force =    -0.00000000    0.00000000    0.00000000
 
      Total force =     0.059795     Total SCF correction =     0.000413
      Energy error            =      8.9E-03 Ry
@@ -1314,8 +1110,8 @@
      number of scf cycles    =   3
      number of bfgs steps    =   2
 
-     energy             old  =   -6440.3213427439 Ry
-     energy             new  =   -6440.3302413400 Ry
+     energy             old  =   -6440.3213427440 Ry
+     energy             new  =   -6440.3302413395 Ry
 
      CASE: energy            _new < energy            _old
 
@@ -1324,24 +1120,24 @@
 
 
 ATOMIC_POSITIONS (crystal)
-Ti              -0.0158607469        0.0000000000       -0.0000000000
-Ti               0.0002783505        0.0000000000        0.3341613928
-Ti               0.0002783505        0.0000000000        0.6658386072
-Ti               0.0002783505        0.3341613928        0.0000000000
-Ti              -0.0001419216        0.3333851900        0.3333851900
-Ti              -0.0001419216        0.3333851900        0.6666148100
-Ti               0.0002783505        0.6658386072       -0.0000000000
-Ti              -0.0001419216        0.6666148100        0.3333851900
-Ti              -0.0001419216        0.6666148100        0.6666148100
-Ti               0.3491940769        0.0000000000       -0.0000000000
-Ti               0.3330549795        0.0000000000        0.3341613928
-Ti               0.3330549795       -0.0000000000        0.6658386072
-Ti               0.3330549795        0.3341613928       -0.0000000000
-Ti               0.3334752516        0.3333851900        0.3333851900
-Ti               0.3334752516        0.3333851900        0.6666148100
-Ti               0.3330549795        0.6658386072        0.0000000000
-Ti               0.3334752516        0.6666148100        0.3333851900
-Ti               0.3334752516        0.6666148100        0.6666148100
+Ti              -0.0158607469        0.0000000000        0.0000000000
+Ti               0.0002783502        0.0000000000        0.3341613928
+Ti               0.0002783502       -0.0000000000        0.6658386072
+Ti               0.0002783502        0.3341613928       -0.0000000000
+Ti              -0.0001419217        0.3333851902        0.3333851902
+Ti              -0.0001419217        0.3333851902        0.6666148098
+Ti               0.0002783502        0.6658386072       -0.0000000000
+Ti              -0.0001419217        0.6666148098        0.3333851902
+Ti              -0.0001419217        0.6666148098        0.6666148098
+Ti               0.3491940769        0.0000000000        0.0000000000
+Ti               0.3330549798        0.0000000000        0.3341613928
+Ti               0.3330549798        0.0000000000        0.6658386072
+Ti               0.3330549798        0.3341613928       -0.0000000000
+Ti               0.3334752517        0.3333851902        0.3333851902
+Ti               0.3334752517        0.3333851902        0.6666148098
+Ti               0.3330549798        0.6658386072       -0.0000000000
+Ti               0.3334752517        0.6666148098        0.3333851902
+Ti               0.3334752517        0.6666148098        0.6666148098
 Ti               0.6666666700        0.0000000000        0.0000000000
 Ti               0.6666666700        0.0000000000        0.3328597920
 Ti               0.6666666700        0.0000000000        0.6671402080
@@ -1351,33 +1147,33 @@ Ti               0.6666666700        0.3336565203        0.6663434797
 Ti               0.6666666700        0.6671402080        0.0000000000
 Ti               0.6666666700        0.6663434797        0.3336565203
 Ti               0.6666666700        0.6663434797        0.6663434797
-Ti               0.1666666700        0.1662299789        0.1662299789
-Ti               0.1666666700        0.1671157648        0.5000000000
-Ti               0.1666666700        0.1662299789        0.8337700211
-Ti               0.1666666700        0.5000000000        0.1671157648
+Ti               0.1666666700        0.1662299791        0.1662299791
+Ti               0.1666666700        0.1671157649        0.5000000000
+Ti               0.1666666700        0.1662299791        0.8337700209
+Ti               0.1666666700        0.5000000000        0.1671157649
 Ti               0.1666666700        0.5000000000        0.5000000000
-Ti               0.1666666700        0.5000000000        0.8328842352
-Ti               0.1666666700        0.8337700211        0.1662299789
-Ti               0.1666666700        0.8328842352        0.5000000000
-Ti               0.1666666700        0.8337700211        0.8337700211
-Ti               0.5008198882        0.1670072539        0.1670072539
-Ti               0.4998657412        0.1670798914        0.5000000000
-Ti               0.5008198882        0.1670072539        0.8329927461
-Ti               0.4998657412        0.5000000000        0.1670798914
-Ti               0.5002219139        0.5000000000        0.5000000000
-Ti               0.4998657412        0.5000000000        0.8329201086
-Ti               0.5008198882        0.8329927461        0.1670072539
-Ti               0.4998657412        0.8329201086        0.5000000000
-Ti               0.5008198882        0.8329927461        0.8329927461
-Ti               0.8325134418        0.1670072539        0.1670072539
-Ti               0.8334675888        0.1670798914        0.5000000000
-Ti               0.8325134418        0.1670072539        0.8329927461
-Ti               0.8334675888        0.5000000000        0.1670798914
-Ti               0.8331114161        0.5000000000        0.5000000000
-Ti               0.8334675888        0.5000000000        0.8329201086
-Ti               0.8325134418        0.8329927461        0.1670072539
-Ti               0.8334675888        0.8329201086        0.5000000000
-Ti               0.8325134418        0.8329927461        0.8329927461
+Ti               0.1666666700        0.5000000000        0.8328842351
+Ti               0.1666666700        0.8337700209        0.1662299791
+Ti               0.1666666700        0.8328842351        0.5000000000
+Ti               0.1666666700        0.8337700209        0.8337700209
+Ti               0.5008198884        0.1670072539        0.1670072539
+Ti               0.4998657413        0.1670798915        0.5000000000
+Ti               0.5008198884        0.1670072539        0.8329927461
+Ti               0.4998657413        0.5000000000        0.1670798915
+Ti               0.5002219140        0.5000000000        0.5000000000
+Ti               0.4998657413        0.5000000000        0.8329201085
+Ti               0.5008198884        0.8329927461        0.1670072539
+Ti               0.4998657413        0.8329201085        0.5000000000
+Ti               0.5008198884        0.8329927461        0.8329927461
+Ti               0.8325134416        0.1670072539        0.1670072539
+Ti               0.8334675887        0.1670798915        0.5000000000
+Ti               0.8325134416        0.1670072539        0.8329927461
+Ti               0.8334675887        0.5000000000        0.1670798915
+Ti               0.8331114160        0.5000000000        0.5000000000
+Ti               0.8334675887        0.5000000000        0.8329201085
+Ti               0.8325134416        0.8329927461        0.1670072539
+Ti               0.8334675887        0.8329201085        0.5000000000
+Ti               0.8325134416        0.8329927461        0.8329927461
 H                0.1666666700        0.0000000000        0.0000000000
 
 
@@ -1390,9 +1186,9 @@ H                0.1666666700        0.0000000000        0.0000000000
 
      negative rho (up, down):  3.613E-02 0.000E+00
 
-     total cpu time spent up to now is      693.0 secs
+     total cpu time spent up to now is      229.3 secs
 
-     per-process dynamical memory:  1194.6 Mb
+     per-process dynamical memory:  1194.7 Mb
 
      Self-consistent Calculation
 
@@ -1400,153 +1196,153 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1166 MiB allocation reported by mallinfo(arena+hblkhd)
-         11775 MiB available memory on the node where the printing process lives
+         11517 MiB available memory on the node where the printing process lives
 ------------------
      c_bands:  3 eigenvalues not converged
      ethr =  1.00E-06,  avg # of iterations = 20.0
 
      negative rho (up, down):  3.612E-02 0.000E+00
 
-     total cpu time spent up to now is      788.5 secs
+     total cpu time spent up to now is      315.0 secs
 
-     total energy              =   -6439.89469338 Ry
-     estimated scf accuracy    <       0.94583532 Ry
+     total energy              =   -6439.89469174 Ry
+     estimated scf accuracy    <       0.94583875 Ry
 
      iteration #  2     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1244 MiB allocation reported by mallinfo(arena+hblkhd)
-         11613 MiB available memory on the node where the printing process lives
+         11749 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.46E-04,  avg # of iterations = 13.0
 
      negative rho (up, down):  3.605E-02 0.000E+00
 
-     total cpu time spent up to now is      854.7 secs
+     total cpu time spent up to now is      373.8 secs
 
-     total energy              =   -6437.69721304 Ry
-     estimated scf accuracy    <     132.83604028 Ry
+     total energy              =   -6437.69720442 Ry
+     estimated scf accuracy    <     132.83645944 Ry
 
      iteration #  3     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1253 MiB allocation reported by mallinfo(arena+hblkhd)
-         11785 MiB available memory on the node where the printing process lives
+         11747 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.46E-04,  avg # of iterations = 10.0
 
      negative rho (up, down):  3.605E-02 0.000E+00
 
-     total cpu time spent up to now is      912.7 secs
+     total cpu time spent up to now is      425.4 secs
 
-     total energy              =   -6440.23497245 Ry
-     estimated scf accuracy    <       2.49168874 Ry
+     total energy              =   -6440.23497233 Ry
+     estimated scf accuracy    <       2.49169015 Ry
 
      iteration #  4     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1263 MiB allocation reported by mallinfo(arena+hblkhd)
-         11750 MiB available memory on the node where the printing process lives
+         11785 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.46E-04,  avg # of iterations =  2.0
 
      negative rho (up, down):  3.607E-02 0.000E+00
 
-     total cpu time spent up to now is      948.6 secs
+     total cpu time spent up to now is      456.6 secs
 
-     total energy              =   -6440.31649505 Ry
-     estimated scf accuracy    <       0.16063914 Ry
+     total energy              =   -6440.31649499 Ry
+     estimated scf accuracy    <       0.16063953 Ry
 
      iteration #  5     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1272 MiB allocation reported by mallinfo(arena+hblkhd)
-         11811 MiB available memory on the node where the printing process lives
+         11512 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.48E-05,  avg # of iterations =  6.0
 
      negative rho (up, down):  3.608E-02 0.000E+00
 
-     total cpu time spent up to now is      989.4 secs
+     total cpu time spent up to now is      492.6 secs
 
-     total energy              =   -6440.32861692 Ry
-     estimated scf accuracy    <       0.23353309 Ry
+     total energy              =   -6440.32861689 Ry
+     estimated scf accuracy    <       0.23353336 Ry
 
      iteration #  6     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1282 MiB allocation reported by mallinfo(arena+hblkhd)
-         12191 MiB available memory on the node where the printing process lives
+         11764 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.48E-05,  avg # of iterations =  6.0
 
      negative rho (up, down):  3.609E-02 0.000E+00
 
-     total cpu time spent up to now is     1026.5 secs
+     total cpu time spent up to now is      524.7 secs
 
-     total energy              =   -6440.33510104 Ry
-     estimated scf accuracy    <       0.06544479 Ry
+     total energy              =   -6440.33510103 Ry
+     estimated scf accuracy    <       0.06544515 Ry
 
      iteration #  7     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
-          1291 MiB allocation reported by mallinfo(arena+hblkhd)
-         11816 MiB available memory on the node where the printing process lives
+          5816 MiB given to the printing process from OS
+          1292 MiB allocation reported by mallinfo(arena+hblkhd)
+         11436 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.01E-05,  avg # of iterations =  2.0
 
      negative rho (up, down):  3.610E-02 0.000E+00
 
-     total cpu time spent up to now is     1062.2 secs
+     total cpu time spent up to now is      556.1 secs
 
-     total energy              =   -6440.33786070 Ry
+     total energy              =   -6440.33786069 Ry
      estimated scf accuracy    <       0.00588532 Ry
 
      iteration #  8     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1301 MiB allocation reported by mallinfo(arena+hblkhd)
-         11799 MiB available memory on the node where the printing process lives
+         11509 MiB available memory on the node where the printing process lives
 ------------------
      c_bands:  1 eigenvalues not converged
      ethr =  9.07E-07,  avg # of iterations = 20.0
 
      negative rho (up, down):  3.610E-02 0.000E+00
 
-     total cpu time spent up to now is     1113.5 secs
+     total cpu time spent up to now is      602.6 secs
 
      total energy              =   -6440.33831582 Ry
-     estimated scf accuracy    <       0.01137658 Ry
+     estimated scf accuracy    <       0.01137657 Ry
 
      iteration #  9     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1311 MiB allocation reported by mallinfo(arena+hblkhd)
-         11516 MiB available memory on the node where the printing process lives
+         11445 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  9.07E-07,  avg # of iterations =  2.0
 
      negative rho (up, down):  3.610E-02 0.000E+00
 
-     total cpu time spent up to now is     1148.9 secs
+     total cpu time spent up to now is      633.6 secs
 
      total energy              =   -6440.33848026 Ry
      estimated scf accuracy    <       0.00249929 Ry
@@ -1555,15 +1351,15 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11731 MiB available memory on the node where the printing process lives
+         11768 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  3.85E-07,  avg # of iterations =  4.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1186.1 secs
+     total cpu time spent up to now is      666.3 secs
 
      total energy              =   -6440.33855513 Ry
      estimated scf accuracy    <       0.00067065 Ry
@@ -1572,117 +1368,117 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11788 MiB available memory on the node where the printing process lives
+         11404 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.03E-07,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1229.3 secs
+     total cpu time spent up to now is      705.0 secs
 
      total energy              =   -6440.33856868 Ry
-     estimated scf accuracy    <       0.00192324 Ry
+     estimated scf accuracy    <       0.00192325 Ry
 
      iteration # 12     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11527 MiB available memory on the node where the printing process lives
+         11662 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.03E-07,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1270.7 secs
+     total cpu time spent up to now is      741.5 secs
 
      total energy              =   -6440.33861037 Ry
-     estimated scf accuracy    <       0.00262324 Ry
+     estimated scf accuracy    <       0.00262321 Ry
 
      iteration # 13     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11726 MiB available memory on the node where the printing process lives
+         11717 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.03E-07,  avg # of iterations =  2.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1306.1 secs
+     total cpu time spent up to now is      772.7 secs
 
      total energy              =   -6440.33861545 Ry
-     estimated scf accuracy    <       0.00028126 Ry
+     estimated scf accuracy    <       0.00028125 Ry
 
      iteration # 14     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11778 MiB available memory on the node where the printing process lives
+         11582 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  4.33E-08,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1345.8 secs
+     total cpu time spent up to now is      808.1 secs
 
      total energy              =   -6440.33865480 Ry
-     estimated scf accuracy    <       0.00033889 Ry
+     estimated scf accuracy    <       0.00033890 Ry
 
      iteration # 15     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11857 MiB available memory on the node where the printing process lives
+         11678 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  4.33E-08,  avg # of iterations =  1.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1378.3 secs
+     total cpu time spent up to now is      836.5 secs
 
-     total energy              =   -6440.33865469 Ry
-     estimated scf accuracy    <       0.00008965 Ry
+     total energy              =   -6440.33865468 Ry
+     estimated scf accuracy    <       0.00008966 Ry
 
      iteration # 16     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11629 MiB available memory on the node where the printing process lives
+         12073 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.38E-08,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1417.5 secs
+     total cpu time spent up to now is      871.3 secs
 
-     total energy              =   -6440.33865660 Ry
-     estimated scf accuracy    <       0.00035686 Ry
+     total energy              =   -6440.33865659 Ry
+     estimated scf accuracy    <       0.00035690 Ry
 
      iteration # 17     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11510 MiB available memory on the node where the printing process lives
+         11724 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.38E-08,  avg # of iterations =  2.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1452.3 secs
+     total cpu time spent up to now is      902.4 secs
 
      total energy              =   -6440.33866497 Ry
      estimated scf accuracy    <       0.00001045 Ry
@@ -1691,15 +1487,15 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11595 MiB available memory on the node where the printing process lives
+         11726 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.61E-09,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1494.4 secs
+     total cpu time spent up to now is      939.9 secs
 
      total energy              =   -6440.33866585 Ry
      estimated scf accuracy    <       0.00003616 Ry
@@ -1708,15 +1504,15 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11503 MiB available memory on the node where the printing process lives
+         11651 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.61E-09,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1531.4 secs
+     total cpu time spent up to now is      973.2 secs
 
      total energy              =   -6440.33866702 Ry
      estimated scf accuracy    <       0.00000715 Ry
@@ -1725,15 +1521,15 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11228 MiB available memory on the node where the printing process lives
+         11912 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.10E-09,  avg # of iterations =  2.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1566.8 secs
+     total cpu time spent up to now is     1004.4 secs
 
      total energy              =   -6440.33866723 Ry
      estimated scf accuracy    <       0.00000313 Ry
@@ -1742,15 +1538,15 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11500 MiB available memory on the node where the printing process lives
+         11727 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  4.82E-10,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1605.8 secs
+     total cpu time spent up to now is     1038.5 secs
 
      total energy              =   -6440.33866730 Ry
      estimated scf accuracy    <       0.00000448 Ry
@@ -1759,15 +1555,15 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11727 MiB available memory on the node where the printing process lives
+         11089 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  4.82E-10,  avg # of iterations =  4.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1641.8 secs
+     total cpu time spent up to now is     1070.4 secs
 
      total energy              =   -6440.33866723 Ry
      estimated scf accuracy    <       0.00000166 Ry
@@ -1776,15 +1572,15 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         12145 MiB available memory on the node where the printing process lives
+         11721 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.55E-10,  avg # of iterations =  4.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1679.4 secs
+     total cpu time spent up to now is     1103.5 secs
 
      total energy              =   -6440.33866730 Ry
      estimated scf accuracy    <       0.00000770 Ry
@@ -1793,32 +1589,32 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11781 MiB available memory on the node where the printing process lives
+         11724 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.55E-10,  avg # of iterations =  2.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1714.6 secs
+     total cpu time spent up to now is     1134.7 secs
 
-     total energy              =   -6440.33866744 Ry
+     total energy              =   -6440.33866743 Ry
      estimated scf accuracy    <       0.00000284 Ry
 
      iteration # 25     ecut=    50.00 Ry     beta= 0.30
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11784 MiB available memory on the node where the printing process lives
+         11441 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.55E-10,  avg # of iterations =  1.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1747.3 secs
+     total cpu time spent up to now is     1163.1 secs
 
      total energy              =   -6440.33866750 Ry
      estimated scf accuracy    <       0.00000015 Ry
@@ -1827,15 +1623,15 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11774 MiB available memory on the node where the printing process lives
+         11677 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.27E-11,  avg # of iterations =  5.0
 
      negative rho (up, down):  3.611E-02 0.000E+00
 
-     total cpu time spent up to now is     1785.2 secs
+     total cpu time spent up to now is     1196.5 secs
 
      total energy              =   -6440.33866749 Ry
      estimated scf accuracy    <       0.00000063 Ry
@@ -1844,81 +1640,939 @@ H                0.1666666700        0.0000000000        0.0000000000
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          5814 MiB given to the printing process from OS
+          5816 MiB given to the printing process from OS
           1320 MiB allocation reported by mallinfo(arena+hblkhd)
-         11543 MiB available memory on the node where the printing process lives
+         11412 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  2.27E-11,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.611E-02 0.000E+00
+
+     total cpu time spent up to now is     1230.2 secs
+
+     total energy              =   -6440.33866751 Ry
+     estimated scf accuracy    <       0.00000017 Ry
+
+     iteration # 28     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1320 MiB allocation reported by mallinfo(arena+hblkhd)
+         11741 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  2.27E-11,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.611E-02 0.000E+00
+
+     total cpu time spent up to now is     1258.6 secs
+
+     total energy              =   -6440.33866752 Ry
+     estimated scf accuracy    <       0.00000004 Ry
+
+     iteration # 29     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1320 MiB allocation reported by mallinfo(arena+hblkhd)
+         11748 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  6.71E-12,  avg # of iterations =  2.0
+
+     negative rho (up, down):  3.611E-02 0.000E+00
+
+     total cpu time spent up to now is     1290.8 secs
+
+     total energy              =   -6440.33866752 Ry
+     estimated scf accuracy    <       0.00000003 Ry
+
+     iteration # 30     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1320 MiB allocation reported by mallinfo(arena+hblkhd)
+         11391 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  4.36E-12,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.611E-02 0.000E+00
+
+     total cpu time spent up to now is     1322.6 secs
+
+     total energy              =   -6440.33866752 Ry
+     estimated scf accuracy    <          9.6E-09 Ry
+
+     iteration # 31     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1320 MiB allocation reported by mallinfo(arena+hblkhd)
+         11402 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.48E-12,  avg # of iterations =  5.0
+
+     negative rho (up, down):  3.611E-02 0.000E+00
+
+     total cpu time spent up to now is     1355.4 secs
+
+     total energy              =   -6440.33866752 Ry
+     estimated scf accuracy    <          6.8E-09 Ry
+
+     iteration # 32     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1320 MiB allocation reported by mallinfo(arena+hblkhd)
+         11412 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.05E-12,  avg # of iterations =  4.0
+
+     negative rho (up, down):  3.611E-02 0.000E+00
+
+     total cpu time spent up to now is     1388.6 secs
+
+     total energy              =   -6440.33866752 Ry
+     estimated scf accuracy    <          5.7E-09 Ry
+
+     iteration # 33     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1320 MiB allocation reported by mallinfo(arena+hblkhd)
+         11749 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  8.81E-13,  avg # of iterations =  2.0
+
+     negative rho (up, down):  3.611E-02 0.000E+00
+
+     total cpu time spent up to now is     1420.3 secs
+
+     total energy              =   -6440.33866752 Ry
+     estimated scf accuracy    <          6.4E-09 Ry
+
+     iteration # 34     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1320 MiB allocation reported by mallinfo(arena+hblkhd)
+         11769 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  8.81E-13,  avg # of iterations =  1.0
+
+     negative rho (up, down):  3.611E-02 0.000E+00
+
+     total cpu time spent up to now is     1448.7 secs
+
+     End of self-consistent calculation
+
+          k = 0.0000 0.0000 0.0000 ( 39127 PWs)   bands (ev):
+
+   -44.0996 -44.0809 -44.0809 -44.0707 -44.0478 -44.0184 -44.0108 -44.0091
+   -44.0007 -44.0007 -43.9902 -43.9896 -43.9855 -43.9855 -43.9849 -43.9776
+   -43.9776 -43.9766 -43.9725 -43.9673 -43.9673 -43.9655 -43.9642 -43.9630
+   -43.9630 -43.9588 -43.9588 -43.9557 -43.9496 -43.9443 -43.9416 -43.9404
+   -43.9371 -43.9371 -43.9355 -43.9335 -43.9333 -43.9333 -43.9313 -43.9313
+   -43.9304 -43.9256 -43.9238 -43.9238 -43.9198 -43.9189 -43.9178 -43.9167
+   -43.9092 -43.9092 -43.9092 -43.8821 -43.8590 -43.8528 -20.5367 -20.5333
+   -20.5272 -20.5272 -20.5241 -20.5220 -20.5220 -20.5191 -20.5178 -20.5169
+   -20.5169 -20.5169 -20.4598 -20.4592 -20.4491 -20.4491 -20.4469 -20.4385
+   -20.4346 -20.4346 -20.4285 -20.4285 -20.4262 -20.4249 -20.4226 -20.4218
+   -20.4193 -20.4193 -20.4183 -20.4177 -20.4140 -20.4140 -20.3937 -20.3937
+   -20.3919 -20.3872 -20.3870 -20.3862 -20.3837 -20.3837 -20.3793 -20.3793
+   -20.3757 -20.3753 -20.3738 -20.3709 -20.3695 -20.3695 -20.3691 -20.3688
+   -20.3688 -20.3660 -20.3596 -20.3566 -20.3530 -20.3530 -20.3485 -20.2995
+   -20.2898 -20.2898 -20.2803 -20.2803 -20.2799 -20.2742 -20.2676 -20.2676
+   -20.2632 -20.2632 -20.2622 -20.2302 -20.2229 -20.2195 -20.2161 -20.2161
+   -20.2160 -20.2160 -20.2045 -20.2045 -20.2024 -20.2021 -20.2017 -20.1731
+   -20.1632 -20.1566 -20.1459 -20.1459 -20.1446 -20.1349 -20.1334 -20.1334
+   -20.1299 -20.1274 -20.1262 -20.1262 -20.1141 -20.1141 -20.1066 -20.1054
+   -20.1033 -20.1033 -20.0997 -20.0990 -20.0990 -20.0980 -20.0979 -20.0976
+   -20.0966 -20.0962 -20.0954 -20.0954 -20.0945 -20.0920 -20.0897 -20.0860
+   -20.0835 -20.0835 -20.0819 -20.0777 -20.0777 -20.0735 -20.0735 -20.0707
+   -20.0704 -20.0702 -20.0702 -20.0679 -20.0652 -20.0619 -20.0605 -20.0605
+   -20.0592 -20.0592 -20.0582 -20.0565 -20.0451 -20.0451 -20.0432 -20.0397
+   -20.0397 -20.0367 -20.0355 -20.0352 -20.0334 -20.0334 -20.0303 -20.0091
+   -20.0091 -19.9726 -19.9670 -19.9665 -19.9658 -19.9658 -19.9658 -19.9628
+   -19.9620 -19.9611 -19.9611 -19.9553 -19.9539 -19.9539 -19.9421 -19.9421
+     6.0709   7.0474   8.4587   8.4587   8.4594   8.4601   8.4609   8.8253
+     9.5417   9.5417   9.5578   9.5579   9.5669   9.5674   9.5699   9.5699
+     9.5702   9.5702   9.5721  10.0498  10.5906  10.6140  10.7889  10.7889
+    10.8079  10.8100  10.8129  10.8129  10.8267  10.8267  10.8276  10.8281
+    10.8341  10.8371  10.8540  10.8540  10.8603  10.8625  10.8744  10.8744
+    10.8846  10.8853  10.8937  10.8988  10.8988  10.9037  10.9076  11.4080
+    11.5548  11.5581  11.5595  11.5595  11.5836  11.6202  11.6461  11.6461
+    11.6685  11.6712  11.6787  11.6787  11.6824  11.7983  12.0153  12.0153
+    12.0340  12.0340  12.0576  12.0705  12.0705  12.0748  12.0757  12.0776
+    12.0794  12.0794  12.0803  12.0832  12.0847  12.0869  12.0909  12.0909
+    12.0910  12.0923  12.0923  12.0925  12.0935  12.0935  12.0942  12.0959
+    12.0974  12.1046  12.1104  12.1175  12.1175  12.2322  12.3127  12.3139
+    12.3172  12.3172  12.3266  12.3277  12.3277  12.3299  12.3299  12.3345
+    12.3628  12.4828  12.4828  12.4893  12.4907  12.4907  12.4956  12.4963
+    12.4983  12.4986  12.5008  12.5158  12.5158  12.7965  12.8444  12.8444
+    12.8648  12.8739  12.8739  12.8759  12.8900  12.8930  12.8988  12.8988
+    12.9058  12.9111  12.9111  12.9115  12.9121  12.9163  12.9167  12.9195
+    12.9227  12.9227  12.9368  12.9368  12.9471  13.4773  13.4773  13.4792
+    13.4807  13.4807  13.4846  13.4939  13.5009  13.5102  13.5102  13.5149
+    13.5151  13.5151  13.5216  13.5216  13.7801  13.8016  13.8348  13.8348
+    13.8572  13.8761  14.0988  14.1428  14.1443  14.1487  14.1487  14.1672
+    14.2983  14.4079  14.4079  14.4214  14.4461  14.4670
+
+     occupation numbers 
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000   1.0000
+     1.0003   1.0004   1.0004   1.0004   1.0006   1.0011   1.0016   1.0016
+     1.0023   1.0024   1.0027   1.0027   1.0029   1.0135   1.0749   1.0749
+     1.0792   1.0792   1.0827   1.0833   1.0833   1.0833   1.0833   1.0832
+     1.0831   1.0831   1.0831   1.0829   1.0828   1.0825   1.0821   1.0821
+     1.0820   1.0819   1.0819   1.0818   1.0817   1.0817   1.0816   1.0813
+     1.0810   1.0794   1.0778   1.0755   1.0755   0.9597   0.7874   0.7842
+     0.7759   0.7759   0.7517   0.7489   0.7489   0.7432   0.7432   0.7311
+     0.6544   0.3376   0.3376   0.3226   0.3194   0.3194   0.3085   0.3069
+     0.3025   0.3019   0.2970   0.2655   0.2655   0.0115   0.0055   0.0055
+     0.0040   0.0034   0.0034   0.0033   0.0026   0.0025   0.0022   0.0022
+     0.0020   0.0018   0.0018   0.0018   0.0018   0.0016   0.0016   0.0015
+     0.0015   0.0015   0.0011   0.0011   0.0009   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+     0.0000   0.0000   0.0000   0.0000   0.0000   0.0000
+
+     the Fermi energy is    12.4568 ev
+
+!    total energy              =   -6440.33866752 Ry
+     estimated scf accuracy    <          9.1E-10 Ry
+     smearing contrib. (-TS)   =       0.09242963 Ry
+     internal energy E=F+TS    =   -6440.43109715 Ry
+
+     The total energy is F=E-TS. E is the sum of the following terms:
+     one-electron contribution =   -2255.35815637 Ry
+     hartree contribution      =    1329.04965085 Ry
+     xc contribution           =    -973.18499145 Ry
+     ewald contribution        =   -4540.93760018 Ry
+
+     convergence has been achieved in  34 iterations
+
+     negative rho (up, down):  3.611E-02 0.000E+00
+
+     Forces acting on atoms (cartesian axes, Ry/au):
+
+     atom    1 type  2   force =    -0.01518094    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00335969    0.00000000    0.00184071
+     atom    3 type  2   force =     0.00335969    0.00000000   -0.00184071
+     atom    4 type  2   force =     0.00335969    0.00184071    0.00000000
+     atom    5 type  2   force =    -0.00061116   -0.00045298   -0.00045298
+     atom    6 type  2   force =    -0.00061116   -0.00045298    0.00045298
+     atom    7 type  2   force =     0.00335969   -0.00184071    0.00000000
+     atom    8 type  2   force =    -0.00061116    0.00045298   -0.00045298
+     atom    9 type  2   force =    -0.00061116    0.00045298    0.00045298
+     atom   10 type  2   force =     0.01518094    0.00000000    0.00000000
+     atom   11 type  2   force =    -0.00335969    0.00000000    0.00184071
+     atom   12 type  2   force =    -0.00335969    0.00000000   -0.00184071
+     atom   13 type  2   force =    -0.00335969    0.00184071    0.00000000
+     atom   14 type  2   force =     0.00061116   -0.00045298   -0.00045298
+     atom   15 type  2   force =     0.00061116   -0.00045298    0.00045298
+     atom   16 type  2   force =    -0.00335969   -0.00184071    0.00000000
+     atom   17 type  2   force =     0.00061116    0.00045298   -0.00045298
+     atom   18 type  2   force =     0.00061116    0.00045298    0.00045298
+     atom   19 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   20 type  2   force =     0.00000000    0.00000000   -0.00052143
+     atom   21 type  2   force =     0.00000000    0.00000000    0.00052143
+     atom   22 type  2   force =     0.00000000   -0.00052143    0.00000000
+     atom   23 type  2   force =     0.00000000    0.00200243    0.00200243
+     atom   24 type  2   force =     0.00000000    0.00200243   -0.00200243
+     atom   25 type  2   force =     0.00000000    0.00052143    0.00000000
+     atom   26 type  2   force =     0.00000000   -0.00200243    0.00200243
+     atom   27 type  2   force =     0.00000000   -0.00200243   -0.00200243
+     atom   28 type  2   force =     0.00000000   -0.00654149   -0.00654149
+     atom   29 type  2   force =     0.00000000    0.00372985    0.00000000
+     atom   30 type  2   force =     0.00000000   -0.00654149    0.00654149
+     atom   31 type  2   force =     0.00000000    0.00000000    0.00372985
+     atom   32 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   33 type  2   force =     0.00000000    0.00000000   -0.00372985
+     atom   34 type  2   force =     0.00000000    0.00654149   -0.00654149
+     atom   35 type  2   force =     0.00000000   -0.00372985    0.00000000
+     atom   36 type  2   force =     0.00000000    0.00654149    0.00654149
+     atom   37 type  2   force =     0.00492168    0.00424503    0.00424503
+     atom   38 type  2   force =    -0.00061548   -0.00007866    0.00000000
+     atom   39 type  2   force =     0.00492168    0.00424503   -0.00424503
+     atom   40 type  2   force =    -0.00061548    0.00000000   -0.00007866
+     atom   41 type  2   force =     0.00034473    0.00000000   -0.00000000
+     atom   42 type  2   force =    -0.00061548   -0.00000000    0.00007866
+     atom   43 type  2   force =     0.00492168   -0.00424503    0.00424503
+     atom   44 type  2   force =    -0.00061548    0.00007866    0.00000000
+     atom   45 type  2   force =     0.00492168   -0.00424503   -0.00424503
+     atom   46 type  2   force =    -0.00492168    0.00424503    0.00424503
+     atom   47 type  2   force =     0.00061548   -0.00007866   -0.00000000
+     atom   48 type  2   force =    -0.00492168    0.00424503   -0.00424503
+     atom   49 type  2   force =     0.00061548    0.00000000   -0.00007866
+     atom   50 type  2   force =    -0.00034473    0.00000000   -0.00000000
+     atom   51 type  2   force =     0.00061548    0.00000000    0.00007866
+     atom   52 type  2   force =    -0.00492168   -0.00424503    0.00424503
+     atom   53 type  2   force =     0.00061548    0.00007866    0.00000000
+     atom   54 type  2   force =    -0.00492168   -0.00424503   -0.00424503
+     atom   55 type  1   force =     0.00000000    0.00000000    0.00000000
+     The non-local contrib.  to forces
+     atom    1 type  2   force =     0.06735277    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00009625   -0.00000000   -0.00450024
+     atom    3 type  2   force =     0.00009625   -0.00000000    0.00450024
+     atom    4 type  2   force =     0.00009625   -0.00450024    0.00000000
+     atom    5 type  2   force =    -0.00009466    0.00049389    0.00049389
+     atom    6 type  2   force =    -0.00009466    0.00049389   -0.00049389
+     atom    7 type  2   force =     0.00009625    0.00450024    0.00000000
+     atom    8 type  2   force =    -0.00009466   -0.00049389    0.00049389
+     atom    9 type  2   force =    -0.00009466   -0.00049389   -0.00049389
+     atom   10 type  2   force =    -0.06735277    0.00000000    0.00000000
+     atom   11 type  2   force =    -0.00009625    0.00000000   -0.00450024
+     atom   12 type  2   force =    -0.00009625   -0.00000000    0.00450024
+     atom   13 type  2   force =    -0.00009625   -0.00450024    0.00000000
+     atom   14 type  2   force =     0.00009466    0.00049389    0.00049389
+     atom   15 type  2   force =     0.00009466    0.00049389   -0.00049389
+     atom   16 type  2   force =    -0.00009625    0.00450024    0.00000000
+     atom   17 type  2   force =     0.00009466   -0.00049389    0.00049389
+     atom   18 type  2   force =     0.00009466   -0.00049389   -0.00049389
+     atom   19 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   20 type  2   force =     0.00000000    0.00000000   -0.00097248
+     atom   21 type  2   force =     0.00000000    0.00000000    0.00097248
+     atom   22 type  2   force =    -0.00000000   -0.00097248    0.00000000
+     atom   23 type  2   force =     0.00000000    0.00018827    0.00018827
+     atom   24 type  2   force =     0.00000000    0.00018827   -0.00018827
+     atom   25 type  2   force =    -0.00000000    0.00097248    0.00000000
+     atom   26 type  2   force =     0.00000000   -0.00018827    0.00018827
+     atom   27 type  2   force =     0.00000000   -0.00018827   -0.00018827
+     atom   28 type  2   force =     0.00000000   -0.01450358   -0.01450358
+     atom   29 type  2   force =     0.00000000    0.00067967    0.00000000
+     atom   30 type  2   force =     0.00000000   -0.01450358    0.01450358
+     atom   31 type  2   force =     0.00000000    0.00000000    0.00067967
+     atom   32 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   33 type  2   force =     0.00000000    0.00000000   -0.00067967
+     atom   34 type  2   force =     0.00000000    0.01450358   -0.01450358
+     atom   35 type  2   force =     0.00000000   -0.00067967    0.00000000
+     atom   36 type  2   force =     0.00000000    0.01450358    0.01450358
+     atom   37 type  2   force =    -0.00336534   -0.00310919   -0.00310919
+     atom   38 type  2   force =     0.00159235   -0.00127970    0.00000000
+     atom   39 type  2   force =    -0.00336534   -0.00310919    0.00310919
+     atom   40 type  2   force =     0.00159235   -0.00000000   -0.00127970
+     atom   41 type  2   force =     0.00140017    0.00000000    0.00000000
+     atom   42 type  2   force =     0.00159235   -0.00000000    0.00127970
+     atom   43 type  2   force =    -0.00336534    0.00310919   -0.00310919
+     atom   44 type  2   force =     0.00159235    0.00127970   -0.00000000
+     atom   45 type  2   force =    -0.00336534    0.00310919    0.00310919
+     atom   46 type  2   force =     0.00336534   -0.00310919   -0.00310919
+     atom   47 type  2   force =    -0.00159235   -0.00127970   -0.00000000
+     atom   48 type  2   force =     0.00336534   -0.00310919    0.00310919
+     atom   49 type  2   force =    -0.00159235    0.00000000   -0.00127970
+     atom   50 type  2   force =    -0.00140017    0.00000000    0.00000000
+     atom   51 type  2   force =    -0.00159235   -0.00000000    0.00127970
+     atom   52 type  2   force =     0.00336534    0.00310919   -0.00310919
+     atom   53 type  2   force =    -0.00159235    0.00127970    0.00000000
+     atom   54 type  2   force =     0.00336534    0.00310919    0.00310919
+     atom   55 type  1   force =     0.00000000    0.00000000    0.00000000
+     The ionic contribution  to forces
+     atom    1 type  2   force =     1.45363425   -0.00000000   -0.00000000
+     atom    2 type  2   force =     0.22657119   -0.00000000   -0.06568734
+     atom    3 type  2   force =     0.22657119   -0.00000000    0.06568734
+     atom    4 type  2   force =     0.22657119   -0.06568734   -0.00000000
+     atom    5 type  2   force =     0.19298897   -0.04679733   -0.04679733
+     atom    6 type  2   force =     0.19298897   -0.04679733    0.04679733
+     atom    7 type  2   force =     0.22657119    0.06568734   -0.00000000
+     atom    8 type  2   force =     0.19298897    0.04679733   -0.04679733
+     atom    9 type  2   force =     0.19298897    0.04679733    0.04679733
+     atom   10 type  2   force =    -1.45363279   -0.00000000   -0.00000000
+     atom   11 type  2   force =    -0.22657020   -0.00000000   -0.06568732
+     atom   12 type  2   force =    -0.22657020   -0.00000000    0.06568732
+     atom   13 type  2   force =    -0.22657020   -0.06568732   -0.00000000
+     atom   14 type  2   force =    -0.19298796   -0.04679733   -0.04679733
+     atom   15 type  2   force =    -0.19298796   -0.04679733    0.04679733
+     atom   16 type  2   force =    -0.22657020    0.06568732   -0.00000000
+     atom   17 type  2   force =    -0.19298796    0.04679733   -0.04679733
+     atom   18 type  2   force =    -0.19298796    0.04679733    0.04679733
+     atom   19 type  2   force =    -0.00000106   -0.00000000   -0.00000000
+     atom   20 type  2   force =    -0.00000099   -0.00000000    0.53798503
+     atom   21 type  2   force =    -0.00000099   -0.00000000   -0.53798503
+     atom   22 type  2   force =    -0.00000099    0.53798503   -0.00000000
+     atom   23 type  2   force =    -0.00000100    0.04230213    0.04230213
+     atom   24 type  2   force =    -0.00000100    0.04230213   -0.04230213
+     atom   25 type  2   force =    -0.00000099   -0.53798503   -0.00000000
+     atom   26 type  2   force =    -0.00000100   -0.04230213    0.04230213
+     atom   27 type  2   force =    -0.00000100   -0.04230213   -0.04230213
+     atom   28 type  2   force =    -0.00000104   -0.20564127   -0.20564127
+     atom   29 type  2   force =    -0.00000102    0.03035192   -0.00000000
+     atom   30 type  2   force =    -0.00000104   -0.20564127    0.20564127
+     atom   31 type  2   force =    -0.00000102   -0.00000000    0.03035192
+     atom   32 type  2   force =    -0.00000101    0.00000000    0.00000000
+     atom   33 type  2   force =    -0.00000102   -0.00000000   -0.03035192
+     atom   34 type  2   force =    -0.00000104    0.20564127   -0.20564127
+     atom   35 type  2   force =    -0.00000102   -0.03035192   -0.00000000
+     atom   36 type  2   force =    -0.00000104    0.20564127    0.20564127
+     atom   37 type  2   force =    -0.29027761    0.57130766    0.57130766
+     atom   38 type  2   force =    -0.03433244   -0.10332311    0.00000000
+     atom   39 type  2   force =    -0.29027761    0.57130766   -0.57130766
+     atom   40 type  2   force =    -0.03433244    0.00000000   -0.10332311
+     atom   41 type  2   force =    -0.18910910    0.00000000    0.00000000
+     atom   42 type  2   force =    -0.03433244    0.00000000    0.10332311
+     atom   43 type  2   force =    -0.29027761   -0.57130766    0.57130766
+     atom   44 type  2   force =    -0.03433244    0.10332311    0.00000000
+     atom   45 type  2   force =    -0.29027761   -0.57130766   -0.57130766
+     atom   46 type  2   force =     0.29027862    0.57130765    0.57130765
+     atom   47 type  2   force =     0.03433345   -0.10332312    0.00000000
+     atom   48 type  2   force =     0.29027862    0.57130765   -0.57130765
+     atom   49 type  2   force =     0.03433345    0.00000000   -0.10332312
+     atom   50 type  2   force =     0.18911011    0.00000000    0.00000000
+     atom   51 type  2   force =     0.03433345    0.00000000    0.10332312
+     atom   52 type  2   force =     0.29027862   -0.57130765    0.57130765
+     atom   53 type  2   force =     0.03433345    0.10332312    0.00000000
+     atom   54 type  2   force =     0.29027862   -0.57130765   -0.57130765
+     atom   55 type  1   force =    -0.00000028   -0.00000000   -0.00000000
+     The local contribution  to forces
+     atom    1 type  2   force =    -1.53473706    0.00000000    0.00000000
+     atom    2 type  2   force =    -0.22369925    0.00000000    0.07136429
+     atom    3 type  2   force =    -0.22369925    0.00000000   -0.07136429
+     atom    4 type  2   force =    -0.22369925    0.07136429    0.00000000
+     atom    5 type  2   force =    -0.19297550    0.04581223    0.04581223
+     atom    6 type  2   force =    -0.19297550    0.04581223   -0.04581223
+     atom    7 type  2   force =    -0.22369925   -0.07136429    0.00000000
+     atom    8 type  2   force =    -0.19297550   -0.04581223    0.04581223
+     atom    9 type  2   force =    -0.19297550   -0.04581223   -0.04581223
+     atom   10 type  2   force =     1.53473706    0.00000000    0.00000000
+     atom   11 type  2   force =     0.22369925    0.00000000    0.07136429
+     atom   12 type  2   force =     0.22369925    0.00000000   -0.07136429
+     atom   13 type  2   force =     0.22369925    0.07136429    0.00000000
+     atom   14 type  2   force =     0.19297550    0.04581223    0.04581223
+     atom   15 type  2   force =     0.19297550    0.04581223   -0.04581223
+     atom   16 type  2   force =     0.22369925   -0.07136429    0.00000000
+     atom   17 type  2   force =     0.19297550   -0.04581223    0.04581223
+     atom   18 type  2   force =     0.19297550   -0.04581223   -0.04581223
+     atom   19 type  2   force =    -0.00000745    0.00000000    0.00000000
+     atom   20 type  2   force =    -0.00000753    0.00000000   -0.53721902
+     atom   21 type  2   force =    -0.00000753    0.00000000    0.53721902
+     atom   22 type  2   force =    -0.00000753   -0.53721902    0.00000000
+     atom   23 type  2   force =    -0.00000752   -0.04063674   -0.04063674
+     atom   24 type  2   force =    -0.00000752   -0.04063674    0.04063674
+     atom   25 type  2   force =    -0.00000753    0.53721902    0.00000000
+     atom   26 type  2   force =    -0.00000752    0.04063674   -0.04063674
+     atom   27 type  2   force =    -0.00000752    0.04063674    0.04063674
+     atom   28 type  2   force =    -0.00000751    0.21531690    0.21531690
+     atom   29 type  2   force =    -0.00000751   -0.02728694    0.00000000
+     atom   30 type  2   force =    -0.00000751    0.21531690   -0.21531690
+     atom   31 type  2   force =    -0.00000751    0.00000000   -0.02728694
+     atom   32 type  2   force =    -0.00000752    0.00000000    0.00000000
+     atom   33 type  2   force =    -0.00000751    0.00000000    0.02728694
+     atom   34 type  2   force =    -0.00000751   -0.21531690    0.21531690
+     atom   35 type  2   force =    -0.00000751    0.02728694    0.00000000
+     atom   36 type  2   force =    -0.00000751   -0.21531690   -0.21531690
+     atom   37 type  2   force =     0.29821333   -0.56446374   -0.56446374
+     atom   38 type  2   force =     0.03216201    0.10444013    0.00000000
+     atom   39 type  2   force =     0.29821333   -0.56446374    0.56446374
+     atom   40 type  2   force =     0.03216201    0.00000000    0.10444013
+     atom   41 type  2   force =     0.18814388    0.00000000    0.00000000
+     atom   42 type  2   force =     0.03216201    0.00000000   -0.10444013
+     atom   43 type  2   force =     0.29821333    0.56446374   -0.56446374
+     atom   44 type  2   force =     0.03216201   -0.10444013    0.00000000
+     atom   45 type  2   force =     0.29821333    0.56446374    0.56446374
+     atom   46 type  2   force =    -0.29821333   -0.56446374   -0.56446374
+     atom   47 type  2   force =    -0.03216201    0.10444013    0.00000000
+     atom   48 type  2   force =    -0.29821333   -0.56446374    0.56446374
+     atom   49 type  2   force =    -0.03216201    0.00000000    0.10444013
+     atom   50 type  2   force =    -0.18814388    0.00000000    0.00000000
+     atom   51 type  2   force =    -0.03216201    0.00000000   -0.10444013
+     atom   52 type  2   force =    -0.29821333    0.56446374   -0.56446374
+     atom   53 type  2   force =    -0.03216201   -0.10444013    0.00000000
+     atom   54 type  2   force =    -0.29821333    0.56446374    0.56446374
+     atom   55 type  1   force =    -0.00000002   -0.00000000   -0.00000000
+     The core correction contribution to forces
+     atom    1 type  2   force =    -0.00140513    0.00000000   -0.00000000
+     atom    2 type  2   force =     0.00041573   -0.00000000    0.00065814
+     atom    3 type  2   force =     0.00041573   -0.00000000   -0.00065814
+     atom    4 type  2   force =     0.00041573    0.00065814   -0.00000000
+     atom    5 type  2   force =    -0.00051144    0.00002666    0.00002666
+     atom    6 type  2   force =    -0.00051144    0.00002666   -0.00002666
+     atom    7 type  2   force =     0.00041573   -0.00065814   -0.00000000
+     atom    8 type  2   force =    -0.00051144   -0.00002666    0.00002666
+     atom    9 type  2   force =    -0.00051144   -0.00002666   -0.00002666
+     atom   10 type  2   force =     0.00140513    0.00000000    0.00000000
+     atom   11 type  2   force =    -0.00041573   -0.00000000    0.00065814
+     atom   12 type  2   force =    -0.00041573   -0.00000000   -0.00065814
+     atom   13 type  2   force =    -0.00041573    0.00065814   -0.00000000
+     atom   14 type  2   force =     0.00051144    0.00002666    0.00002666
+     atom   15 type  2   force =     0.00051144    0.00002666   -0.00002666
+     atom   16 type  2   force =    -0.00041573   -0.00065814   -0.00000000
+     atom   17 type  2   force =     0.00051144   -0.00002666    0.00002666
+     atom   18 type  2   force =     0.00051144   -0.00002666   -0.00002666
+     atom   19 type  2   force =     0.00000020    0.00000000    0.00000000
+     atom   20 type  2   force =     0.00000020    0.00000000   -0.00032400
+     atom   21 type  2   force =     0.00000020    0.00000000    0.00032400
+     atom   22 type  2   force =     0.00000020   -0.00032400    0.00000000
+     atom   23 type  2   force =     0.00000020    0.00014307    0.00014307
+     atom   24 type  2   force =     0.00000020    0.00014307   -0.00014307
+     atom   25 type  2   force =     0.00000020    0.00032400    0.00000000
+     atom   26 type  2   force =     0.00000020   -0.00014307    0.00014307
+     atom   27 type  2   force =     0.00000020   -0.00014307   -0.00014307
+     atom   28 type  2   force =     0.00000020   -0.00172077   -0.00172077
+     atom   29 type  2   force =     0.00000020   -0.00003215   -0.00000000
+     atom   30 type  2   force =     0.00000020   -0.00172077    0.00172077
+     atom   31 type  2   force =     0.00000020   -0.00000000   -0.00003215
+     atom   32 type  2   force =     0.00000020   -0.00000000   -0.00000000
+     atom   33 type  2   force =     0.00000020   -0.00000000    0.00003215
+     atom   34 type  2   force =     0.00000020    0.00172077   -0.00172077
+     atom   35 type  2   force =     0.00000020    0.00003215   -0.00000000
+     atom   36 type  2   force =     0.00000020    0.00172077    0.00172077
+     atom   37 type  2   force =     0.00033019    0.00050444    0.00050444
+     atom   38 type  2   force =    -0.00005630    0.00007565   -0.00000000
+     atom   39 type  2   force =     0.00033019    0.00050444   -0.00050444
+     atom   40 type  2   force =    -0.00005630   -0.00000000    0.00007565
+     atom   41 type  2   force =    -0.00010117    0.00000000   -0.00000000
+     atom   42 type  2   force =    -0.00005630   -0.00000000   -0.00007565
+     atom   43 type  2   force =     0.00033019   -0.00050444    0.00050444
+     atom   44 type  2   force =    -0.00005630   -0.00007565   -0.00000000
+     atom   45 type  2   force =     0.00033019   -0.00050444   -0.00050444
+     atom   46 type  2   force =    -0.00033019    0.00050444    0.00050444
+     atom   47 type  2   force =     0.00005630    0.00007565   -0.00000000
+     atom   48 type  2   force =    -0.00033019    0.00050444   -0.00050444
+     atom   49 type  2   force =     0.00005630   -0.00000000    0.00007565
+     atom   50 type  2   force =     0.00010117   -0.00000000   -0.00000000
+     atom   51 type  2   force =     0.00005630   -0.00000000   -0.00007565
+     atom   52 type  2   force =    -0.00033019   -0.00050444    0.00050444
+     atom   53 type  2   force =     0.00005630   -0.00007565   -0.00000000
+     atom   54 type  2   force =    -0.00033019   -0.00050444   -0.00050444
+     atom   55 type  1   force =     0.00000000    0.00000000    0.00000000
+     The Hubbard contrib.    to forces
+     atom    1 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    2 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    3 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    4 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    5 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    6 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    7 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    8 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom    9 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   10 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   11 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   12 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   13 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   14 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   15 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   16 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   17 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   18 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   19 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   20 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   21 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   22 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   23 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   24 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   25 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   26 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   27 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   28 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   29 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   30 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   31 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   32 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   33 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   34 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   35 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   36 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   37 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   38 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   39 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   40 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   41 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   42 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   43 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   44 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   45 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   46 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   47 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   48 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   49 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   50 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   51 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   52 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   53 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   54 type  2   force =     0.00000000    0.00000000    0.00000000
+     atom   55 type  1   force =     0.00000000    0.00000000    0.00000000
+     The SCF correction term to forces
+     atom    1 type  2   force =    -0.00002505   -0.00000000    0.00000000
+     atom    2 type  2   force =    -0.00002373   -0.00000000    0.00000585
+     atom    3 type  2   force =    -0.00002373   -0.00000000   -0.00000585
+     atom    4 type  2   force =    -0.00002373    0.00000585   -0.00000000
+     atom    5 type  2   force =    -0.00001803    0.00001157    0.00001157
+     atom    6 type  2   force =    -0.00001803    0.00001157   -0.00001157
+     atom    7 type  2   force =    -0.00002373   -0.00000585   -0.00000000
+     atom    8 type  2   force =    -0.00001803   -0.00001157    0.00001157
+     atom    9 type  2   force =    -0.00001803   -0.00001157   -0.00001157
+     atom   10 type  2   force =     0.00002505   -0.00000000   -0.00000000
+     atom   11 type  2   force =     0.00002373   -0.00000000    0.00000585
+     atom   12 type  2   force =     0.00002373   -0.00000000   -0.00000585
+     atom   13 type  2   force =     0.00002373    0.00000585    0.00000000
+     atom   14 type  2   force =     0.00001803    0.00001157    0.00001157
+     atom   15 type  2   force =     0.00001803    0.00001157   -0.00001157
+     atom   16 type  2   force =     0.00002373   -0.00000585    0.00000000
+     atom   17 type  2   force =     0.00001803   -0.00001157    0.00001157
+     atom   18 type  2   force =     0.00001803   -0.00001157   -0.00001157
+     atom   19 type  2   force =    -0.00000000   -0.00000000   -0.00000000
+     atom   20 type  2   force =     0.00000000    0.00000000    0.00000905
+     atom   21 type  2   force =     0.00000000    0.00000000   -0.00000905
+     atom   22 type  2   force =     0.00000000    0.00000905   -0.00000000
+     atom   23 type  2   force =     0.00000000    0.00000570    0.00000570
+     atom   24 type  2   force =     0.00000000    0.00000570   -0.00000570
+     atom   25 type  2   force =     0.00000000   -0.00000905    0.00000000
+     atom   26 type  2   force =     0.00000000   -0.00000570    0.00000570
+     atom   27 type  2   force =     0.00000000   -0.00000570   -0.00000570
+     atom   28 type  2   force =     0.00000000    0.00000724    0.00000724
+     atom   29 type  2   force =     0.00000000    0.00001735   -0.00000000
+     atom   30 type  2   force =     0.00000000    0.00000724   -0.00000724
+     atom   31 type  2   force =     0.00000000   -0.00000000    0.00001735
+     atom   32 type  2   force =    -0.00000000   -0.00000000    0.00000000
+     atom   33 type  2   force =     0.00000000   -0.00000000   -0.00001735
+     atom   34 type  2   force =     0.00000000   -0.00000724    0.00000724
+     atom   35 type  2   force =     0.00000000   -0.00001735    0.00000000
+     atom   36 type  2   force =     0.00000000   -0.00000724   -0.00000724
+     atom   37 type  2   force =     0.00002161    0.00000586    0.00000586
+     atom   38 type  2   force =     0.00001940    0.00000838    0.00000000
+     atom   39 type  2   force =     0.00002161    0.00000586   -0.00000586
+     atom   40 type  2   force =     0.00001940    0.00000000    0.00000838
+     atom   41 type  2   force =     0.00001144    0.00000000   -0.00000000
+     atom   42 type  2   force =     0.00001940    0.00000000   -0.00000838
+     atom   43 type  2   force =     0.00002161   -0.00000586    0.00000586
+     atom   44 type  2   force =     0.00001940   -0.00000838   -0.00000000
+     atom   45 type  2   force =     0.00002161   -0.00000586   -0.00000586
+     atom   46 type  2   force =    -0.00002161    0.00000586    0.00000586
+     atom   47 type  2   force =    -0.00001940    0.00000838    0.00000000
+     atom   48 type  2   force =    -0.00002161    0.00000586   -0.00000586
+     atom   49 type  2   force =    -0.00001940    0.00000000    0.00000838
+     atom   50 type  2   force =    -0.00001144    0.00000000   -0.00000000
+     atom   51 type  2   force =    -0.00001940    0.00000000   -0.00000838
+     atom   52 type  2   force =    -0.00002161   -0.00000586    0.00000586
+     atom   53 type  2   force =    -0.00001940   -0.00000838    0.00000000
+     atom   54 type  2   force =    -0.00002161   -0.00000586   -0.00000586
+     atom   55 type  1   force =    -0.00000000    0.00000000    0.00000000
+
+     Total force =     0.038745     Total SCF correction =     0.000145
+     Energy error            =      8.4E-03 Ry
+     Gradient error          =      1.5E-02 Ry/Bohr
+
+     number of scf cycles    =   4
+     number of bfgs steps    =   3
+
+     energy             old  =   -6440.3302413395 Ry
+     energy             new  =   -6440.3386675180 Ry
+
+     CASE: energy            _new < energy            _old
+
+     new trust radius        =       0.1339245495 bohr
+     new conv_thr            =       0.0000000015 Ry
+
+
+ATOMIC_POSITIONS (crystal)
+Ti              -0.0230193145        0.0000000000        0.0000000000
+Ti               0.0007621771        0.0000000000        0.3346594005
+Ti               0.0007621771       -0.0000000000        0.6653405995
+Ti               0.0007621771        0.3346594005        0.0000000000
+Ti              -0.0002619995        0.3333535883        0.3333535883
+Ti              -0.0002619995        0.3333535883        0.6666464117
+Ti               0.0007621771        0.6653405995       -0.0000000000
+Ti              -0.0002619995        0.6666464117        0.3333535883
+Ti              -0.0002619995        0.6666464117        0.6666464117
+Ti               0.3563526445        0.0000000000        0.0000000000
+Ti               0.3325711529        0.0000000000        0.3346594005
+Ti               0.3325711529        0.0000000000        0.6653405995
+Ti               0.3325711529        0.3346594005       -0.0000000000
+Ti               0.3335953295        0.3333535883        0.3333535883
+Ti               0.3335953295        0.3333535883        0.6666464117
+Ti               0.3325711529        0.6653405995       -0.0000000000
+Ti               0.3335953295        0.6666464117        0.3333535883
+Ti               0.3335953295        0.6666464117        0.6666464117
+Ti               0.6666666700        0.0000000000        0.0000000000
+Ti               0.6666666700        0.0000000000        0.3326357205
+Ti               0.6666666700        0.0000000000        0.6673642795
+Ti               0.6666666700        0.3326357205        0.0000000000
+Ti               0.6666666700        0.3339947645        0.3339947645
+Ti               0.6666666700        0.3339947645        0.6660052355
+Ti               0.6666666700        0.6673642795        0.0000000000
+Ti               0.6666666700        0.6660052355        0.3339947645
+Ti               0.6666666700        0.6660052355        0.6660052355
+Ti               0.1666666700        0.1653231124        0.1653231124
+Ti               0.1666666700        0.1676928390        0.5000000000
+Ti               0.1666666700        0.1653231124        0.8346768876
+Ti               0.1666666700        0.5000000000        0.1676928390
+Ti               0.1666666700        0.5000000000        0.5000000000
+Ti               0.1666666700        0.5000000000        0.8323071610
+Ti               0.1666666700        0.8346768876        0.1653231124
+Ti               0.1666666700        0.8323071610        0.5000000000
+Ti               0.1666666700        0.8346768876        0.8346768876
+Ti               0.5016760621        0.1676125870        0.1676125870
+Ti               0.4997494545        0.1672172089        0.5000000000
+Ti               0.5016760621        0.1676125870        0.8323874130
+Ti               0.4997494545        0.5000000000        0.1672172089
+Ti               0.5003401344        0.5000000000        0.5000000000
+Ti               0.4997494545        0.5000000000        0.8327827911
+Ti               0.5016760621        0.8323874130        0.1676125870
+Ti               0.4997494545        0.8327827911        0.5000000000
+Ti               0.5016760621        0.8323874130        0.8323874130
+Ti               0.8316572679        0.1676125870        0.1676125870
+Ti               0.8335838755        0.1672172089        0.5000000000
+Ti               0.8316572679        0.1676125870        0.8323874130
+Ti               0.8335838755        0.5000000000        0.1672172089
+Ti               0.8329931956        0.5000000000        0.5000000000
+Ti               0.8335838755        0.5000000000        0.8327827911
+Ti               0.8316572679        0.8323874130        0.1676125870
+Ti               0.8335838755        0.8327827911        0.5000000000
+Ti               0.8316572679        0.8323874130        0.8323874130
+H                0.1666666700        0.0000000000        0.0000000000
+
+
+
+     Writing config-only to output data dir ./tmp/Ti54_O.save/ :
+     XML data file
+     NEW-OLD atomic charge density approx. for the potential
+
+     Check: negative core charge=   -0.000008
+
+     negative rho (up, down):  3.773E-02 0.000E+00
+
+     total cpu time spent up to now is     1463.7 secs
+
+     per-process dynamical memory:  1194.7 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1166 MiB allocation reported by mallinfo(arena+hblkhd)
+         11874 MiB available memory on the node where the printing process lives
+------------------
+     c_bands:  1 eigenvalues not converged
+     ethr =  1.00E-06,  avg # of iterations = 20.0
+
+     negative rho (up, down):  3.790E-02 0.000E+00
+
+     total cpu time spent up to now is     1554.8 secs
+
+     total energy              =   -6439.83969196 Ry
+     estimated scf accuracy    <       1.06594446 Ry
+
+     iteration #  2     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1244 MiB allocation reported by mallinfo(arena+hblkhd)
+         11766 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.64E-04,  avg # of iterations = 13.0
+
+     negative rho (up, down):  3.753E-02 0.000E+00
+
+     total cpu time spent up to now is     1614.1 secs
+
+     total energy              =   -6437.31190522 Ry
+     estimated scf accuracy    <     154.03364586 Ry
+
+     iteration #  3     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1253 MiB allocation reported by mallinfo(arena+hblkhd)
+         11742 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.64E-04,  avg # of iterations = 12.0
+
+     negative rho (up, down):  3.753E-02 0.000E+00
+
+     total cpu time spent up to now is     1667.4 secs
+
+     total energy              =   -6440.26891036 Ry
+     estimated scf accuracy    <       1.54769495 Ry
+
+     iteration #  4     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1263 MiB allocation reported by mallinfo(arena+hblkhd)
+         11885 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  1.64E-04,  avg # of iterations =  2.0
+
+     negative rho (up, down):  3.755E-02 0.000E+00
+
+     total cpu time spent up to now is     1698.4 secs
+
+     total energy              =   -6440.32213333 Ry
+     estimated scf accuracy    <       0.24042316 Ry
+
+     iteration #  5     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1272 MiB allocation reported by mallinfo(arena+hblkhd)
+         11850 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  3.70E-05,  avg # of iterations =  5.0
+
+     negative rho (up, down):  3.759E-02 0.000E+00
+
+     total cpu time spent up to now is     1731.2 secs
+
+     total energy              =   -6440.33365174 Ry
+     estimated scf accuracy    <       0.17733322 Ry
+
+     iteration #  6     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1282 MiB allocation reported by mallinfo(arena+hblkhd)
+         11765 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  2.73E-05,  avg # of iterations =  2.0
+
+     negative rho (up, down):  3.761E-02 0.000E+00
+
+     total cpu time spent up to now is     1762.2 secs
+
+     total energy              =   -6440.33942269 Ry
+     estimated scf accuracy    <       0.03818841 Ry
+
+     iteration #  7     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1292 MiB allocation reported by mallinfo(arena+hblkhd)
+         11748 MiB available memory on the node where the printing process lives
+------------------
+     ethr =  5.88E-06,  avg # of iterations =  9.0
+
+     negative rho (up, down):  3.762E-02 0.000E+00
+
+     total cpu time spent up to now is     1798.4 secs
+
+     total energy              =   -6440.34255426 Ry
+     estimated scf accuracy    <       0.00451770 Ry
+
+     iteration #  8     ecut=    50.00 Ry     beta= 0.30
+     Davidson diagonalization with overlap
+
+---- Real-time Memory Report at c_bands before calling an iterative solver
+          5816 MiB given to the printing process from OS
+          1301 MiB allocation reported by mallinfo(arena+hblkhd)
+         11732 MiB available memory on the node where the printing process lives
 ------------------
 
      Maximum CPU time exceeded
 
      max_seconds     =    1800.00
-     elapsed seconds =    1811.94
+     elapsed seconds =    1832.32
      Calculation stopped in k-point loop, point #     1
-     Calculation stopped in scf loop at iteration #    26
+     Calculation stopped in scf loop at iteration #     7
 
      Writing config to output data dir ./tmp/Ti54_O.save/ :
      XML data file, charge density distributed wavefunctions
 
-     init_run     :      6.27s CPU      6.70s WALL (       1 calls)
-     electrons    :   3066.62s CPU   1787.57s WALL (       2 calls)
-     update_pot   :      1.03s CPU      0.67s WALL (       1 calls)
-     forces       :     20.17s CPU     12.90s WALL (       1 calls)
+     init_run     :      5.56s CPU      5.62s WALL (       1 calls)
+     electrons    :   3132.97s CPU   1796.68s WALL (       3 calls)
+     update_pot   :      1.74s CPU      1.11s WALL (       2 calls)
+     forces       :     36.13s CPU     22.35s WALL (       2 calls)
 
      Called by init_run:
-     wfcinit      :      0.01s CPU      0.20s WALL (       1 calls)
-     potinit      :      1.17s CPU      0.90s WALL (       1 calls)
-     hinit0       :      1.70s CPU      1.38s WALL (       1 calls)
+     wfcinit      :      0.01s CPU      0.11s WALL (       1 calls)
+     potinit      :      1.06s CPU      0.80s WALL (       1 calls)
+     hinit0       :      1.57s CPU      1.24s WALL (       1 calls)
 
      Called by electrons:
-     c_bands      :   2477.41s CPU   1293.04s WALL (      46 calls)
-     sum_band     :    414.62s CPU    299.41s WALL (      45 calls)
-     v_of_rho     :     28.27s CPU     18.18s WALL (      47 calls)
-     v_h          :      1.26s CPU      0.89s WALL (      47 calls)
-     v_xc         :     27.57s CPU     17.71s WALL (      48 calls)
-     newd         :    147.70s CPU    181.46s WALL (      47 calls)
-     mix_rho      :      3.82s CPU      2.85s WALL (      45 calls)
+     c_bands      :   2596.99s CPU   1357.55s WALL (      49 calls)
+     sum_band     :    379.63s CPU    270.72s WALL (      48 calls)
+     v_of_rho     :     25.53s CPU     16.20s WALL (      51 calls)
+     v_h          :      1.08s CPU      0.78s WALL (      51 calls)
+     v_xc         :     25.40s CPU     16.11s WALL (      53 calls)
+     newd         :    135.30s CPU    159.47s WALL (      51 calls)
+     mix_rho      :      3.03s CPU      2.18s WALL (      48 calls)
 
      Called by c_bands:
-     init_us_2    :     10.56s CPU     10.80s WALL (      91 calls)
-     cegterg      :   2440.10s CPU   1255.64s WALL (      45 calls)
+     init_us_2    :      9.12s CPU      8.84s WALL (      98 calls)
+     cegterg      :   2565.00s CPU   1325.49s WALL (      48 calls)
 
      Called by sum_band:
-     sum_band:wei :      0.03s CPU      0.02s WALL (      45 calls)
-     sum_band:loo :    263.04s CPU    140.30s WALL (      45 calls)
-     sum_band:buf :      0.00s CPU      0.00s WALL (      45 calls)
-     sum_band:ini :      5.22s CPU      5.45s WALL (      45 calls)
-     sum_band:cal :    117.80s CPU     58.75s WALL (      45 calls)
-     sum_band:bec :      0.17s CPU      0.08s WALL (      45 calls)
-     addusdens    :    147.63s CPU    156.18s WALL (      45 calls)
-     addusd:skk   :     10.56s CPU     18.69s WALL (      90 calls)
+     sum_band:wei :      0.03s CPU      0.02s WALL (      48 calls)
+     sum_band:loo :    248.71s CPU    134.89s WALL (      48 calls)
+     sum_band:buf :      0.00s CPU      0.00s WALL (      48 calls)
+     sum_band:ini :      4.70s CPU      4.41s WALL (      48 calls)
+     sum_band:cal :    113.03s CPU     56.34s WALL (      48 calls)
+     sum_band:bec :      0.10s CPU      0.05s WALL (      48 calls)
+     addusdens    :    127.43s CPU    133.22s WALL (      48 calls)
+     addusd:skk   :      9.94s CPU     15.93s WALL (      96 calls)
 
      Called by *egterg:
-     cdiaghg      :     93.14s CPU     48.61s WALL (     251 calls)
-     cegterg:over :    236.68s CPU    118.44s WALL (     207 calls)
-     cegterg:upda :    137.99s CPU     69.75s WALL (     207 calls)
-     cegterg:last :    350.43s CPU    175.23s WALL (      92 calls)
-     h_psi        :   1222.45s CPU    636.68s WALL (     252 calls)
-     s_psi        :    275.69s CPU    136.70s WALL (     252 calls)
-     g_psi        :     11.35s CPU      5.68s WALL (     207 calls)
+     cdiaghg      :    101.24s CPU     51.84s WALL (     309 calls)
+     cegterg:over :    266.51s CPU    133.27s WALL (     263 calls)
+     cegterg:upda :    152.10s CPU     76.36s WALL (     263 calls)
+     cegterg:last :    377.53s CPU    188.78s WALL (     107 calls)
+     h_psi        :   1260.21s CPU    665.85s WALL (     311 calls)
+     s_psi        :    282.15s CPU    139.76s WALL (     311 calls)
+     g_psi        :     11.44s CPU      5.73s WALL (     263 calls)
 
      Called by h_psi:
-     h_psi:calbec :    279.10s CPU    138.57s WALL (     252 calls)
-     vloc_psi     :    663.38s CPU    355.33s WALL (     252 calls)
-     add_vuspsi   :    272.92s CPU    136.47s WALL (     252 calls)
+     h_psi:calbec :    295.99s CPU    146.82s WALL (     311 calls)
+     vloc_psi     :    677.30s CPU    373.55s WALL (     311 calls)
+     add_vuspsi   :    279.53s CPU    139.79s WALL (     311 calls)
 
      General routines
-     calbec       :    407.07s CPU    202.40s WALL (     301 calls)
-     fft          :     10.57s CPU      5.76s WALL (     621 calls)
-     ffts         :      1.39s CPU      0.73s WALL (      92 calls)
-     fftw         :    687.32s CPU    373.52s WALL (   99884 calls)
-     interpolate  :      1.86s CPU      1.13s WALL (      47 calls)
-     davcio       :      0.00s CPU      0.24s WALL (      36 calls)
+     calbec       :    427.87s CPU    212.56s WALL (     367 calls)
+     fft          :      9.54s CPU      5.18s WALL (     683 calls)
+     ffts         :      1.31s CPU      0.69s WALL (      99 calls)
+     fftw         :    710.78s CPU    398.88s WALL (  112548 calls)
+     interpolate  :      1.76s CPU      1.04s WALL (      51 calls)
+     davcio       :      0.01s CPU      0.13s WALL (      32 calls)
 
 
-     PWSCF        :  51m37.74s CPU  30m12.23s WALL
+     PWSCF        :  53m 2.24s CPU  30m32.56s WALL
 
 
-   This run was terminated on:  20:51:55  20Dec2026            
+   This run was terminated on:   2:25:33  21Dec2026            
 
 =------------------------------------------------------------------------------=
    JOB DONE.
