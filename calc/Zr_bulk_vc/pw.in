@@ -1,0 +1,43 @@
+&CONTROL
+  calculation = 'vc-relax'
+  prefix = 'Zr_bulk_vc'
+  outdir = './tmp'
+  pseudo_dir = '/home/runner/work/qe-additivity-run/qe-additivity-run/pp'
+  disk_io = 'now'
+  verbosity = 'high'
+  restart_mode = 'from_scratch'
+  forc_conv_thr = 0.001
+  etot_conv_thr = 0.0001
+  max_seconds = 1800
+/
+&SYSTEM
+  ibrav = 0
+  nat = 2
+  ntyp = 1
+  ecutwfc = 50
+  ecutrho = 400
+  occupations = 'smearing'
+  smearing = 'mv'
+  degauss = 0.02
+/
+&ELECTRONS
+  conv_thr = 1e-08
+  mixing_beta = 0.3
+/
+&IONS
+  ion_dynamics = 'bfgs'
+/
+&CELL
+  cell_dynamics = 'bfgs'
+/
+ATOMIC_SPECIES
+  Zr 91.224 Zr_pbe_v1.uspp.F.UPF
+CELL_PARAMETERS angstrom
+    3.57000000   0.00000000   0.00000000
+    0.00000000   3.57000000   0.00000000
+    0.00000000   0.00000000   3.57000000
+ATOMIC_POSITIONS crystal
+  Zr  0.00000000 0.00000000 0.00000000
+  Zr  0.50000000 0.50000000 0.50000000
+K_POINTS automatic
+  8 8 8 0 0 0
