@@ -1,5 +1,5 @@
 {
- "_note": "公开仓库：只含方法层（纯金属 + H2 参考），不含任何含氢固溶体结果。 队列设计目标：单通道不间断跑满 ≥48 小时。",
+ "_note": "公开仓库：2026-12-25 恢复自动触发；A=GitHub Actions 剩余任务（按预估耗时升序，≤4h 优先，>4h 置后）；B 云电脑 9 项 SCF 已完成并合并；13 项阻塞任务已移入 plan_deferred_public_20261225.json（Ti54_O 289 片未收敛且每次 restart=False，12 项缺 PBEsol/USPP 赝势）。",
  "tasks": [
   {
    "tag": "h2_ref_e40",
@@ -1104,244 +1104,6 @@
    "_fam": "conc"
   },
   {
-   "tag": "Ti54_O",
-   "element": "Ti",
-   "n": 3,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    1,
-    1,
-    1
-   ],
-   "_why": "1/N 浓度点 H/M=1/54（与 16 原子 1/16 配对给外推趋势）",
-   "_fam": "conc"
-  },
-  {
-   "tag": "Nb54_O",
-   "element": "Nb",
-   "n": 3,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    1,
-    1,
-    1
-   ],
-   "_why": "1/N 浓度点 H/M=1/54（与 16 原子 1/16 配对给外推趋势）",
-   "_fam": "conc"
-  },
-  {
-   "tag": "V16_O_num",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "conv": 1e-09,
-   "mixing": 0.2,
-   "_why": "数值路径 1e-9/mixing0.2",
-   "_fam": "xval_num"
-  },
-  {
-   "tag": "Ti16_O_num",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "conv": 1e-09,
-   "mixing": 0.2,
-   "_why": "数值路径 1e-9/mixing0.2",
-   "_fam": "xval_num"
-  },
-  {
-   "tag": "Nb16_O_num",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "conv": 1e-09,
-   "mixing": 0.2,
-   "_why": "数值路径 1e-9/mixing0.2",
-   "_fam": "xval_num"
-  },
-  {
-   "tag": "Nb16_O_uspp",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "pp": {
-    "Nb": "nb_pbe_v1.uspp.F.UPF"
-   },
-   "_why": "USPP vs PAW",
-   "_fam": "xval_pp"
-  },
-  {
-   "tag": "Nb_bulk_uspp",
-   "element": "Nb",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "pp": {
-    "Nb": "nb_pbe_v1.uspp.F.UPF"
-   },
-   "_why": "USPP vs PAW",
-   "_fam": "xval_pp"
-  },
-  {
-   "tag": "h2_pb",
-   "kind": "h2",
-   "element": "H",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    1,
-    1,
-    1
-   ],
-   "pp": {
-    "H": "h_pbesol_v1.4.uspp.F.UPF"
-   },
-   "_why": "PBEsol H2 参考",
-   "_fam": "xval_func"
-  },
-  {
-   "tag": "V16_O_pb",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "pp": {
-    "V": "v_pbesol_v1.4.uspp.F.UPF"
-   },
-   "_why": "PBEsol O位溶解焓",
-   "_fam": "xval_func"
-  },
-  {
-   "tag": "Ti16_O_pb",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "pp": {
-    "Ti": "ti_pbesol_v1.4.uspp.F.UPF"
-   },
-   "_why": "PBEsol O位溶解焓",
-   "_fam": "xval_func"
-  },
-  {
-   "tag": "Nb16_O_pb",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "pp": {
-    "Nb": "nb_pbesol_v1.uspp.F.UPF"
-   },
-   "_why": "PBEsol O位溶解焓",
-   "_fam": "xval_func"
-  },
-  {
-   "tag": "V_bulk_pb",
-   "element": "V",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "pp": {
-    "V": "v_pbesol_v1.4.uspp.F.UPF"
-   },
-   "_why": "PBEsol 泛函交叉 bulk",
-   "_fam": "xval_func"
-  },
-  {
-   "tag": "Ti_bulk_pb",
-   "element": "Ti",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "pp": {
-    "Ti": "ti_pbesol_v1.4.uspp.F.UPF"
-   },
-   "_why": "PBEsol 泛函交叉 bulk",
-   "_fam": "xval_func"
-  },
-  {
-   "tag": "Nb_bulk_pb",
-   "element": "Nb",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "pp": {
-    "Nb": "nb_pbesol_v1.uspp.F.UPF"
-   },
-   "_why": "PBEsol 泛函交叉 bulk",
-   "_fam": "xval_func"
-  },
-  {
    "tag": "Ti8Nb8_O_a70k3",
    "element": "V",
    "n": 2,
@@ -1417,17 +1179,1107 @@
    ]
   },
   {
-   "tag": "V8Nb8_T_a70k3",
+   "tag": "h2_box12_b74",
+   "kind": "h2",
+   "element": "H",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ],
+   "box": 12,
+   "bond": 0.74,
+   "_why": "H2 参考敏感性",
+   "_fam": "xval_h2"
+  },
+  {
+   "tag": "Zr_bulk_e40",
+   "element": "Zr",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 40,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "ecut 收敛",
+   "_fam": "conv"
+  },
+  {
+   "tag": "Ta_bulk_e40",
+   "element": "Ta",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 40,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "ecut 收敛",
+   "_fam": "conv"
+  },
+  {
+   "tag": "Zr_bulk_e50",
+   "element": "Zr",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "ecut 收敛",
+   "_fam": "conv"
+  },
+  {
+   "tag": "Ta_bulk_e50",
+   "element": "Ta",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "ecut 收敛",
+   "_fam": "conv"
+  },
+  {
+   "tag": "Zr_bulk_e60",
+   "element": "Zr",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 60,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "ecut 收敛",
+   "_fam": "conv"
+  },
+  {
+   "tag": "Ta_bulk_e60",
+   "element": "Ta",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 60,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "ecut 收敛",
+   "_fam": "conv"
+  },
+  {
+   "tag": "Zr_bulk_e70",
+   "element": "Zr",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 70,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "ecut 收敛",
+   "_fam": "conv"
+  },
+  {
+   "tag": "Ta_bulk_e70",
+   "element": "Ta",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 70,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "ecut 收敛",
+   "_fam": "conv"
+  },
+  {
+   "tag": "V_eos-4",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 0.96,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "V_eos-3",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 0.97,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "V_eos+3",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 1.03,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "V_eos+4",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 1.04,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "Ti_eos-4",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 0.96,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "Ti_eos-3",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 0.97,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "Ti_eos+3",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 1.03,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "Ti_eos+4",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 1.04,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "Nb_eos-4",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 0.96,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "Nb_eos-3",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 0.97,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "Nb_eos+3",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 1.03,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "Nb_eos+4",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "strain": 1.04,
+   "_why": "EOS 体积扫描",
+   "_fam": "xval_eos"
+  },
+  {
+   "tag": "h2_box20_b74",
+   "kind": "h2",
+   "element": "H",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ],
+   "box": 20,
+   "bond": 0.74,
+   "_why": "H2 参考敏感性",
+   "_fam": "xval_h2"
+  },
+  {
+   "tag": "h2_box15_b70",
+   "kind": "h2",
+   "element": "H",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ],
+   "box": 15,
+   "bond": 0.7,
+   "_why": "H2 参考敏感性",
+   "_fam": "xval_h2"
+  },
+  {
+   "tag": "h2_box15_b78",
+   "kind": "h2",
+   "element": "H",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ],
+   "box": 15,
+   "bond": 0.78,
+   "_why": "H2 参考敏感性",
+   "_fam": "xval_h2"
+  },
+  {
+   "tag": "V_bulk_fm",
+   "element": "V",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "nspin": 2,
+   "mag": 0.5,
+   "_why": "磁态对照",
+   "_fam": "xval_spin"
+  },
+  {
+   "tag": "Ti_bulk_fm",
+   "element": "Ti",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "nspin": 2,
+   "mag": 0.5,
+   "_why": "磁态对照",
+   "_fam": "xval_spin"
+  },
+  {
+   "tag": "Nb_bulk_fm",
+   "element": "Nb",
+   "n": 1,
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "nspin": 2,
+   "mag": 0.5,
+   "_why": "磁态对照",
+   "_fam": "xval_spin"
+  },
+  {
+   "tag": "Ti_hcp",
+   "element": "Ti",
+   "structure": "hcp",
+   "a0": 2.95,
+   "c_over_a": 1.588,
+   "calc": "vc-relax",
+   "n": 1,
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "Q-02 基态参考"
+  },
+  {
+   "tag": "Zr_bulk_vc",
+   "element": "Zr",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "基态参考",
+   "_fam": "ref"
+  },
+  {
+   "tag": "Ta_bulk_vc",
+   "element": "Ta",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "_why": "基态参考",
+   "_fam": "ref"
+  },
+  {
+   "tag": "Zr_hcp",
+   "element": "Zr",
+   "structure": "hcp",
+   "n": 1,
+   "calc": "vc-relax",
+   "ecut": 50,
+   "k": [
+    8,
+    8,
+    8
+   ],
+   "a0": 3.23,
+   "c_over_a": 1.593,
+   "_why": "Zr 基态 hcp 参考",
+   "_fam": "ref"
+  },
+  {
+   "tag": "V16_O_disp+5",
    "element": "V",
    "n": 2,
-   "comp": {
-    "V": 8,
-    "Nb": 8
-   },
-   "a0": 3.16,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 70,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": 0.05,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "V16_O_disp-5",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": -0.05,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "V16_O_disp+10",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": 0.1,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "V16_O_disp-10",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": -0.1,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "Ti16_O_disp+5",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": 0.05,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "Ti16_O_disp-5",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": -0.05,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "Ti16_O_disp+10",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": 0.1,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "Ti16_O_disp-10",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": -0.1,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "Nb16_O_disp+5",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": 0.05,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "Nb16_O_disp-5",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": -0.05,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "Nb16_O_disp+10",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": 0.1,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "Nb16_O_disp-10",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "h_disp": -0.1,
+   "fix_host": true,
+   "_why": "H 位移曲率/位点稳定性",
+   "_fam": "xval_curv"
+  },
+  {
+   "tag": "V16_O_ph0",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "_why": "声子零点",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phx+",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phx-",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    -0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phy+",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phy-",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    -0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phz+",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_phz-",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    -0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_ph0",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "_why": "声子零点",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phx+",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phx-",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    -0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phy+",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phy-",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    -0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phz+",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Ti16_O_phz-",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    -0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_ph0",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "_why": "声子零点",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phx+",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phx-",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    -0.03,
+    0.0,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phy+",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phy-",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    -0.03,
+    0.0
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phz+",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "Nb16_O_phz-",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "fix_host": true,
+   "h_disp": [
+    0.0,
+    0.0,
+    -0.03
+   ],
+   "_why": "冻声子 H 局域模",
+   "_fam": "xval_ph"
+  },
+  {
+   "tag": "V16_O_k3e50",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
    "k": [
     3,
     3,
@@ -1435,7 +2287,90 @@
    ]
   },
   {
-   "tag": "Ti8Nb8_T_a70k3",
+   "tag": "V16_T_k3e50",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Ti16_O_k3e50",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Ti16_T_k3e50",
+   "element": "Ti",
+   "n": 2,
+   "site": "T",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Nb16_O_k3e50",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Nb16_T_k3e50",
+   "element": "Nb",
+   "n": 2,
+   "site": "T",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "V8Ti8_O_k3e50",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "a0": 3.13,
+   "site": "O",
+   "calc": "scf",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Ti8Nb8_T_k3e50",
    "element": "V",
    "n": 2,
    "comp": {
@@ -1444,8 +2379,8 @@
    },
    "a0": 3.276,
    "site": "T",
-   "calc": "relax",
-   "ecut": 70,
+   "calc": "scf",
+   "ecut": 50,
    "k": [
     3,
     3,
@@ -1453,68 +2388,504 @@
    ]
   },
   {
-   "tag": "V16_O_ck4",
+   "tag": "V16_O_num",
    "element": "V",
    "n": 2,
    "site": "O",
    "calc": "relax",
-   "ecut": 70,
+   "ecut": 50,
    "k": [
-    4,
-    4,
-    4
+    2,
+    2,
+    2
+   ],
+   "conv": 1e-09,
+   "mixing": 0.2,
+   "_why": "数值路径 1e-9/mixing0.2",
+   "_fam": "xval_num"
+  },
+  {
+   "tag": "Ti16_O_num",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "conv": 1e-09,
+   "mixing": 0.2,
+   "_why": "数值路径 1e-9/mixing0.2",
+   "_fam": "xval_num"
+  },
+  {
+   "tag": "Nb16_O_num",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "conv": 1e-09,
+   "mixing": 0.2,
+   "_why": "数值路径 1e-9/mixing0.2",
+   "_fam": "xval_num"
+  },
+  {
+   "tag": "V16_T_fix",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "Q-01 T位修正"
+  },
+  {
+   "tag": "Ti16_T_fix",
+   "element": "Ti",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "Q-01 T位修正"
+  },
+  {
+   "tag": "Nb16_T_fix",
+   "element": "Nb",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "Q-01 T位修正"
+  },
+  {
+   "tag": "V16_O",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
    ]
   },
   {
-   "tag": "V_bulk_vc_pb",
+   "tag": "V16_T",
    "element": "V",
-   "n": 1,
-   "calc": "vc-relax",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
    "ecut": 50,
    "k": [
-    8,
-    8,
-    8
-   ],
-   "pp": {
-    "V": "v_pbesol_v1.4.uspp.F.UPF"
-   },
-   "_why": "PBEsol 体积",
-   "_fam": "xval_func"
+    2,
+    2,
+    2
+   ]
   },
   {
-   "tag": "Ti_bulk_vc_pb",
+   "tag": "Ti16_O",
    "element": "Ti",
-   "n": 1,
-   "calc": "vc-relax",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
    "ecut": 50,
    "k": [
-    8,
-    8,
-    8
-   ],
-   "pp": {
-    "Ti": "ti_pbesol_v1.4.uspp.F.UPF"
-   },
-   "_why": "PBEsol 体积",
-   "_fam": "xval_func"
+    2,
+    2,
+    2
+   ]
   },
   {
-   "tag": "Nb_bulk_vc_pb",
-   "element": "Nb",
-   "n": 1,
-   "calc": "vc-relax",
+   "tag": "Ti16_T",
+   "element": "Ti",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
    "ecut": 50,
    "k": [
-    8,
-    8,
-    8
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "Nb16_O",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "Nb16_T",
+   "element": "Nb",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ]
+  },
+  {
+   "tag": "V16_O_s-2",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
    ],
-   "pp": {
-    "Nb": "nb_pbesol_v1.uspp.F.UPF"
+   "strain": 0.98,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "V16_O_s-1",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.99,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "V16_O_s+1",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.01,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "V16_O_s+2",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.02,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "Ti16_O_s-2",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.98,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "Ti16_O_s-1",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.99,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "Ti16_O_s+1",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.01,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "Ti16_O_s+2",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.02,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "Nb16_O_s-2",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.98,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "Nb16_O_s-1",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 0.99,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "Nb16_O_s+1",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.01,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "Nb16_O_s+2",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "strain": 1.02,
+   "_why": "弹性残差-应变扫描",
+   "_fam": "strain"
+  },
+  {
+   "tag": "Zr16_O",
+   "element": "Zr",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "元素扩展 O 位",
+   "_fam": "elem"
+  },
+  {
+   "tag": "Zr16_T",
+   "element": "Zr",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "元素扩展 T 位",
+   "_fam": "elem"
+  },
+  {
+   "tag": "Ta16_O",
+   "element": "Ta",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "元素扩展 O 位",
+   "_fam": "elem"
+  },
+  {
+   "tag": "Ta16_T",
+   "element": "Ta",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "元素扩展 T 位",
+   "_fam": "elem"
+  },
+  {
+   "tag": "V16_O_fm",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "nspin": 2,
+   "mag": 0.1,
+   "_why": "磁态对照(含H)",
+   "_fam": "xval_spin"
+  },
+  {
+   "tag": "V8Ti8_A",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Ti": 8
    },
-   "_why": "PBEsol 体积",
-   "_fam": "xval_func"
+   "a0": 3.13,
+   "site": "O",
+   "fix_host": true,
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "Q-04 A档"
+  },
+  {
+   "tag": "V8Nb8_A",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "a0": 3.16,
+   "site": "O",
+   "fix_host": true,
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "Q-04 A档"
+  },
+  {
+   "tag": "Ti8Nb8_A",
+   "element": "Ti",
+   "n": 2,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "a0": 3.276,
+   "site": "O",
+   "fix_host": true,
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_why": "Q-04 A档"
   },
   {
    "tag": "cfg_Ti8Nb8_O0",
@@ -4151,1141 +5522,6 @@
    "_fam": "dg"
   },
   {
-   "tag": "V16_O_k3e50",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
-   "tag": "V16_T_k3e50",
-   "element": "V",
-   "n": 2,
-   "site": "T",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
-   "tag": "Ti16_O_k3e50",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
-   "tag": "Ti16_T_k3e50",
-   "element": "Ti",
-   "n": 2,
-   "site": "T",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
-   "tag": "Nb16_O_k3e50",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
-   "tag": "Nb16_T_k3e50",
-   "element": "Nb",
-   "n": 2,
-   "site": "T",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
-   "tag": "V8Ti8_O_k3e50",
-   "element": "V",
-   "n": 2,
-   "comp": {
-    "V": 8,
-    "Ti": 8
-   },
-   "a0": 3.13,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
-   "tag": "Ti8Nb8_T_k3e50",
-   "element": "V",
-   "n": 2,
-   "comp": {
-    "Ti": 8,
-    "Nb": 8
-   },
-   "a0": 3.276,
-   "site": "T",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
-   "tag": "V_eos-4",
-   "element": "V",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 0.96,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "V_eos-3",
-   "element": "V",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 0.97,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "V_eos+3",
-   "element": "V",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 1.03,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "V_eos+4",
-   "element": "V",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 1.04,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "Ti_eos-4",
-   "element": "Ti",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 0.96,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "Ti_eos-3",
-   "element": "Ti",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 0.97,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "Ti_eos+3",
-   "element": "Ti",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 1.03,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "Ti_eos+4",
-   "element": "Ti",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 1.04,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "Nb_eos-4",
-   "element": "Nb",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 0.96,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "Nb_eos-3",
-   "element": "Nb",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 0.97,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "Nb_eos+3",
-   "element": "Nb",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 1.03,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "Nb_eos+4",
-   "element": "Nb",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "strain": 1.04,
-   "_why": "EOS 体积扫描",
-   "_fam": "xval_eos"
-  },
-  {
-   "tag": "V16_O_e60k4",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 60,
-   "k": [
-    4,
-    4,
-    4
-   ],
-   "_why": "精度层上界",
-   "_fam": "precision"
-  },
-  {
-   "tag": "Ti16_O_e60k4",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 60,
-   "k": [
-    4,
-    4,
-    4
-   ],
-   "_why": "精度层上界",
-   "_fam": "precision"
-  },
-  {
-   "tag": "Nb16_O_e60k4",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 60,
-   "k": [
-    4,
-    4,
-    4
-   ],
-   "_why": "精度层上界",
-   "_fam": "precision"
-  },
-  {
-   "tag": "V8Ti8_O_e60k4",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 60,
-   "k": [
-    4,
-    4,
-    4
-   ],
-   "a0": 3.13,
-   "comp": {
-    "V": 8,
-    "Ti": 8
-   },
-   "_why": "精度层上界",
-   "_fam": "precision"
-  },
-  {
-   "tag": "V8Nb8_O_e60k4",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 60,
-   "k": [
-    4,
-    4,
-    4
-   ],
-   "a0": 3.16,
-   "comp": {
-    "V": 8,
-    "Nb": 8
-   },
-   "_why": "精度层上界",
-   "_fam": "precision"
-  },
-  {
-   "tag": "Ti8Nb8_O_e60k4",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 60,
-   "k": [
-    4,
-    4,
-    4
-   ],
-   "a0": 3.276,
-   "comp": {
-    "Ti": 8,
-    "Nb": 8
-   },
-   "_why": "精度层上界",
-   "_fam": "precision"
-  },
-  {
-   "tag": "h2_box12_b74",
-   "kind": "h2",
-   "element": "H",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    1,
-    1,
-    1
-   ],
-   "box": 12,
-   "bond": 0.74,
-   "_why": "H2 参考敏感性",
-   "_fam": "xval_h2"
-  },
-  {
-   "tag": "h2_box20_b74",
-   "kind": "h2",
-   "element": "H",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    1,
-    1,
-    1
-   ],
-   "box": 20,
-   "bond": 0.74,
-   "_why": "H2 参考敏感性",
-   "_fam": "xval_h2"
-  },
-  {
-   "tag": "h2_box15_b70",
-   "kind": "h2",
-   "element": "H",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    1,
-    1,
-    1
-   ],
-   "box": 15,
-   "bond": 0.7,
-   "_why": "H2 参考敏感性",
-   "_fam": "xval_h2"
-  },
-  {
-   "tag": "h2_box15_b78",
-   "kind": "h2",
-   "element": "H",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    1,
-    1,
-    1
-   ],
-   "box": 15,
-   "bond": 0.78,
-   "_why": "H2 参考敏感性",
-   "_fam": "xval_h2"
-  },
-  {
-   "tag": "V16_O_disp+5",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": 0.05,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "V16_O_disp-5",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": -0.05,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "V16_O_disp+10",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": 0.1,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "V16_O_disp-10",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": -0.1,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "Ti16_O_disp+5",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": 0.05,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "Ti16_O_disp-5",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": -0.05,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "Ti16_O_disp+10",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": 0.1,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "Ti16_O_disp-10",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": -0.1,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "Nb16_O_disp+5",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": 0.05,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "Nb16_O_disp-5",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": -0.05,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "Nb16_O_disp+10",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": 0.1,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "Nb16_O_disp-10",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "h_disp": -0.1,
-   "fix_host": true,
-   "_why": "H 位移曲率/位点稳定性",
-   "_fam": "xval_curv"
-  },
-  {
-   "tag": "V16_O_ph0",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "_why": "声子零点",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "V16_O_phx+",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.03,
-    0.0,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "V16_O_phx-",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    -0.03,
-    0.0,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "V16_O_phy+",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    0.03,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "V16_O_phy-",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    -0.03,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "V16_O_phz+",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    0.0,
-    0.03
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "V16_O_phz-",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    0.0,
-    -0.03
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Ti16_O_ph0",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "_why": "声子零点",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Ti16_O_phx+",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.03,
-    0.0,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Ti16_O_phx-",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    -0.03,
-    0.0,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Ti16_O_phy+",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    0.03,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Ti16_O_phy-",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    -0.03,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Ti16_O_phz+",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    0.0,
-    0.03
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Ti16_O_phz-",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    0.0,
-    -0.03
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Nb16_O_ph0",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "_why": "声子零点",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Nb16_O_phx+",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.03,
-    0.0,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Nb16_O_phx-",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    -0.03,
-    0.0,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Nb16_O_phy+",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    0.03,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Nb16_O_phy-",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    -0.03,
-    0.0
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Nb16_O_phz+",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    0.0,
-    0.03
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "Nb16_O_phz-",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "fix_host": true,
-   "h_disp": [
-    0.0,
-    0.0,
-    -0.03
-   ],
-   "_why": "冻声子 H 局域模",
-   "_fam": "xval_ph"
-  },
-  {
-   "tag": "V16_T_fix",
-   "element": "V",
-   "n": 2,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "Q-01 T位修正"
-  },
-  {
-   "tag": "Ti16_T_fix",
-   "element": "Ti",
-   "n": 2,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "Q-01 T位修正"
-  },
-  {
-   "tag": "Nb16_T_fix",
-   "element": "Nb",
-   "n": 2,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "Q-01 T位修正"
-  },
-  {
    "tag": "V8Ti8_T_fix",
    "element": "V",
    "n": 2,
@@ -5303,26 +5539,6 @@
     2
    ],
    "_why": "Q-01"
-  },
-  {
-   "tag": "V8Ti8_A",
-   "element": "V",
-   "n": 2,
-   "comp": {
-    "V": 8,
-    "Ti": 8
-   },
-   "a0": 3.13,
-   "site": "O",
-   "fix_host": true,
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "Q-04 A档"
   },
   {
    "tag": "V8Nb8_T_fix",
@@ -5344,26 +5560,6 @@
    "_why": "Q-01"
   },
   {
-   "tag": "V8Nb8_A",
-   "element": "V",
-   "n": 2,
-   "comp": {
-    "V": 8,
-    "Nb": 8
-   },
-   "a0": 3.16,
-   "site": "O",
-   "fix_host": true,
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "Q-04 A档"
-  },
-  {
    "tag": "Ti8Nb8_T_fix",
    "element": "Ti",
    "n": 2,
@@ -5381,296 +5577,6 @@
     2
    ],
    "_why": "Q-01"
-  },
-  {
-   "tag": "Ti8Nb8_A",
-   "element": "Ti",
-   "n": 2,
-   "comp": {
-    "Ti": 8,
-    "Nb": 8
-   },
-   "a0": 3.276,
-   "site": "O",
-   "fix_host": true,
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "Q-04 A档"
-  },
-  {
-   "tag": "V16_O",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ]
-  },
-  {
-   "tag": "V16_T",
-   "element": "V",
-   "n": 2,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ]
-  },
-  {
-   "tag": "Ti16_O",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ]
-  },
-  {
-   "tag": "Ti16_T",
-   "element": "Ti",
-   "n": 2,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ]
-  },
-  {
-   "tag": "Nb16_O",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ]
-  },
-  {
-   "tag": "Nb16_T",
-   "element": "Nb",
-   "n": 2,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ]
-  },
-  {
-   "tag": "V16_O_s-2",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 0.98,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "V16_O_s-1",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 0.99,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "V16_O_s+1",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 1.01,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "V16_O_s+2",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 1.02,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "Ti16_O_s-2",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 0.98,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "Ti16_O_s-1",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 0.99,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "Ti16_O_s+1",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 1.01,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "Ti16_O_s+2",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 1.02,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "Nb16_O_s-2",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 0.98,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "Nb16_O_s-1",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 0.99,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "Nb16_O_s+1",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 1.01,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
-  },
-  {
-   "tag": "Nb16_O_s+2",
-   "element": "Nb",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "strain": 1.02,
-   "_why": "弹性残差-应变扫描",
-   "_fam": "strain"
   },
   {
    "tag": "V8Ti8_O_s-1",
@@ -5799,66 +5705,6 @@
    "_fam": "strain"
   },
   {
-   "tag": "Zr16_O",
-   "element": "Zr",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "元素扩展 O 位",
-   "_fam": "elem"
-  },
-  {
-   "tag": "Zr16_T",
-   "element": "Zr",
-   "n": 2,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "元素扩展 T 位",
-   "_fam": "elem"
-  },
-  {
-   "tag": "Ta16_O",
-   "element": "Ta",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "元素扩展 O 位",
-   "_fam": "elem"
-  },
-  {
-   "tag": "Ta16_T",
-   "element": "Ta",
-   "n": 2,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "_why": "元素扩展 T 位",
-   "_fam": "elem"
-  },
-  {
    "tag": "V8Ti8_O_bp+",
    "element": "V",
    "n": 2,
@@ -5985,244 +5831,6 @@
    "_fam": "xval_basin"
   },
   {
-   "tag": "V16_O_fm",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "nspin": 2,
-   "mag": 0.1,
-   "_why": "磁态对照(含H)",
-   "_fam": "xval_spin"
-  },
-  {
-   "tag": "Zr_bulk_e40",
-   "element": "Zr",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 40,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "ecut 收敛",
-   "_fam": "conv"
-  },
-  {
-   "tag": "Ta_bulk_e40",
-   "element": "Ta",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 40,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "ecut 收敛",
-   "_fam": "conv"
-  },
-  {
-   "tag": "Zr_bulk_e50",
-   "element": "Zr",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "ecut 收敛",
-   "_fam": "conv"
-  },
-  {
-   "tag": "Ta_bulk_e50",
-   "element": "Ta",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "ecut 收敛",
-   "_fam": "conv"
-  },
-  {
-   "tag": "V_bulk_fm",
-   "element": "V",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "nspin": 2,
-   "mag": 0.5,
-   "_why": "磁态对照",
-   "_fam": "xval_spin"
-  },
-  {
-   "tag": "Ti_bulk_fm",
-   "element": "Ti",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "nspin": 2,
-   "mag": 0.5,
-   "_why": "磁态对照",
-   "_fam": "xval_spin"
-  },
-  {
-   "tag": "Nb_bulk_fm",
-   "element": "Nb",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "nspin": 2,
-   "mag": 0.5,
-   "_why": "磁态对照",
-   "_fam": "xval_spin"
-  },
-  {
-   "tag": "Zr_bulk_e60",
-   "element": "Zr",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 60,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "ecut 收敛",
-   "_fam": "conv"
-  },
-  {
-   "tag": "Ta_bulk_e60",
-   "element": "Ta",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 60,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "ecut 收敛",
-   "_fam": "conv"
-  },
-  {
-   "tag": "Zr_bulk_e70",
-   "element": "Zr",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 70,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "ecut 收敛",
-   "_fam": "conv"
-  },
-  {
-   "tag": "Ta_bulk_e70",
-   "element": "Ta",
-   "n": 1,
-   "calc": "scf",
-   "ecut": 70,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "ecut 收敛",
-   "_fam": "conv"
-  },
-  {
-   "tag": "Ti_hcp",
-   "element": "Ti",
-   "structure": "hcp",
-   "a0": 2.95,
-   "c_over_a": 1.588,
-   "calc": "vc-relax",
-   "n": 1,
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "Q-02 基态参考"
-  },
-  {
-   "tag": "Zr_bulk_vc",
-   "element": "Zr",
-   "n": 1,
-   "calc": "vc-relax",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "基态参考",
-   "_fam": "ref"
-  },
-  {
-   "tag": "Ta_bulk_vc",
-   "element": "Ta",
-   "n": 1,
-   "calc": "vc-relax",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "_why": "基态参考",
-   "_fam": "ref"
-  },
-  {
-   "tag": "Zr_hcp",
-   "element": "Zr",
-   "structure": "hcp",
-   "n": 1,
-   "calc": "vc-relax",
-   "ecut": 50,
-   "k": [
-    8,
-    8,
-    8
-   ],
-   "a0": 3.23,
-   "c_over_a": 1.593,
-   "_why": "Zr 基态 hcp 参考",
-   "_fam": "ref"
-  },
-  {
    "tag": "V8Ti8_O_eq",
    "element": "V",
    "n": 2,
@@ -6281,6 +5889,175 @@
    },
    "_why": "a0 灵敏度：vc-relax 平衡 a0",
    "_fam": "a0sens"
+  },
+  {
+   "tag": "V16_O_e60k4",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    4,
+    4,
+    4
+   ],
+   "_why": "精度层上界",
+   "_fam": "precision"
+  },
+  {
+   "tag": "Ti16_O_e60k4",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    4,
+    4,
+    4
+   ],
+   "_why": "精度层上界",
+   "_fam": "precision"
+  },
+  {
+   "tag": "Nb16_O_e60k4",
+   "element": "Nb",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    4,
+    4,
+    4
+   ],
+   "_why": "精度层上界",
+   "_fam": "precision"
+  },
+  {
+   "tag": "V8Nb8_T_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "a0": 3.16,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Ti8Nb8_T_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "a0": 3.276,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "V16_O_ck4",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    4,
+    4,
+    4
+   ]
+  },
+  {
+   "tag": "V8Ti8_O_e60k4",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    4,
+    4,
+    4
+   ],
+   "a0": 3.13,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "_why": "精度层上界",
+   "_fam": "precision"
+  },
+  {
+   "tag": "V8Nb8_O_e60k4",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    4,
+    4,
+    4
+   ],
+   "a0": 3.16,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "_why": "精度层上界",
+   "_fam": "precision"
+  },
+  {
+   "tag": "Ti8Nb8_O_e60k4",
+   "element": "Ti",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 60,
+   "k": [
+    4,
+    4,
+    4
+   ],
+   "a0": 3.276,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "_why": "精度层上界",
+   "_fam": "precision"
+  },
+  {
+   "tag": "Nb54_O",
+   "element": "Nb",
+   "n": 3,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    1,
+    1,
+    1
+   ],
+   "_why": "1/N 浓度点 H/M=1/54（与 16 原子 1/16 配对给外推趋势）",
+   "_fam": "conc"
   }
  ]
 }

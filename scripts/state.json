@@ -343,6 +343,42 @@
     "V54_O": {
       "etot_ry": -7835.20524693,
       "chunks": 4
+    },
+    "h2_box12_b74": {
+      "etot_ry": -2.33296486,
+      "chunks": 1
+    },
+    "Zr_bulk_e40": {
+      "etot_ry": -198.2940041,
+      "chunks": 1
+    },
+    "Ta_bulk_e40": {
+      "etot_ry": -283.75777991,
+      "chunks": 1
+    },
+    "Zr_bulk_e50": {
+      "etot_ry": -198.29405169,
+      "chunks": 1
+    },
+    "Ta_bulk_e50": {
+      "etot_ry": -283.76361156,
+      "chunks": 1
+    },
+    "Zr_bulk_e60": {
+      "etot_ry": -198.29414071,
+      "chunks": 1
+    },
+    "Ta_bulk_e60": {
+      "etot_ry": -283.76403541,
+      "chunks": 1
+    },
+    "Zr_bulk_e70": {
+      "etot_ry": -198.29422238,
+      "chunks": 1
+    },
+    "Ta_bulk_e70": {
+      "etot_ry": -283.76435211,
+      "chunks": 1
     }
   },
   "failed": {},
@@ -396,7 +432,16 @@
     "Nb16_T_a70k3": 1,
     "V8Ti8_T_a70k3": 9,
     "V54_O": 4,
-    "Ti54_O": 289
+    "Ti54_O": 289,
+    "h2_box12_b74": 1,
+    "Zr_bulk_e40": 1,
+    "Ta_bulk_e40": 1,
+    "Zr_bulk_e50": 1,
+    "Ta_bulk_e50": 1,
+    "Zr_bulk_e60": 1,
+    "Ta_bulk_e60": 1,
+    "Zr_bulk_e70": 1,
+    "Ta_bulk_e70": 1
   },
   "started_at": "2026-12-07T15:06:00.034630"
 }

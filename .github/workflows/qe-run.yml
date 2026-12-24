@@ -6,15 +6,14 @@ on:
       max_minutes:
         description: "wall clock budget (min)"
         default: "330"
-  # Temporarily paused while run #71 finishes; restore after partitioning queue.
-  # schedule:
-  #   - cron: "15 */3 * * *"
-  # push:
-  #   branches: [main]
-  #   paths:
-  #     - "scripts/**"
-  #     - "pp/**"
-  #     - ".github/workflows/qe-run.yml"
+  schedule:
+    - cron: "15 */3 * * *"
+  push:
+    branches: [main]
+    paths:
+      - "scripts/**"
+      - "pp/**"
+      - ".github/workflows/qe-run.yml"
 
 permissions:
   contents: write

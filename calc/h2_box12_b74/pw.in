@@ -1,0 +1,36 @@
+&CONTROL
+  calculation = 'scf'
+  prefix = 'h2_box12_b74'
+  outdir = './tmp'
+  pseudo_dir = '/home/user/Doubao/chats/38458840027134466/paper6/gh_cloud_b/pp'
+  disk_io = 'now'
+  verbosity = 'high'
+  restart_mode = 'from_scratch'
+  forc_conv_thr = 0.001
+  etot_conv_thr = 0.0001
+/
+&SYSTEM
+  ibrav = 0
+  nat = 2
+  ntyp = 1
+  ecutwfc = 50
+  ecutrho = 400
+  occupations = 'smearing'
+  smearing = 'mv'
+  degauss = 0.02
+/
+&ELECTRONS
+  conv_thr = 1e-08
+  mixing_beta = 0.3
+/
+ATOMIC_SPECIES
+  H 1.008 H.pbe-rrkjus_psl.1.0.0.UPF
+CELL_PARAMETERS angstrom
+   12.00000000   0.00000000   0.00000000
+    0.00000000  12.00000000   0.00000000
+    0.00000000   0.00000000  12.00000000
+ATOMIC_POSITIONS crystal
+  H   0.50000000 0.50000000 0.50000000
+  H   0.50000000 0.50000000 0.56166667
+K_POINTS automatic
+  1 1 1 0 0 0

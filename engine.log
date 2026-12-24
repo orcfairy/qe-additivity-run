@@ -1061,3 +1061,32 @@
 [2026-12-24 15:58:27] 预算用尽，停止起新任务
 [2026-12-24 15:58:27] 结束 —— 完成 86/303
 [2026-12-24 15:58:27] 预算/轮次到点，正常返回 0
+[2026-12-25 00:43:06] [refill] 跳过（ModuleNotFoundError: No module named 'refill'）
+[2026-12-25 00:43:06] pw.x = /home/user/qe/build/bin/pw.x; queue size=12 done=86 budget=25 min
+[2026-12-25 00:43:06] START h2_box12_b74 nat=2 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
+[2026-12-25 00:43:31] DONE h2_box12_b74 E=-2.33296486 Ry wall=0.4 min rc=0
+[2026-12-25 00:43:31] START h2_box20_b74 nat=2 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
+[2026-12-25 00:43:58] FAIL h2_box20_b74 E=None Ry wall=0.5 min rc=-9
+[2026-12-25 00:43:58] 第 2 轮无进展，退出
+[2026-12-25 00:43:58] 结束 —— 完成 87/12
+[2026-12-25 00:43:58] 预算/轮次到点，正常返回 0
+[2026-12-25 00:46:11] [refill] 跳过（ModuleNotFoundError: No module named 'refill'）
+[2026-12-25 00:46:11] pw.x = /home/user/qe/build/bin/pw.x; queue size=8 done=87 budget=20 min
+[2026-12-25 00:46:11] START Zr_bulk_e40 nat=2 ecut=40 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-25 00:48:04] DONE Zr_bulk_e40 E=-198.2940041 Ry wall=1.9 min rc=0
+[2026-12-25 00:48:04] START Ta_bulk_e40 nat=2 ecut=40 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-25 00:49:04] DONE Ta_bulk_e40 E=-283.75777991 Ry wall=1.0 min rc=0
+[2026-12-25 00:49:04] START Zr_bulk_e50 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-25 00:50:08] DONE Zr_bulk_e50 E=-198.29405169 Ry wall=1.1 min rc=0
+[2026-12-25 00:50:08] START Ta_bulk_e50 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-25 00:51:55] DONE Ta_bulk_e50 E=-283.76361156 Ry wall=1.8 min rc=0
+[2026-12-25 00:51:55] START Zr_bulk_e60 nat=2 ecut=60 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-25 00:54:16] DONE Zr_bulk_e60 E=-198.29414071 Ry wall=2.4 min rc=0
+[2026-12-25 00:54:16] START Ta_bulk_e60 nat=2 ecut=60 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-25 00:55:34] DONE Ta_bulk_e60 E=-283.76403541 Ry wall=1.3 min rc=0
+[2026-12-25 00:55:34] START Zr_bulk_e70 nat=2 ecut=70 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-25 00:58:08] DONE Zr_bulk_e70 E=-198.29422238 Ry wall=2.6 min rc=0
+[2026-12-25 00:58:08] START Ta_bulk_e70 nat=2 ecut=70 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-25 01:01:17] DONE Ta_bulk_e70 E=-283.76435211 Ry wall=3.2 min rc=0
+[2026-12-25 01:01:17] 结束 —— 完成 95/8
+[2026-12-25 01:01:17] 预算/轮次到点，正常返回 0
