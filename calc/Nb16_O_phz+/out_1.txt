@@ -1,5 +1,5 @@
 
-     Program PWSCF v.7.6 starts on 24Dec2026 at 20:20:11 
+     Program PWSCF v.7.6 starts on 25Dec2026 at  2: 6:57 
         Git branch: develop
         Last git commit: 61569eb480231b649c47f631df9c5c83537df461
         Last git commit date: Thu Jul 9 07:49:41 2026 +0000
@@ -15,7 +15,7 @@
      http://www.quantum-espresso.org/quote
 
      Serial multi-threaded version, running on    2 processor cores
-     13342 MiB available memory on the printing compute node when the environment starts
+     13028 MiB available memory on the printing compute node when the environment starts
 
      Reading input from pw.in
 
@@ -278,9 +278,9 @@
      starting charge     208.9660, renormalised to     209.0000
      Starting wfcs are  161 randomized atomic wfcs
 
-     total cpu time spent up to now is       11.6 secs
+     total cpu time spent up to now is       11.9 secs
 
-     per-process dynamical memory:   367.0 Mb
+     per-process dynamical memory:   366.8 Mb
 
      Self-consistent Calculation
 
@@ -288,9 +288,9 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-           910 MiB given to the printing process from OS
+           909 MiB given to the printing process from OS
            359 MiB allocation reported by mallinfo(arena+hblkhd)
-         12948 MiB available memory on the node where the printing process lives
+         12855 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.00E-02,  avg # of iterations =  2.8
 
@@ -302,11 +302,11 @@
 ---- Real-time Memory Report at c_bands before calling an iterative solver
           1188 MiB given to the printing process from OS
            387 MiB allocation reported by mallinfo(arena+hblkhd)
-         12760 MiB available memory on the node where the printing process lives
+         12739 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  6.64E-04,  avg # of iterations =  3.4
 
-     total cpu time spent up to now is       45.3 secs
+     total cpu time spent up to now is       44.3 secs
 
      total energy              =   -5349.53652456 Ry
      estimated scf accuracy    <       1.58417319 Ry
@@ -315,15 +315,15 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1238 MiB given to the printing process from OS
-           435 MiB allocation reported by mallinfo(arena+hblkhd)
-         12670 MiB available memory on the node where the printing process lives
+          1237 MiB given to the printing process from OS
+           434 MiB allocation reported by mallinfo(arena+hblkhd)
+         12663 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  7.58E-04,  avg # of iterations =  2.0
      Minimization algorithm failed to find Fermi energy: reverting to bisection
      Possible cause: smearing is larger than the electronic band-gap.
 
-     total cpu time spent up to now is       62.2 secs
+     total cpu time spent up to now is       60.7 secs
 
      total energy              =   -5349.39468807 Ry
      estimated scf accuracy    <       0.58587735 Ry
@@ -332,13 +332,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1241 MiB given to the printing process from OS
+          1240 MiB given to the printing process from OS
            437 MiB allocation reported by mallinfo(arena+hblkhd)
-         12699 MiB available memory on the node where the printing process lives
+         12640 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.80E-04,  avg # of iterations =  4.2
 
-     total cpu time spent up to now is       81.4 secs
+     total cpu time spent up to now is       80.0 secs
 
      total energy              =   -5349.38572208 Ry
      estimated scf accuracy    <       1.06794293 Ry
@@ -349,11 +349,11 @@
 ---- Real-time Memory Report at c_bands before calling an iterative solver
           1243 MiB given to the printing process from OS
            440 MiB allocation reported by mallinfo(arena+hblkhd)
-         12595 MiB available memory on the node where the printing process lives
+         12688 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.80E-04,  avg # of iterations =  4.0
 
-     total cpu time spent up to now is       99.2 secs
+     total cpu time spent up to now is       97.5 secs
 
      total energy              =   -5349.47920257 Ry
      estimated scf accuracy    <       0.06528316 Ry
@@ -364,11 +364,11 @@
 ---- Real-time Memory Report at c_bands before calling an iterative solver
           1246 MiB given to the printing process from OS
            443 MiB allocation reported by mallinfo(arena+hblkhd)
-         12711 MiB available memory on the node where the printing process lives
+         12582 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  3.12E-05,  avg # of iterations =  7.0
 
-     total cpu time spent up to now is      118.8 secs
+     total cpu time spent up to now is      116.4 secs
 
      total energy              =   -5349.48545375 Ry
      estimated scf accuracy    <       0.01392777 Ry
@@ -379,11 +379,11 @@
 ---- Real-time Memory Report at c_bands before calling an iterative solver
           1249 MiB given to the printing process from OS
            446 MiB allocation reported by mallinfo(arena+hblkhd)
-         12665 MiB available memory on the node where the printing process lives
+         12471 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  6.66E-06,  avg # of iterations =  5.2
 
-     total cpu time spent up to now is      138.1 secs
+     total cpu time spent up to now is      135.5 secs
 
      total energy              =   -5349.48589422 Ry
      estimated scf accuracy    <       0.00741929 Ry
@@ -392,13 +392,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1252 MiB given to the printing process from OS
+          1251 MiB given to the printing process from OS
            449 MiB allocation reported by mallinfo(arena+hblkhd)
-         12258 MiB available memory on the node where the printing process lives
+         12673 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  3.55E-06,  avg # of iterations =  5.2
 
-     total cpu time spent up to now is      156.6 secs
+     total cpu time spent up to now is      153.6 secs
 
      total energy              =   -5349.48638023 Ry
      estimated scf accuracy    <       0.00546691 Ry
@@ -407,13 +407,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1255 MiB given to the printing process from OS
+          1254 MiB given to the printing process from OS
            452 MiB allocation reported by mallinfo(arena+hblkhd)
-         12295 MiB available memory on the node where the printing process lives
+         12403 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.62E-06,  avg # of iterations =  1.9
 
-     total cpu time spent up to now is      173.6 secs
+     total cpu time spent up to now is      169.8 secs
 
      total energy              =   -5349.48683608 Ry
      estimated scf accuracy    <       0.00025909 Ry
@@ -422,13 +422,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1258 MiB given to the printing process from OS
-           455 MiB allocation reported by mallinfo(arena+hblkhd)
-         12686 MiB available memory on the node where the printing process lives
+          1257 MiB given to the printing process from OS
+           454 MiB allocation reported by mallinfo(arena+hblkhd)
+         13030 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.24E-07,  avg # of iterations =  7.1
 
-     total cpu time spent up to now is      194.8 secs
+     total cpu time spent up to now is      190.5 secs
 
      total energy              =   -5349.48689580 Ry
      estimated scf accuracy    <       0.00005154 Ry
@@ -437,13 +437,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1261 MiB given to the printing process from OS
+          1260 MiB given to the printing process from OS
            457 MiB allocation reported by mallinfo(arena+hblkhd)
-         12647 MiB available memory on the node where the printing process lives
+         12693 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.47E-08,  avg # of iterations =  7.2
 
-     total cpu time spent up to now is      216.6 secs
+     total cpu time spent up to now is      211.7 secs
 
      total energy              =   -5349.48690142 Ry
      estimated scf accuracy    <       0.00010917 Ry
@@ -452,13 +452,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1261 MiB given to the printing process from OS
+          1260 MiB given to the printing process from OS
            457 MiB allocation reported by mallinfo(arena+hblkhd)
-         12477 MiB available memory on the node where the printing process lives
+         12777 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.47E-08,  avg # of iterations =  2.9
 
-     total cpu time spent up to now is      233.7 secs
+     total cpu time spent up to now is      229.0 secs
 
      total energy              =   -5349.48690727 Ry
      estimated scf accuracy    <       0.00000963 Ry
@@ -467,13 +467,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1261 MiB given to the printing process from OS
+          1260 MiB given to the printing process from OS
            457 MiB allocation reported by mallinfo(arena+hblkhd)
-         12607 MiB available memory on the node where the printing process lives
+         12573 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  4.61E-09,  avg # of iterations =  5.9
 
-     total cpu time spent up to now is      254.7 secs
+     total cpu time spent up to now is      249.6 secs
 
      total energy              =   -5349.48690869 Ry
      estimated scf accuracy    <       0.00001131 Ry
@@ -482,13 +482,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1261 MiB given to the printing process from OS
+          1260 MiB given to the printing process from OS
            457 MiB allocation reported by mallinfo(arena+hblkhd)
-         12600 MiB available memory on the node where the printing process lives
+         12568 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  4.61E-09,  avg # of iterations =  3.8
 
-     total cpu time spent up to now is      272.7 secs
+     total cpu time spent up to now is      267.8 secs
 
      total energy              =   -5349.48690979 Ry
      estimated scf accuracy    <       0.00000249 Ry
@@ -497,13 +497,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1261 MiB given to the printing process from OS
+          1260 MiB given to the printing process from OS
            457 MiB allocation reported by mallinfo(arena+hblkhd)
-         12632 MiB available memory on the node where the printing process lives
+         12350 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.19E-09,  avg # of iterations =  3.5
 
-     total cpu time spent up to now is      290.2 secs
+     total cpu time spent up to now is      285.4 secs
 
      total energy              =   -5349.48690999 Ry
      estimated scf accuracy    <       0.00000052 Ry
@@ -512,13 +512,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1261 MiB given to the printing process from OS
+          1260 MiB given to the printing process from OS
            457 MiB allocation reported by mallinfo(arena+hblkhd)
-         12643 MiB available memory on the node where the printing process lives
+         12567 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  2.48E-10,  avg # of iterations =  4.5
 
-     total cpu time spent up to now is      308.9 secs
+     total cpu time spent up to now is      303.9 secs
 
      total energy              =   -5349.48691005 Ry
      estimated scf accuracy    <       0.00000038 Ry
@@ -527,13 +527,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1261 MiB given to the printing process from OS
+          1260 MiB given to the printing process from OS
            457 MiB allocation reported by mallinfo(arena+hblkhd)
-         12698 MiB available memory on the node where the printing process lives
+         12676 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.83E-10,  avg # of iterations =  2.0
 
-     total cpu time spent up to now is      325.7 secs
+     total cpu time spent up to now is      320.8 secs
 
      total energy              =   -5349.48691008 Ry
      estimated scf accuracy    <       0.00000009 Ry
@@ -542,13 +542,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1261 MiB given to the printing process from OS
+          1260 MiB given to the printing process from OS
            457 MiB allocation reported by mallinfo(arena+hblkhd)
-         12650 MiB available memory on the node where the printing process lives
+         12680 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  4.39E-11,  avg # of iterations =  3.5
 
-     total cpu time spent up to now is      342.8 secs
+     total cpu time spent up to now is      337.9 secs
 
      total energy              =   -5349.48691009 Ry
      estimated scf accuracy    <       0.00000002 Ry
@@ -557,13 +557,13 @@
      Davidson diagonalization with overlap
 
 ---- Real-time Memory Report at c_bands before calling an iterative solver
-          1261 MiB given to the printing process from OS
+          1260 MiB given to the printing process from OS
            457 MiB allocation reported by mallinfo(arena+hblkhd)
-         12573 MiB available memory on the node where the printing process lives
+         12703 MiB available memory on the node where the printing process lives
 ------------------
      ethr =  1.17E-11,  avg # of iterations =  4.4
 
-     total cpu time spent up to now is      361.1 secs
+     total cpu time spent up to now is      356.4 secs
 
      End of self-consistent calculation
 
@@ -888,70 +888,70 @@
      Writing all to output data dir ./tmp/Nb16_O_phz+.save/ :
      XML data file, charge density, pseudopotentials, collected wavefunctions
 
-     init_run     :     18.18s CPU     11.46s WALL (       1 calls)
-     electrons    :    672.04s CPU    349.58s WALL (       1 calls)
+     init_run     :     18.51s CPU     11.74s WALL (       1 calls)
+     electrons    :    668.63s CPU    344.52s WALL (       1 calls)
 
      Called by init_run:
-     wfcinit      :     12.78s CPU      7.19s WALL (       1 calls)
-     wfcinit:atom :      0.19s CPU      0.13s WALL (       8 calls)
-     wfcinit:wfcr :     11.28s CPU      6.27s WALL (       8 calls)
-     potinit      :      3.61s CPU      2.46s WALL (       1 calls)
-     hinit0       :      1.05s CPU      0.90s WALL (       1 calls)
+     wfcinit      :     12.75s CPU      7.05s WALL (       1 calls)
+     wfcinit:atom :      0.22s CPU      0.16s WALL (       8 calls)
+     wfcinit:wfcr :     11.17s CPU      6.07s WALL (       8 calls)
+     potinit      :      3.83s CPU      2.70s WALL (       1 calls)
+     hinit0       :      1.08s CPU      0.93s WALL (       1 calls)
 
      Called by electrons:
-     c_bands      :    511.82s CPU    253.07s WALL (      19 calls)
-     sum_band     :     93.56s CPU     49.88s WALL (      19 calls)
-     v_of_rho     :      2.87s CPU      1.48s WALL (      19 calls)
-     v_h          :      0.14s CPU      0.08s WALL (      19 calls)
-     v_xc         :      2.72s CPU      1.40s WALL (      19 calls)
-     newd         :     12.37s CPU     15.48s WALL (      19 calls)
-     PAW_pot      :     54.62s CPU     32.24s WALL (      19 calls)
-     mix_rho      :      0.37s CPU      0.20s WALL (      19 calls)
+     c_bands      :    497.12s CPU    240.34s WALL (      19 calls)
+     sum_band     :     97.36s CPU     51.06s WALL (      19 calls)
+     v_of_rho     :      3.18s CPU      1.64s WALL (      19 calls)
+     v_h          :      0.17s CPU      0.09s WALL (      19 calls)
+     v_xc         :      3.01s CPU      1.55s WALL (      19 calls)
+     newd         :     14.32s CPU     17.92s WALL (      19 calls)
+     PAW_pot      :     60.07s CPU     36.44s WALL (      19 calls)
+     mix_rho      :      0.44s CPU      0.25s WALL (      19 calls)
 
      Called by c_bands:
-     init_us_2    :      6.35s CPU      3.19s WALL (     312 calls)
-     cegterg      :    491.58s CPU    242.77s WALL (     152 calls)
+     init_us_2    :      7.42s CPU      3.72s WALL (     312 calls)
+     cegterg      :    473.85s CPU    228.40s WALL (     152 calls)
 
      Called by sum_band:
      sum_band:wei :      0.04s CPU      0.02s WALL (      19 calls)
-     sum_band:loo :     77.73s CPU     35.80s WALL (      19 calls)
-     sum_band:buf :      0.37s CPU      0.18s WALL (     152 calls)
-     sum_band:ini :      3.07s CPU      1.53s WALL (     152 calls)
-     sum_band:cal :     14.50s CPU      6.59s WALL (     152 calls)
-     sum_band:bec :      0.03s CPU      0.02s WALL (     152 calls)
-     addusdens    :     15.39s CPU     13.75s WALL (      19 calls)
-     addusd:skk   :      0.83s CPU      0.63s WALL (      38 calls)
+     sum_band:loo :     79.22s CPU     34.78s WALL (      19 calls)
+     sum_band:buf :      0.48s CPU      0.24s WALL (     152 calls)
+     sum_band:ini :      3.59s CPU      1.80s WALL (     152 calls)
+     sum_band:cal :     14.05s CPU      6.39s WALL (     152 calls)
+     sum_band:bec :      0.06s CPU      0.03s WALL (     152 calls)
+     addusdens    :     17.62s CPU     15.88s WALL (      19 calls)
+     addusd:skk   :      0.97s CPU      0.72s WALL (      38 calls)
 
      Called by *egterg:
-     cdiaghg      :     19.22s CPU      9.30s WALL (     788 calls)
-     cegterg:over :     30.97s CPU     14.68s WALL (     644 calls)
-     cegterg:upda :     18.87s CPU      8.11s WALL (     644 calls)
-     cegterg:last :     37.16s CPU     18.58s WALL (     305 calls)
-     h_psi        :    341.19s CPU    172.31s WALL (     804 calls)
-     s_psi        :     33.94s CPU     14.38s WALL (     804 calls)
-     g_psi        :      3.55s CPU      1.62s WALL (     644 calls)
+     cdiaghg      :     21.14s CPU     10.07s WALL (     788 calls)
+     cegterg:over :     27.58s CPU     13.16s WALL (     644 calls)
+     cegterg:upda :     19.00s CPU      8.23s WALL (     644 calls)
+     cegterg:last :     37.84s CPU     18.93s WALL (     305 calls)
+     h_psi        :    323.35s CPU    157.49s WALL (     804 calls)
+     s_psi        :     34.42s CPU     14.71s WALL (     804 calls)
+     g_psi        :      3.87s CPU      1.76s WALL (     644 calls)
 
      Called by h_psi:
-     h_psi:calbec :     40.39s CPU     17.56s WALL (     804 calls)
-     vloc_psi     :    267.91s CPU    138.40s WALL (     804 calls)
-     add_vuspsi   :     29.74s CPU     14.31s WALL (     804 calls)
+     h_psi:calbec :     36.98s CPU     16.04s WALL (     804 calls)
+     vloc_psi     :    253.29s CPU    124.80s WALL (     804 calls)
+     add_vuspsi   :     29.79s CPU     14.37s WALL (     804 calls)
 
      General routines
-     calbec       :     54.88s CPU     24.15s WALL (     956 calls)
-     fft          :      1.52s CPU      0.97s WALL (     246 calls)
-     ffts         :      0.42s CPU      0.32s WALL (      38 calls)
-     fftw         :    292.39s CPU    150.16s WALL (  109330 calls)
-     interpolate  :      0.49s CPU      0.36s WALL (      19 calls)
+     calbec       :     51.02s CPU     22.43s WALL (     956 calls)
+     fft          :      1.67s CPU      1.05s WALL (     246 calls)
+     ffts         :      0.42s CPU      0.33s WALL (      38 calls)
+     fftw         :    273.50s CPU    133.24s WALL (  109330 calls)
+     interpolate  :      0.48s CPU      0.37s WALL (      19 calls)
 
 
      PAW routines
-     PAW_pot      :     54.62s CPU     32.24s WALL (      19 calls)
+     PAW_pot      :     60.07s CPU     36.44s WALL (      19 calls)
      PAW_symme    :      0.02s CPU      0.01s WALL (      38 calls)
 
-     PWSCF        :  11m30.56s CPU   6m 1.27s WALL
+     PWSCF        :  11m27.49s CPU   5m56.53s WALL
 
 
-   This run was terminated on:  20:26:12  24Dec2026            
+   This run was terminated on:   2:12:53  25Dec2026            
 
 =------------------------------------------------------------------------------=
    JOB DONE.
