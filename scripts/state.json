@@ -633,7 +633,27 @@
       "chunks": 1
     },
     "V16_O_num": {
-      "etot_ry": -2322.38368336,
+      "etot_ry": -2322.42365479,
+      "chunks": 2
+    },
+    "Ti16_O_num": {
+      "etot_ry": -1909.11682796,
+      "chunks": 7
+    },
+    "Nb16_O_num": {
+      "etot_ry": -5349.52409928,
+      "chunks": 2
+    },
+    "V16_T_fix": {
+      "etot_ry": -2322.43970794,
+      "chunks": 2
+    },
+    "Ti16_T_fix": {
+      "etot_ry": -1909.15133344,
+      "chunks": 4
+    },
+    "Nb16_T_fix": {
+      "etot_ry": -5349.53174775,
       "chunks": 1
     }
   },
@@ -761,8 +781,12 @@
     "Nb16_T_k3e50": 1,
     "V8Ti8_O_k3e50": 1,
     "Ti8Nb8_T_k3e50": 1,
-    "V16_O_num": 1,
-    "Ti16_O_num": 2
+    "V16_O_num": 2,
+    "Ti16_O_num": 7,
+    "Nb16_O_num": 2,
+    "V16_T_fix": 2,
+    "Ti16_T_fix": 4,
+    "Nb16_T_fix": 1
   },
   "started_at": "2026-12-07T15:06:00.034630"
 }

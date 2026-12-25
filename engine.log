@@ -1090,139 +1090,169 @@
 [2026-12-25 01:01:17] DONE Ta_bulk_e70 E=-283.76435211 Ry wall=3.2 min rc=0
 [2026-12-25 01:01:17] 结束 —— 完成 95/8
 [2026-12-25 01:01:17] 预算/轮次到点，正常返回 0
-[2026-12-24 22:54:09] pw.x = /home/runner/qeinst/bin/pw.x; queue size=290 done=95 budget=330 min
-[2026-12-24 22:54:09] START V_eos-4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:54:18] DONE V_eos-4 E=-290.13961646 Ry wall=0.1 min rc=0
-[2026-12-24 22:54:18] START V_eos-3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:54:28] DONE V_eos-3 E=-290.14511824 Ry wall=0.2 min rc=0
-[2026-12-24 22:54:28] START V_eos+3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:54:53] DONE V_eos+3 E=-290.13322521 Ry wall=0.4 min rc=0
-[2026-12-24 22:54:53] START V_eos+4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:55:34] DONE V_eos+4 E=-290.12532683 Ry wall=0.7 min rc=0
-[2026-12-24 22:55:34] START Ti_eos-4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:55:52] DONE Ti_eos-4 E=-238.47909123 Ry wall=0.3 min rc=0
-[2026-12-24 22:55:52] START Ti_eos-3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:56:15] DONE Ti_eos-3 E=-238.48259375 Ry wall=0.4 min rc=0
-[2026-12-24 22:56:15] START Ti_eos+3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:56:40] DONE Ti_eos+3 E=-238.47129765 Ry wall=0.4 min rc=0
-[2026-12-24 22:56:40] START Ti_eos+4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:57:12] DONE Ti_eos+4 E=-238.4649998 Ry wall=0.5 min rc=0
-[2026-12-24 22:57:12] START Nb_eos-4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:57:37] DONE Nb_eos-4 E=-668.50712879 Ry wall=0.4 min rc=0
-[2026-12-24 22:57:37] START Nb_eos-3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:58:03] DONE Nb_eos-3 E=-668.51853457 Ry wall=0.4 min rc=0
-[2026-12-24 22:58:03] START Nb_eos+3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:58:31] DONE Nb_eos+3 E=-668.52536806 Ry wall=0.5 min rc=0
-[2026-12-24 22:58:31] START Nb_eos+4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 22:59:02] DONE Nb_eos+4 E=-668.51831655 Ry wall=0.5 min rc=0
-[2026-12-24 22:59:02] START h2_box20_b74 nat=2 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:01:00] DONE h2_box20_b74 E=-2.33296415 Ry wall=2.0 min rc=0
-[2026-12-24 23:01:00] START h2_box15_b70 nat=2 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:01:36] DONE h2_box15_b70 E=-2.32949313 Ry wall=0.6 min rc=0
-[2026-12-24 23:01:36] START h2_box15_b78 nat=2 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:02:12] DONE h2_box15_b78 E=-2.33206861 Ry wall=0.6 min rc=0
-[2026-12-24 23:02:12] START V_bulk_fm nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:02:39] DONE V_bulk_fm E=-290.14772542 Ry wall=0.5 min rc=0
-[2026-12-24 23:02:39] START Ti_bulk_fm nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:03:53] DONE Ti_bulk_fm E=-238.48321521 Ry wall=1.2 min rc=0
-[2026-12-24 23:03:53] START Nb_bulk_fm nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:04:43] DONE Nb_bulk_fm E=-668.53368548 Ry wall=0.8 min rc=0
-[2026-12-24 23:04:43] START Ti_hcp nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:07:08] DONE Ti_hcp E=-238.5012898 Ry 共 1 片 wall=2.4 min
-[2026-12-24 23:07:08] START Zr_bulk_vc nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:07:37] DONE Zr_bulk_vc E=-198.29405169 Ry 共 1 片 wall=0.5 min
-[2026-12-24 23:07:37] START Ta_bulk_vc nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:08:27] DONE Ta_bulk_vc E=-283.76361156 Ry 共 1 片 wall=0.8 min
-[2026-12-24 23:08:27] START Zr_hcp nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
-[2026-12-24 23:10:03] DONE Zr_hcp E=-198.30641909 Ry 共 1 片 wall=1.6 min
-[2026-12-24 23:10:03] START V16_O_disp+5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-24 23:14:52] DONE V16_O_disp+5 E=-2322.38015051 Ry wall=4.8 min rc=0
-[2026-12-24 23:14:52] START V16_O_disp-5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-24 23:19:30] DONE V16_O_disp-5 E=-2322.38015032 Ry wall=4.6 min rc=0
-[2026-12-24 23:19:30] START V16_O_disp+10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-24 23:24:03] DONE V16_O_disp+10 E=-2322.36945159 Ry wall=4.6 min rc=0
-[2026-12-24 23:24:03] START V16_O_disp-10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-24 23:29:01] DONE V16_O_disp-10 E=-2322.36945137 Ry wall=5.0 min rc=0
-[2026-12-24 23:29:01] START Ti16_O_disp+5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-24 23:35:15] DONE Ti16_O_disp+5 E=-1909.02787097 Ry wall=6.2 min rc=0
-[2026-12-24 23:35:15] START Ti16_O_disp-5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-24 23:41:15] DONE Ti16_O_disp-5 E=-1909.02787097 Ry wall=6.0 min rc=0
-[2026-12-24 23:41:15] START Ti16_O_disp+10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-24 23:47:03] DONE Ti16_O_disp+10 E=-1909.02053793 Ry wall=5.8 min rc=0
-[2026-12-24 23:47:03] START Ti16_O_disp-10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-24 23:52:47] DONE Ti16_O_disp-10 E=-1909.02053792 Ry wall=5.7 min rc=0
-[2026-12-24 23:52:47] START Nb16_O_disp+5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-24 23:57:42] DONE Nb16_O_disp+5 E=-5349.48348527 Ry wall=4.9 min rc=0
-[2026-12-24 23:57:42] START Nb16_O_disp-5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:02:43] DONE Nb16_O_disp-5 E=-5349.48348527 Ry wall=5.0 min rc=0
-[2026-12-25 00:02:43] START Nb16_O_disp+10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:07:44] DONE Nb16_O_disp+10 E=-5349.4735699 Ry wall=5.0 min rc=0
-[2026-12-25 00:07:44] START Nb16_O_disp-10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:12:37] DONE Nb16_O_disp-10 E=-5349.4735699 Ry wall=4.9 min rc=0
-[2026-12-25 00:12:37] START V16_O_ph0 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:16:19] DONE V16_O_ph0 E=-2322.38368336 Ry wall=3.7 min rc=0
-[2026-12-25 00:16:19] START V16_O_phx+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:21:11] DONE V16_O_phx+ E=-2322.38241349 Ry wall=4.9 min rc=0
-[2026-12-25 00:21:11] START V16_O_phx- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:25:45] DONE V16_O_phx- E=-2322.38241336 Ry wall=4.6 min rc=0
-[2026-12-25 00:25:45] START V16_O_phy+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:31:38] DONE V16_O_phy+ E=-2322.38384004 Ry wall=5.9 min rc=0
-[2026-12-25 00:31:38] START V16_O_phy- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:37:15] DONE V16_O_phy- E=-2322.38384004 Ry wall=5.6 min rc=0
-[2026-12-25 00:37:15] START V16_O_phz+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:43:12] DONE V16_O_phz+ E=-2322.38384004 Ry wall=6.0 min rc=0
-[2026-12-25 00:43:12] START V16_O_phz- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:49:15] DONE V16_O_phz- E=-2322.38384004 Ry wall=6.1 min rc=0
-[2026-12-25 00:49:15] START Ti16_O_ph0 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 00:54:19] DONE Ti16_O_ph0 E=-1909.030295 Ry wall=5.1 min rc=0
-[2026-12-25 00:54:19] START Ti16_O_phx+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 01:01:21] DONE Ti16_O_phx+ E=-1909.02942352 Ry wall=7.0 min rc=0
-[2026-12-25 01:01:21] START Ti16_O_phx- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 01:07:35] DONE Ti16_O_phx- E=-1909.02942351 Ry wall=6.2 min rc=0
-[2026-12-25 01:07:35] START Ti16_O_phy+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 01:15:39] DONE Ti16_O_phy+ E=-1909.03040027 Ry wall=8.1 min rc=0
-[2026-12-25 01:15:39] START Ti16_O_phy- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 01:23:29] DONE Ti16_O_phy- E=-1909.03040026 Ry wall=7.8 min rc=0
-[2026-12-25 01:23:29] START Ti16_O_phz+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 01:31:48] DONE Ti16_O_phz+ E=-1909.03040027 Ry wall=8.3 min rc=0
-[2026-12-25 01:31:48] START Ti16_O_phz- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 01:40:12] DONE Ti16_O_phz- E=-1909.03040026 Ry wall=8.4 min rc=0
-[2026-12-25 01:40:12] START Nb16_O_ph0 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 01:44:59] DONE Nb16_O_ph0 E=-5349.48676324 Ry wall=4.8 min rc=0
-[2026-12-25 01:44:59] START Nb16_O_phx+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 01:49:55] DONE Nb16_O_phx+ E=-5349.48558473 Ry wall=4.9 min rc=0
-[2026-12-25 01:49:55] START Nb16_O_phx- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 01:54:54] DONE Nb16_O_phx- E=-5349.48558473 Ry wall=5.0 min rc=0
-[2026-12-25 01:54:54] START Nb16_O_phy+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:01:04] DONE Nb16_O_phy+ E=-5349.48691009 Ry wall=6.2 min rc=0
-[2026-12-25 02:01:04] START Nb16_O_phy- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:06:57] DONE Nb16_O_phy- E=-5349.48691009 Ry wall=5.9 min rc=0
-[2026-12-25 02:06:57] START Nb16_O_phz+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:12:53] DONE Nb16_O_phz+ E=-5349.48691009 Ry wall=5.9 min rc=0
-[2026-12-25 02:12:53] START Nb16_O_phz- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:18:45] DONE Nb16_O_phz- E=-5349.48691009 Ry wall=5.9 min rc=0
-[2026-12-25 02:18:45] START V16_O_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:22:07] DONE V16_O_k3e50 E=-2322.31563743 Ry wall=3.4 min rc=0
-[2026-12-25 02:22:07] START V16_T_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:25:30] DONE V16_T_k3e50 E=-2322.35740354 Ry wall=3.4 min rc=0
-[2026-12-25 02:25:30] START Ti16_O_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:29:54] DONE Ti16_O_k3e50 E=-1909.04339443 Ry wall=4.4 min rc=0
-[2026-12-25 02:29:54] START Ti16_T_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:34:20] DONE Ti16_T_k3e50 E=-1909.07612118 Ry wall=4.4 min rc=0
-[2026-12-25 02:34:20] START Nb16_O_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:38:54] DONE Nb16_O_k3e50 E=-5349.41581736 Ry wall=4.6 min rc=0
-[2026-12-25 02:38:54] START Nb16_T_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:43:13] DONE Nb16_T_k3e50 E=-5349.46483342 Ry wall=4.3 min rc=0
-[2026-12-25 02:43:13] START V8Ti8_O_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
-[2026-12-25 02:51:02] DONE V8Ti8_O_k3e50 E=-2115.59553891 Ry wall=7.8 min rc=0
-[2026-12-25 02:51:02] START Ti8Nb8_T_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
-[2026-12-25 03:07:11] DONE Ti8Nb8_T_k3e50 E=-3629.26471962 Ry wall=16.1 min rc=0
-[2026-12-25 03:07:11] START V16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 03:33:41] DONE V16_O_num E=-2322.38368336 Ry 共 1 片 wall=26.5 min
-[2026-12-25 03:33:41] START Ti16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
-[2026-12-25 04:03:42] CHUNK Ti16_O_num 第 1 片 E=-1909.03029501 wall=30.0 min，待续
-[2026-12-25 04:03:42] START Ti16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
-[2026-12-25 04:33:43] CHUNK Ti16_O_num 第 2 片 E=-1909.06780698 wall=30.0 min，待续
-[2026-12-25 04:33:43] 预算用尽，停止起新任务
-[2026-12-25 04:33:43] 结束 —— 完成 159/290
-[2026-12-25 04:33:43] 预算/轮次到点，正常返回 0
+[2026-12-24 17:03:43] pw.x = /home/runner/qeinst/bin/pw.x; queue size=290 done=95 budget=330 min
+[2026-12-24 17:03:43] START V_eos-4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:03:51] DONE V_eos-4 E=-290.13961646 Ry wall=0.1 min rc=0
+[2026-12-24 17:03:51] START V_eos-3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:04:00] DONE V_eos-3 E=-290.14511824 Ry wall=0.1 min rc=0
+[2026-12-24 17:04:00] START V_eos+3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:04:25] DONE V_eos+3 E=-290.13322521 Ry wall=0.4 min rc=0
+[2026-12-24 17:04:25] START V_eos+4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:05:06] DONE V_eos+4 E=-290.12532683 Ry wall=0.7 min rc=0
+[2026-12-24 17:05:06] START Ti_eos-4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:05:26] DONE Ti_eos-4 E=-238.47909123 Ry wall=0.3 min rc=0
+[2026-12-24 17:05:26] START Ti_eos-3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:05:50] DONE Ti_eos-3 E=-238.48259375 Ry wall=0.4 min rc=0
+[2026-12-24 17:05:50] START Ti_eos+3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:06:19] DONE Ti_eos+3 E=-238.47129765 Ry wall=0.5 min rc=0
+[2026-12-24 17:06:19] START Ti_eos+4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:06:55] DONE Ti_eos+4 E=-238.4649998 Ry wall=0.6 min rc=0
+[2026-12-24 17:06:55] START Nb_eos-4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:07:22] DONE Nb_eos-4 E=-668.50712879 Ry wall=0.4 min rc=0
+[2026-12-24 17:07:22] START Nb_eos-3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:07:48] DONE Nb_eos-3 E=-668.51853457 Ry wall=0.4 min rc=0
+[2026-12-24 17:07:48] START Nb_eos+3 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:08:17] DONE Nb_eos+3 E=-668.52536806 Ry wall=0.5 min rc=0
+[2026-12-24 17:08:17] START Nb_eos+4 nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:08:48] DONE Nb_eos+4 E=-668.51831655 Ry wall=0.5 min rc=0
+[2026-12-24 17:08:48] START h2_box20_b74 nat=2 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:10:46] DONE h2_box20_b74 E=-2.33296415 Ry wall=2.0 min rc=0
+[2026-12-24 17:10:46] START h2_box15_b70 nat=2 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:11:19] DONE h2_box15_b70 E=-2.32949313 Ry wall=0.6 min rc=0
+[2026-12-24 17:11:19] START h2_box15_b78 nat=2 ecut=50 k=[1, 1, 1] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:11:53] DONE h2_box15_b78 E=-2.33206861 Ry wall=0.6 min rc=0
+[2026-12-24 17:11:53] START V_bulk_fm nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:12:19] DONE V_bulk_fm E=-290.14772542 Ry wall=0.4 min rc=0
+[2026-12-24 17:12:19] START Ti_bulk_fm nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:13:37] DONE Ti_bulk_fm E=-238.48321521 Ry wall=1.3 min rc=0
+[2026-12-24 17:13:37] START Nb_bulk_fm nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:14:30] DONE Nb_bulk_fm E=-668.53368548 Ry wall=0.9 min rc=0
+[2026-12-24 17:14:30] START Ti_hcp nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:16:50] DONE Ti_hcp E=-238.5012898 Ry 共 1 片 wall=2.3 min
+[2026-12-24 17:16:50] START Zr_bulk_vc nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:17:16] DONE Zr_bulk_vc E=-198.29405169 Ry 共 1 片 wall=0.4 min
+[2026-12-24 17:17:16] START Ta_bulk_vc nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:18:09] DONE Ta_bulk_vc E=-283.76361156 Ry 共 1 片 wall=0.9 min
+[2026-12-24 17:18:09] START Zr_hcp nat=2 ecut=50 k=[8, 8, 8] 片=1 restart=False mem~0.00GB
+[2026-12-24 17:19:39] DONE Zr_hcp E=-198.30641909 Ry 共 1 片 wall=1.5 min
+[2026-12-24 17:19:39] START V16_O_disp+5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 17:24:39] DONE V16_O_disp+5 E=-2322.38015051 Ry wall=5.0 min rc=0
+[2026-12-24 17:24:39] START V16_O_disp-5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 17:29:17] DONE V16_O_disp-5 E=-2322.38015032 Ry wall=4.6 min rc=0
+[2026-12-24 17:29:17] START V16_O_disp+10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 17:33:56] DONE V16_O_disp+10 E=-2322.36945159 Ry wall=4.6 min rc=0
+[2026-12-24 17:33:56] START V16_O_disp-10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 17:39:18] DONE V16_O_disp-10 E=-2322.36945137 Ry wall=5.4 min rc=0
+[2026-12-24 17:39:18] START Ti16_O_disp+5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 17:45:48] DONE Ti16_O_disp+5 E=-1909.02787097 Ry wall=6.5 min rc=0
+[2026-12-24 17:45:48] START Ti16_O_disp-5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 17:52:08] DONE Ti16_O_disp-5 E=-1909.02787097 Ry wall=6.3 min rc=0
+[2026-12-24 17:52:08] START Ti16_O_disp+10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 17:58:25] DONE Ti16_O_disp+10 E=-1909.02053793 Ry wall=6.3 min rc=0
+[2026-12-24 17:58:25] START Ti16_O_disp-10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:04:37] DONE Ti16_O_disp-10 E=-1909.02053792 Ry wall=6.2 min rc=0
+[2026-12-24 18:04:37] START Nb16_O_disp+5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:09:48] DONE Nb16_O_disp+5 E=-5349.48348527 Ry wall=5.2 min rc=0
+[2026-12-24 18:09:48] START Nb16_O_disp-5 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:14:55] DONE Nb16_O_disp-5 E=-5349.48348527 Ry wall=5.1 min rc=0
+[2026-12-24 18:14:55] START Nb16_O_disp+10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:20:07] DONE Nb16_O_disp+10 E=-5349.4735699 Ry wall=5.2 min rc=0
+[2026-12-24 18:20:07] START Nb16_O_disp-10 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:25:11] DONE Nb16_O_disp-10 E=-5349.4735699 Ry wall=5.1 min rc=0
+[2026-12-24 18:25:11] START V16_O_ph0 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:29:04] DONE V16_O_ph0 E=-2322.38368336 Ry wall=3.9 min rc=0
+[2026-12-24 18:29:04] START V16_O_phx+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:33:57] DONE V16_O_phx+ E=-2322.38241349 Ry wall=4.9 min rc=0
+[2026-12-24 18:33:57] START V16_O_phx- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:38:35] DONE V16_O_phx- E=-2322.38241336 Ry wall=4.6 min rc=0
+[2026-12-24 18:38:35] START V16_O_phy+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:44:25] DONE V16_O_phy+ E=-2322.38384004 Ry wall=5.8 min rc=0
+[2026-12-24 18:44:25] START V16_O_phy- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:49:54] DONE V16_O_phy- E=-2322.38384004 Ry wall=5.5 min rc=0
+[2026-12-24 18:49:54] START V16_O_phz+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 18:56:02] DONE V16_O_phz+ E=-2322.38384004 Ry wall=6.1 min rc=0
+[2026-12-24 18:56:02] START V16_O_phz- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 19:02:06] DONE V16_O_phz- E=-2322.38384004 Ry wall=6.1 min rc=0
+[2026-12-24 19:02:06] START Ti16_O_ph0 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 19:07:17] DONE Ti16_O_ph0 E=-1909.030295 Ry wall=5.2 min rc=0
+[2026-12-24 19:07:17] START Ti16_O_phx+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 19:14:14] DONE Ti16_O_phx+ E=-1909.02942352 Ry wall=7.0 min rc=0
+[2026-12-24 19:14:14] START Ti16_O_phx- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 19:20:32] DONE Ti16_O_phx- E=-1909.02942351 Ry wall=6.3 min rc=0
+[2026-12-24 19:20:32] START Ti16_O_phy+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 19:28:28] DONE Ti16_O_phy+ E=-1909.03040027 Ry wall=7.9 min rc=0
+[2026-12-24 19:28:28] START Ti16_O_phy- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 19:36:22] DONE Ti16_O_phy- E=-1909.03040026 Ry wall=7.9 min rc=0
+[2026-12-24 19:36:22] START Ti16_O_phz+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 19:44:48] DONE Ti16_O_phz+ E=-1909.03040027 Ry wall=8.4 min rc=0
+[2026-12-24 19:44:48] START Ti16_O_phz- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 19:53:08] DONE Ti16_O_phz- E=-1909.03040026 Ry wall=8.3 min rc=0
+[2026-12-24 19:53:08] START Nb16_O_ph0 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 19:57:59] DONE Nb16_O_ph0 E=-5349.48676324 Ry wall=4.8 min rc=0
+[2026-12-24 19:57:59] START Nb16_O_phx+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:03:01] DONE Nb16_O_phx+ E=-5349.48558473 Ry wall=5.0 min rc=0
+[2026-12-24 20:03:01] START Nb16_O_phx- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:07:59] DONE Nb16_O_phx- E=-5349.48558473 Ry wall=5.0 min rc=0
+[2026-12-24 20:07:59] START Nb16_O_phy+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:14:14] DONE Nb16_O_phy+ E=-5349.48691009 Ry wall=6.2 min rc=0
+[2026-12-24 20:14:14] START Nb16_O_phy- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:20:11] DONE Nb16_O_phy- E=-5349.48691009 Ry wall=5.9 min rc=0
+[2026-12-24 20:20:11] START Nb16_O_phz+ nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:26:12] DONE Nb16_O_phz+ E=-5349.48691009 Ry wall=6.0 min rc=0
+[2026-12-24 20:26:12] START Nb16_O_phz- nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:32:21] DONE Nb16_O_phz- E=-5349.48691009 Ry wall=6.1 min rc=0
+[2026-12-24 20:32:21] START V16_O_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:35:49] DONE V16_O_k3e50 E=-2322.31563743 Ry wall=3.5 min rc=0
+[2026-12-24 20:35:49] START V16_T_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:39:33] DONE V16_T_k3e50 E=-2322.35740354 Ry wall=3.7 min rc=0
+[2026-12-24 20:39:33] START Ti16_O_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:44:15] DONE Ti16_O_k3e50 E=-1909.04339443 Ry wall=4.7 min rc=0
+[2026-12-24 20:44:15] START Ti16_T_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:48:47] DONE Ti16_T_k3e50 E=-1909.07612118 Ry wall=4.5 min rc=0
+[2026-12-24 20:48:47] START Nb16_O_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:53:24] DONE Nb16_O_k3e50 E=-5349.41581736 Ry wall=4.6 min rc=0
+[2026-12-24 20:53:24] START Nb16_T_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
+[2026-12-24 20:57:49] DONE Nb16_T_k3e50 E=-5349.46483342 Ry wall=4.4 min rc=0
+[2026-12-24 20:57:50] START V8Ti8_O_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
+[2026-12-24 21:05:46] DONE V8Ti8_O_k3e50 E=-2115.59553891 Ry wall=7.9 min rc=0
+[2026-12-24 21:05:46] START Ti8Nb8_T_k3e50 nat=17 ecut=50 k=[3, 3, 3] 片=1 restart=False mem~0.13GB
+[2026-12-24 21:24:11] DONE Ti8Nb8_T_k3e50 E=-3629.26471962 Ry wall=18.4 min rc=0
+[2026-12-24 21:24:11] START V16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 21:54:12] CHUNK V16_O_num 第 1 片 E=-2322.38368336 wall=30.0 min，待续
+[2026-12-24 21:54:12] START V16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
+[2026-12-24 21:54:27] DONE V16_O_num E=-2322.42365479 Ry 共 2 片 wall=0.2 min
+[2026-12-24 21:54:27] START Ti16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-24 22:24:29] CHUNK Ti16_O_num 第 1 片 E=-1909.03029501 wall=30.0 min，待续
+[2026-12-24 22:24:29] START Ti16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
+[2026-12-25 04:34:00] pw.x = /home/runner/qeinst/bin/pw.x; queue size=288 done=159 budget=330 min
+[2026-12-25 04:34:00] START Ti16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=3 restart=False mem~0.13GB
+[2026-12-25 05:04:03] CHUNK Ti16_O_num 第 3 片 E=-1909.03029501 wall=30.0 min，待续
+[2026-12-25 05:04:03] START Ti16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=4 restart=True mem~0.13GB
+[2026-12-25 05:34:03] CHUNK Ti16_O_num 第 4 片 E=-1909.06780698 wall=30.0 min，待续
+[2026-12-25 05:34:03] START Ti16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=5 restart=True mem~0.13GB
+[2026-12-25 06:04:05] CHUNK Ti16_O_num 第 5 片 E=-1909.10187694 wall=30.0 min，待续
+[2026-12-25 06:04:05] START Ti16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=6 restart=True mem~0.13GB
+[2026-12-25 06:34:05] CHUNK Ti16_O_num 第 6 片 E=-1909.11535972 wall=30.0 min，待续
+[2026-12-25 06:34:05] START Ti16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=7 restart=True mem~0.13GB
+[2026-12-25 07:01:23] DONE Ti16_O_num E=-1909.11682796 Ry 共 7 片 wall=27.3 min
+[2026-12-25 07:01:23] START Nb16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-25 07:31:27] CHUNK Nb16_O_num 第 1 片 E=-5349.48676324 wall=30.1 min，待续
+[2026-12-25 07:31:27] START Nb16_O_num nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
+[2026-12-25 07:31:59] DONE Nb16_O_num E=-5349.52409928 Ry 共 2 片 wall=0.5 min
+[2026-12-25 07:31:59] START V16_T_fix nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-25 08:02:00] CHUNK V16_T_fix 第 1 片 E=-2322.42411551 wall=30.0 min，待续
+[2026-12-25 08:02:00] START V16_T_fix nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
+[2026-12-25 08:03:24] DONE V16_T_fix E=-2322.43970794 Ry 共 2 片 wall=1.4 min
+[2026-12-25 08:03:24] START Ti16_T_fix nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-25 08:33:25] CHUNK Ti16_T_fix 第 1 片 E=-1909.06229875 wall=30.0 min，待续
+[2026-12-25 08:33:25] START Ti16_T_fix nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
+[2026-12-25 09:03:27] CHUNK Ti16_T_fix 第 2 片 E=-1909.0745641 wall=30.0 min，待续
+[2026-12-25 09:03:27] START Ti16_T_fix nat=17 ecut=50 k=[2, 2, 2] 片=3 restart=True mem~0.13GB
+[2026-12-25 09:33:29] CHUNK Ti16_T_fix 第 3 片 E=-1909.12096443 wall=30.0 min，待续
+[2026-12-25 09:33:29] START Ti16_T_fix nat=17 ecut=50 k=[2, 2, 2] 片=4 restart=True mem~0.13GB
+[2026-12-25 09:47:57] DONE Ti16_T_fix E=-1909.15133344 Ry 共 4 片 wall=14.5 min
+[2026-12-25 09:47:57] START Nb16_T_fix nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-25 10:16:23] DONE Nb16_T_fix E=-5349.53174775 Ry 共 1 片 wall=28.4 min
+[2026-12-25 10:16:23] 预算用尽，停止起新任务
+[2026-12-25 10:16:23] 结束 —— 完成 164/288
+[2026-12-25 10:16:23] 预算/轮次到点，正常返回 0
