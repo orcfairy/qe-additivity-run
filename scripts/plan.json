@@ -5768,48 +5768,6 @@
    "_fam": "xval_basin"
   },
   {
-   "tag": "V8Nb8_O_bp-",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "a0": 3.16,
-   "comp": {
-    "V": 8,
-    "Nb": 8
-   },
-   "h_disp": -0.1,
-   "_why": "盆地测试：同一极小",
-   "_fam": "xval_basin"
-  },
-  {
-   "tag": "Ti8Nb8_O_bp+",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "a0": 3.276,
-   "comp": {
-    "Ti": 8,
-    "Nb": 8
-   },
-   "h_disp": 0.1,
-   "_why": "盆地测试：同一极小",
-   "_fam": "xval_basin"
-  },
-  {
    "tag": "V16_O_e60k4",
    "element": "V",
    "n": 2,
