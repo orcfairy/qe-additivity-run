@@ -1,0 +1,235 @@
+{
+  "timestamp_utc": "2026-12-26T00:55:12.602975+00:00",
+  "repo_revision": "e087d2082ce1b1fd13d8303a2e7bd2253c9d883d",
+  "run_id": "51873882883",
+  "run_number": "1",
+  "runner": {
+    "name": "GitHub Actions 1000000124",
+    "os": "Linux",
+    "image": "ubuntu26",
+    "nproc": 4,
+    "cpu_model": "AMD EPYC 9V45 96-Core Processor",
+    "mem_total_kb": "16366600 kB"
+  },
+  "input": {
+    "file": "bench/si2.scf.in",
+    "sha256": "8c7f4fe9ef83235875011f4a47b26933250ff7fddd697fd47374370b37fbd752",
+    "pseudo": "Si.pbe-n-kjpaw_psl.1.0.0.UPF",
+    "pseudo_sha256": "8f630aadb55097e3b456a4a7c49b0aabafb5c4b8ef586ff15fe247f98361d39e",
+    "pseudo_sha256_match": true
+  },
+  "pw_x": "/home/runner/qeinst/bin/pw.x",
+  "modes": {
+    "omp1_openblas1": {
+      "set_env": {
+        "OMP_NUM_THREADS": "1",
+        "OPENBLAS_NUM_THREADS": "1"
+      },
+      "unset_env": [],
+      "runs": [
+        {
+          "repeat": 1,
+          "status": "ok",
+          "wall_shell_s": 2.268,
+          "env": {
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1",
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 2.16,
+          "qe_wall_s": 2.23,
+          "job_done": true
+        },
+        {
+          "repeat": 2,
+          "status": "ok",
+          "wall_shell_s": 2.268,
+          "env": {
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1",
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 2.17,
+          "qe_wall_s": 2.25,
+          "job_done": true
+        },
+        {
+          "repeat": 3,
+          "status": "ok",
+          "wall_shell_s": 2.218,
+          "env": {
+            "OMP_NUM_THREADS": "1",
+            "OPENBLAS_NUM_THREADS": "1",
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 2.11,
+          "qe_wall_s": 2.19,
+          "job_done": true
+        }
+      ],
+      "median_qe_wall_s": 2.23,
+      "median_shell_wall_s": 2.268,
+      "all_ok": true
+    },
+    "omp2_openblas1": {
+      "set_env": {
+        "OMP_NUM_THREADS": "2",
+        "OPENBLAS_NUM_THREADS": "1"
+      },
+      "unset_env": [],
+      "runs": [
+        {
+          "repeat": 1,
+          "status": "ok",
+          "wall_shell_s": 1.967,
+          "env": {
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 3.23,
+          "qe_wall_s": 1.94,
+          "job_done": true
+        },
+        {
+          "repeat": 2,
+          "status": "ok",
+          "wall_shell_s": 2.018,
+          "env": {
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 3.33,
+          "qe_wall_s": 2.0,
+          "job_done": true
+        },
+        {
+          "repeat": 3,
+          "status": "ok",
+          "wall_shell_s": 1.967,
+          "env": {
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": "1",
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 3.22,
+          "qe_wall_s": 1.94,
+          "job_done": true
+        }
+      ],
+      "median_qe_wall_s": 1.94,
+      "median_shell_wall_s": 1.967,
+      "all_ok": true
+    },
+    "omp4_openblas1": {
+      "set_env": {
+        "OMP_NUM_THREADS": "4",
+        "OPENBLAS_NUM_THREADS": "1"
+      },
+      "unset_env": [],
+      "runs": [
+        {
+          "repeat": 1,
+          "status": "ok",
+          "wall_shell_s": 2.072,
+          "env": {
+            "OMP_NUM_THREADS": "4",
+            "OPENBLAS_NUM_THREADS": "1",
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 6.21,
+          "qe_wall_s": 2.02,
+          "job_done": true
+        },
+        {
+          "repeat": 2,
+          "status": "ok",
+          "wall_shell_s": 2.026,
+          "env": {
+            "OMP_NUM_THREADS": "4",
+            "OPENBLAS_NUM_THREADS": "1",
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 6.11,
+          "qe_wall_s": 1.99,
+          "job_done": true
+        },
+        {
+          "repeat": 3,
+          "status": "ok",
+          "wall_shell_s": 2.019,
+          "env": {
+            "OMP_NUM_THREADS": "4",
+            "OPENBLAS_NUM_THREADS": "1",
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 6.17,
+          "qe_wall_s": 2.01,
+          "job_done": true
+        }
+      ],
+      "median_qe_wall_s": 2.01,
+      "median_shell_wall_s": 2.026,
+      "all_ok": true
+    },
+    "public_omp2_default_blas": {
+      "set_env": {
+        "OMP_NUM_THREADS": "2"
+      },
+      "unset_env": [
+        "OPENBLAS_NUM_THREADS",
+        "GOTO_NUM_THREADS",
+        "MKL_NUM_THREADS"
+      ],
+      "runs": [
+        {
+          "repeat": 1,
+          "status": "ok",
+          "wall_shell_s": 2.068,
+          "env": {
+            "OMP_NUM_THREADS": "2",
+            "OPENBLAS_NUM_THREADS": null,
+            "GOTO_NUM_THREADS": null,
+            "MKL_NUM_THREADS": null
+          },
+          "energy_ry": -93.43932935,
+          "scf_iterations": 7,
+          "qe_cpu_s": 4.75,
+          "qe_wall_s": 2.06,
+          "job_done": true
+        }
+      ],
+      "median_qe_wall_s": 2.06,
+      "median_shell_wall_s": 2.068,
+      "all_ok": true
+    }
+  }
+}
