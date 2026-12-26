@@ -1,0 +1,81 @@
+name: bench-silicon
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "bench/run_request.txt"
+      - ".github/workflows/bench-silicon.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: show runner hardware
+        run: |
+          echo "runner=${RUNNER_NAME} image=${ImageOS}"
+          echo "nproc=$(nproc)"
+          lscpu | grep -E 'Model name|Architecture|CPU\(s\)|Thread|Core|Socket|MHz' || true
+          free -h
+
+      - name: unpack prebuilt pw.x
+        run: |
+          set -e
+          mkdir -p "$HOME/qeinst"
+          tar xzf qe-bin/qe72_serial_linux64.tar.gz -C "$HOME/qeinst"
+          chmod +x "$HOME/qeinst/bin/pw.x"
+          LD_LIBRARY_PATH="$HOME/qeinst/lib" "$HOME/qeinst/bin/pw.x" --version 2>&1 | head -3 || true
+
+      - name: stage silicon PAW pseudopotential
+        run: |
+          set -e
+          curl -fsSL --retry 5 --max-time 120 \
+            -o bench/Si.pbe-n-kjpaw_psl.1.0.0.UPF \
+            https://pseudopotentials.quantum-espresso.org/upf_files/Si.pbe-n-kjpaw_psl.1.0.0.UPF
+          echo "8f630aadb55097e3b456a4a7c49b0aabafb5c4b8ef586ff15fe247f98361d39e  bench/Si.pbe-n-kjpaw_psl.1.0.0.UPF" | sha256sum -c -
+
+      - name: run benchmark matrix
+        run: python3 bench/run_bench.py
+
+      - name: upload benchmark outputs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: bench-silicon-${{ github.run_number }}
+          path: |
+            bench_results/latest.json
+          retention-days: 30
+          if-no-files-found: warn
+
+      - name: persist benchmark result
+        if: always()
+        run: |
+          set -e
+          if [ ! -s bench_results/latest.json ]; then
+            echo "benchmark result missing"
+            exit 1
+          fi
+          git config user.name qe-bot
+          git config user.email qe-bot@users.noreply.github.com
+          git add -f bench_results/latest.json
+          if git diff --cached --quiet; then
+            echo "benchmark result unchanged"
+            exit 0
+          fi
+          git commit -m "bench: silicon scf $(date -u +%Y-%m-%dT%H:%MZ)"
+          for attempt in 1 2 3; do
+            git fetch origin main
+            git rebase -X theirs origin/main || { git rebase --abort; exit 1; }
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 3
+          done
+          exit 1
