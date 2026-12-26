@@ -5501,27 +5501,6 @@
    "_fam": "dg"
   },
   {
-   "tag": "Ti8Nb8_O_dg04",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "a0": 3.276,
-   "comp": {
-    "Ti": 8,
-    "Nb": 8
-   },
-   "degauss": 0.04,
-   "_why": "展宽敏感度",
-   "_fam": "dg"
-  },
-  {
    "tag": "V8Ti8_T_fix",
    "element": "V",
    "n": 2,
@@ -5577,27 +5556,6 @@
     2
    ],
    "_why": "Q-01"
-  },
-  {
-   "tag": "V8Ti8_O_s-1",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "a0": 3.13,
-   "comp": {
-    "V": 8,
-    "Ti": 8
-   },
-   "strain": 0.99,
-   "_why": "合金应变灵敏度",
-   "_fam": "strain"
   },
   {
    "tag": "V16_O_e60k4",
