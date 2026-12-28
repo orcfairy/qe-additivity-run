@@ -767,6 +767,10 @@
     "cfg_Ti8Nb8_O1": {
       "etot_ry": -3629.32553219,
       "chunks": 10
+    },
+    "cfg_Ti8Nb8_O2": {
+      "etot_ry": -3629.33375237,
+      "chunks": 9
     }
   },
   "failed": {},
@@ -924,7 +928,9 @@
     "V8Nb8_A": 1,
     "Ti8Nb8_A": 1,
     "cfg_Ti8Nb8_O0": 9,
-    "cfg_Ti8Nb8_O1": 22
+    "cfg_Ti8Nb8_O1": 10,
+    "cfg_Ti8Nb8_O2": 9,
+    "cfg_Ti8Nb8_O3": 5
   },
   "started_at": "2026-12-07T15:06:00.034630"
 }
