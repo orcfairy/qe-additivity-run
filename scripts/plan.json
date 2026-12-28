@@ -5320,82 +5320,6 @@
    "_fam": "cfg_Ti8Nb8"
   },
   {
-   "tag": "cfg_Ti8Nb8_O14",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "a0": 3.3,
-   "comp": {
-    "Ti": 8,
-    "Nb": 8
-   },
-   "arrangement": [
-    "Ti",
-    "Ti",
-    "Nb",
-    "Nb",
-    "Nb",
-    "Ti",
-    "Ti",
-    "Nb",
-    "Nb",
-    "Ti",
-    "Ti",
-    "Ti",
-    "Nb",
-    "Nb",
-    "Ti",
-    "Nb"
-   ],
-   "_why": "L2 缓冲采样 ('Ti', 'Nb', 'Nb', 'Ti', 'Ti', 'Ti')",
-   "_fam": "cfg_Ti8Nb8"
-  },
-  {
-   "tag": "cfg_Ti8Nb8_O15",
-   "element": "Ti",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "a0": 3.3,
-   "comp": {
-    "Ti": 8,
-    "Nb": 8
-   },
-   "arrangement": [
-    "Nb",
-    "Nb",
-    "Nb",
-    "Nb",
-    "Ti",
-    "Ti",
-    "Ti",
-    "Ti",
-    "Nb",
-    "Ti",
-    "Ti",
-    "Nb",
-    "Ti",
-    "Nb",
-    "Ti",
-    "Nb"
-   ],
-   "_why": "L2 缓冲采样 ('Nb', 'Ti', 'Nb', 'Ti', 'Ti', 'Nb')",
-   "_fam": "cfg_Ti8Nb8"
-  },
-  {
    "tag": "V8Ti8_O_dg01",
    "element": "V",
    "n": 2,
@@ -5417,27 +5341,6 @@
    "_fam": "dg"
   },
   {
-   "tag": "V8Ti8_O_dg04",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "a0": 3.13,
-   "comp": {
-    "V": 8,
-    "Ti": 8
-   },
-   "degauss": 0.04,
-   "_why": "展宽敏感度",
-   "_fam": "dg"
-  },
-  {
    "tag": "V8Nb8_O_dg01",
    "element": "V",
    "n": 2,
@@ -5455,27 +5358,6 @@
     "Nb": 8
    },
    "degauss": 0.01,
-   "_why": "展宽敏感度",
-   "_fam": "dg"
-  },
-  {
-   "tag": "V8Nb8_O_dg04",
-   "element": "V",
-   "n": 2,
-   "site": "O",
-   "calc": "relax",
-   "ecut": 50,
-   "k": [
-    2,
-    2,
-    2
-   ],
-   "a0": 3.16,
-   "comp": {
-    "V": 8,
-    "Nb": 8
-   },
-   "degauss": 0.04,
    "_why": "展宽敏感度",
    "_fam": "dg"
   },
