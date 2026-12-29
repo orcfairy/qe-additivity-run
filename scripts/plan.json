@@ -1,5 +1,5 @@
 {
- "_note": "公开仓库：2026-12-25 恢复自动触发；A=GitHub Actions 剩余任务（按预估耗时升序，≤4h 优先，>4h 置后）；B 云电脑 9 项 SCF 已完成并合并；13 项阻塞任务已移入 plan_deferred_public_20261225.json（Ti54_O 289 片未收敛且每次 restart=False，12 项缺 PBEsol/USPP 赝势）。",
+ "_note": "公开仓库：2026-12-25 恢复自动触发；A=GitHub Actions 剩余任务（按预估耗时升序，≤4h 优先，>4h 置后）；B 云电脑 9 项 SCF 已完成并合并；13 项阻塞任务已移入 plan_deferred_public_20261225.json（Ti54_O 289 片未收敛且每次 restart=False，12 项缺 PBEsol/USPP 赝势）。 | 2026-12-29: 13 个与云电脑已完成任务物理参数完全一致的标签已直接标记 done，不再公开仓重算。",
  "tasks": [
   {
    "tag": "h2_ref_e40",
