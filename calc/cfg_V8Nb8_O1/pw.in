@@ -5,7 +5,7 @@
   pseudo_dir = '/home/runner/work/qe-additivity-run/qe-additivity-run/pp'
   disk_io = 'now'
   verbosity = 'high'
-  restart_mode = 'from_scratch'
+  restart_mode = 'restart'
   forc_conv_thr = 0.001
   etot_conv_thr = 0.0001
   max_seconds = 1800
