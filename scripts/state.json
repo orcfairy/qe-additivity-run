@@ -1148,6 +1148,8 @@
     "cfg_Ti8Nb8_O2": 9,
     "cfg_Ti8Nb8_O3": 12,
     "cfg_Ti8Nb8_O4": 5,
+    "cfg_V8Nb8_O0": 5,
+    "cfg_V8Nb8_O1": 7,
     "cfg_V8Ti8_O0": 11
   },
   "started_at": "2026-12-07T15:06:00.034630"
