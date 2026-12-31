@@ -135,42 +135,6 @@
    "_why": "主组 VTi T 参考 (a0=3.13); 原名与本地 3.17 冲突，2026-12-31 改名"
   },
   {
-   "tag": "V8Nb8_T_a70k3",
-   "element": "V",
-   "n": 2,
-   "comp": {
-    "V": 8,
-    "Nb": 8
-   },
-   "a0": 3.16,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 70,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
-   "tag": "Ti8Nb8_T_a70k3",
-   "element": "V",
-   "n": 2,
-   "comp": {
-    "Ti": 8,
-    "Nb": 8
-   },
-   "a0": 3.276,
-   "site": "T",
-   "calc": "relax",
-   "ecut": 70,
-   "k": [
-    3,
-    3,
-    3
-   ]
-  },
-  {
    "tag": "V16_O_ck4",
    "element": "V",
    "n": 2,
@@ -222,6 +186,42 @@
    },
    "_why": "精度层上界",
    "_fam": "precision"
+  },
+  {
+   "tag": "V8Nb8_T_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "a0": 3.16,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
+  },
+  {
+   "tag": "Ti8Nb8_T_a70k3",
+   "element": "V",
+   "n": 2,
+   "comp": {
+    "Ti": 8,
+    "Nb": 8
+   },
+   "a0": 3.276,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    3,
+    3,
+    3
+   ]
   },
   {
    "tag": "h2_ref_e40",
