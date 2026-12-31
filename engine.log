@@ -1636,3 +1636,30 @@
 [2026-12-31 02:12:49] START cfg_Ti8Nb8_O8 nat=17 ecut=50 k=[2, 2, 2] 片=6 restart=True mem~0.13GB
 [2026-12-31 02:42:49] CHUNK cfg_Ti8Nb8_O8 第 6 片 E=-3629.30864609 wall=30.0 min，待续
 [2026-12-31 02:42:49] START cfg_Ti8Nb8_O8 nat=17 ecut=50 k=[2, 2, 2] 片=7 restart=True mem~0.13GB
+[2026-12-31 03:09:22] [refill] 补入 40 项，plan 总数 256，待办 46
+[2026-12-31 03:09:22] pw.x = /home/runner/qeinst/bin/pw.x; queue size=256 done=212 budget=330 min
+[2026-12-31 03:09:22] START V8Ti8_T_fix_a313 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2026-12-31 03:39:23] CHUNK V8Ti8_T_fix_a313 第 1 片 E=-2115.61683888 wall=30.0 min，待续
+[2026-12-31 03:39:23] START V8Ti8_T_fix_a313 nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
+[2026-12-31 04:09:25] CHUNK V8Ti8_T_fix_a313 第 2 片 E=-2115.73681636 wall=30.0 min，待续
+[2026-12-31 04:09:25] START V8Ti8_T_fix_a313 nat=17 ecut=50 k=[2, 2, 2] 片=3 restart=True mem~0.13GB
+[2026-12-31 04:39:25] CHUNK V8Ti8_T_fix_a313 第 3 片 E=-2115.74319898 wall=30.0 min，待续
+[2026-12-31 04:39:25] START V8Ti8_T_fix_a313 nat=17 ecut=50 k=[2, 2, 2] 片=4 restart=True mem~0.13GB
+[2026-12-31 04:46:37] DONE V8Ti8_T_fix_a313 E=-2115.74402407 Ry 共 4 片 wall=7.2 min
+[2026-12-31 04:46:37] START V8Nb8_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=1 restart=False mem~0.22GB
+[2026-12-31 05:16:38] CHUNK V8Nb8_T_a70k3 第 1 片 E=-3835.78476544 wall=30.0 min，待续
+[2026-12-31 05:16:38] START V8Nb8_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=2 restart=True mem~0.22GB
+[2026-12-31 05:46:39] CHUNK V8Nb8_T_a70k3 第 2 片 E=-3835.85766112 wall=30.0 min，待续
+[2026-12-31 05:46:39] START V8Nb8_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=3 restart=True mem~0.22GB
+[2026-12-31 06:16:40] CHUNK V8Nb8_T_a70k3 第 3 片 E=-3835.86094 wall=30.0 min，待续
+[2026-12-31 06:16:40] START V8Nb8_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=4 restart=True mem~0.22GB
+[2026-12-31 06:36:20] DONE V8Nb8_T_a70k3 E=-3835.86156102 Ry 共 4 片 wall=19.7 min
+[2026-12-31 06:36:20] START Ti8Nb8_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=1 restart=False mem~0.22GB
+[2026-12-31 07:06:21] CHUNK Ti8Nb8_T_a70k3 第 1 片 E=-3629.27311402 wall=30.0 min，待续
+[2026-12-31 07:06:21] START Ti8Nb8_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=2 restart=True mem~0.22GB
+[2026-12-31 07:36:23] CHUNK Ti8Nb8_T_a70k3 第 2 片 E=-3629.28672948 wall=30.0 min，待续
+[2026-12-31 07:36:23] START Ti8Nb8_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=3 restart=True mem~0.22GB
+[2026-12-31 08:06:24] CHUNK Ti8Nb8_T_a70k3 第 3 片 E=-3629.29104039 wall=30.0 min，待续
+[2026-12-31 08:06:24] START Ti8Nb8_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=4 restart=True mem~0.22GB
+[2026-12-31 08:36:25] CHUNK Ti8Nb8_T_a70k3 第 4 片 E=-3629.29179076 wall=30.0 min，待续
+[2026-12-31 08:36:25] START Ti8Nb8_T_a70k3 nat=17 ecut=70 k=[3, 3, 3] 片=5 restart=True mem~0.22GB

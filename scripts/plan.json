@@ -3578,6 +3578,1526 @@
    },
    "_why": "精度层上界",
    "_fam": "precision"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_cfg0",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_cfg1",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "V",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_cfg2",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_cfg3",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_k30",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_k31",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_k32",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "Ti",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_k33",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_e700",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_e701",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "Ti",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_e702",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_O_e703",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 O 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_cfg0",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_cfg1",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_cfg2",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_cfg3",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_k30",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_k31",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_k32",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_k33",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_e700",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_e701",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_e702",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V",
+    "Ti",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Ti8_T_e703",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.17,
+   "comp": {
+    "V": 8,
+    "Ti": 8
+   },
+   "arrangement": [
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "Ti",
+    "V",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "V",
+    "V",
+    "Ti",
+    "Ti",
+    "Ti",
+    "V"
+   ],
+   "_why": "自动续料：V8Ti8 T 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_cfg0",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "Nb",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "V"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_cfg1",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_cfg2",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_cfg3",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "Nb",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_k30",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "V"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_k31",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_k32",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "V"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_k33",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    3,
+    3,
+    3
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（k3）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_e700",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "V"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_e701",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_e702",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_O_e703",
+   "element": "V",
+   "n": 2,
+   "site": "O",
+   "calc": "relax",
+   "ecut": 70,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "V"
+   ],
+   "_why": "自动续料：V8Nb8 O 位构型采样（e70）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_T_cfg0",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "Nb",
+    "V"
+   ],
+   "_why": "自动续料：V8Nb8 T 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_T_cfg1",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 T 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_T_cfg2",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 T 位构型采样（cfg）",
+   "_fam": "cfg_auto"
+  },
+  {
+   "tag": "cfg_V8Nb8_T_cfg3",
+   "element": "V",
+   "n": 2,
+   "site": "T",
+   "calc": "relax",
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "a0": 3.19,
+   "comp": {
+    "V": 8,
+    "Nb": 8
+   },
+   "arrangement": [
+    "Nb",
+    "V",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "Nb",
+    "V",
+    "Nb",
+    "V",
+    "V",
+    "V",
+    "Nb",
+    "V",
+    "Nb"
+   ],
+   "_why": "自动续料：V8Nb8 T 位构型采样（cfg）",
+   "_fam": "cfg_auto"
   }
  ],
  "_legacy_20261231_note": "2026-12-31: 54 个 pending cfg/cfgT/Nb54 移入 plan_deferred_legacy_20261231.json；主队列只保留 T 参考与观测量收敛项"
