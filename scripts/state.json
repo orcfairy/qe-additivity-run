@@ -1001,12 +1001,12 @@
       "chunks": 14
     },
     "V8Ti8_T_fix_a313": {
-      "etot_ry": -2115.74402407,
-      "chunks": 4
+      "etot_ry": -2115.74404057,
+      "chunks": 6
     },
-    "V8Nb8_T_a70k3": {
-      "etot_ry": -3835.86156102,
-      "chunks": 4
+    "V16_O_ck4": {
+      "etot_ry": -2322.36401334,
+      "chunks": 3
     }
   },
   "failed": {},
@@ -1172,9 +1172,9 @@
     "cfg_V8Nb8_O1": 16,
     "cfg_V8Ti8_O0": 22,
     "cfg_Ti8Nb8_O8": 7,
-    "V8Ti8_T_fix_a313": 4,
-    "V8Nb8_T_a70k3": 4,
-    "Ti8Nb8_T_a70k3": 5
+    "V8Ti8_T_fix_a313": 6,
+    "V16_O_ck4": 3,
+    "V8Nb8_O_e60k4": 3
   },
   "started_at": "2026-12-07T15:06:00.034630"
 }
