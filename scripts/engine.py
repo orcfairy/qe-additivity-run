@@ -51,19 +51,19 @@ def save_state(st):
     os.replace(tmp, STATE_PATH)
 
 
-def bcc_supercell(a, n, comp=None):
-    """n*n*n bcc 超胞。
+def bcc_supercell(a, n, comp=None, dims=None):
+    """bcc 超胞（dims=(nx,ny,nz)，默认 n*n*n）。
     comp=None 时返回纯元素位置；给定 comp（如 {"V":8,"Ti":8}）时按两个子晶格
     （顶角 A / 体心 B）分配元素，得到有序近似（B2 型），不是随机构型（非 SQS）。
     该近似的局限在输出里用 ordered_approx 标记，正文需说明未做构型平均。"""
-    A = a * n
-    cell = [[A, 0, 0], [0, A, 0], [0, 0, A]]
+    nx, ny, nz = dims if dims else (n, n, n)
+    cell = [[a * nx, 0, 0], [0, a * ny, 0], [0, 0, a * nz]]
     posA, posB = [], []
-    for i in range(n):
-        for j in range(n):
-            for k in range(n):
-                posA.append((i / n, j / n, k / n))
-                posB.append(((i + 0.5) / n, (j + 0.5) / n, (k + 0.5) / n))
+    for i in range(nx):
+        for j in range(ny):
+            for k in range(nz):
+                posA.append((i / nx, j / ny, k / nz))
+                posB.append(((i + 0.5) / nx, (j + 0.5) / ny, (k + 0.5) / nz))
     pos = posA + posB
     if not comp:
         return cell, pos, None
@@ -131,7 +131,7 @@ def make_input(task, restart=False):
         n = task["n"]
         a0 = task.get("a0") or CFG["a0"][el]
         a0 = a0 * task.get("strain", 1.0)
-        cell, host, host_species = bcc_supercell(a0, n, task.get("comp"))
+        cell, host, host_species = bcc_supercell(a0, n, task.get("comp"), dims=task.get("dims"))
         if task.get("arrangement"):          # L2 构型采样：显式给出 16 个位点的元素
             arr = list(task["arrangement"])
             if len(arr) != len(host):

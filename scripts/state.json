@@ -1013,9 +1013,7 @@
       "chunks": 13
     }
   },
-  "failed": {
-    "VNb_4atom_B2": 2
-  },
+  "failed": {},
   "chunks": {
     "V_bulk_vc_k6": 1,
     "V_bulk_vc_k8": 1,
