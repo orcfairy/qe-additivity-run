@@ -1689,3 +1689,37 @@
 [2026-12-31 21:21:48] 第 1 轮无进展，退出
 [2026-12-31 21:21:48] 结束 —— 完成 215/260
 [2026-12-31 21:21:48] 预算/轮次到点，正常返回 0
+[2026-12-31 22:31:27] pw.x = /home/runner/qeinst/bin/pw.x; queue size=260 done=215 budget=330 min
+[2026-12-31 22:31:27] START VNb_4atom_B2 nat=4 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2026-12-31 22:35:33] DONE VNb_4atom_B2 E=-958.66669849 Ry 共 1 片 wall=4.1 min
+[2026-12-31 22:35:33] START VNb_4atom_AABB nat=4 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2026-12-31 22:44:41] DONE VNb_4atom_AABB E=-958.65581083 Ry 共 1 片 wall=9.1 min
+[2026-12-31 22:44:41] START VNb_4atom_V3Nb1 nat=4 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2026-12-31 22:55:17] DONE VNb_4atom_V3Nb1 E=-769.46209352 Ry 共 1 片 wall=10.6 min
+[2026-12-31 22:55:17] START VNb_4atom_V1Nb3 nat=4 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2026-12-31 23:03:54] DONE VNb_4atom_V1Nb3 E=-1147.84094378 Ry 共 1 片 wall=8.6 min
+[2026-12-31 23:03:54] START V16_O_ck4 nat=17 ecut=70 k=[4, 4, 4] 片=1 restart=False mem~0.22GB
+[2026-12-31 23:33:56] CHUNK V16_O_ck4 第 1 片 E=-2322.32468449 wall=30.0 min，待续
+[2026-12-31 23:33:56] START V16_O_ck4 nat=17 ecut=70 k=[4, 4, 4] 片=2 restart=True mem~0.22GB
+[2027-01-01 00:03:58] CHUNK V16_O_ck4 第 2 片 E=-2322.36230123 wall=30.0 min，待续
+[2027-01-01 00:03:58] START V16_O_ck4 nat=17 ecut=70 k=[4, 4, 4] 片=3 restart=True mem~0.22GB
+[2027-01-01 00:33:32] DONE V16_O_ck4 E=-2322.36401327 Ry 共 3 片 wall=29.6 min
+[2027-01-01 00:33:32] START V8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=1 restart=False mem~0.17GB
+[2027-01-01 01:03:42] CHUNK V8Nb8_O_e60k4 第 1 片 E=-3835.74663996 wall=30.2 min，待续
+[2027-01-01 01:03:42] START V8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=2 restart=True mem~0.17GB
+[2027-01-01 01:33:44] CHUNK V8Nb8_O_e60k4 第 2 片 E=-3835.81487263 wall=30.0 min，待续
+[2027-01-01 01:33:44] START V8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=3 restart=True mem~0.17GB
+[2027-01-01 02:03:46] CHUNK V8Nb8_O_e60k4 第 3 片 E=-3835.84825835 wall=30.0 min，待续
+[2027-01-01 02:03:46] START V8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=4 restart=True mem~0.17GB
+[2027-01-01 02:33:48] CHUNK V8Nb8_O_e60k4 第 4 片 E=-3835.85011198 wall=30.0 min，待续
+[2027-01-01 02:33:48] START V8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=5 restart=True mem~0.17GB
+[2027-01-01 03:03:50] CHUNK V8Nb8_O_e60k4 第 5 片 E=-3835.85014482 wall=30.0 min，待续
+[2027-01-01 03:03:50] START V8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=6 restart=True mem~0.17GB
+[2027-01-01 03:08:46] DONE V8Nb8_O_e60k4 E=-3835.85017529 Ry 共 6 片 wall=4.9 min
+[2027-01-01 03:08:46] START Ti8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=1 restart=False mem~0.17GB
+[2027-01-01 03:38:47] CHUNK Ti8Nb8_O_e60k4 第 1 片 E=-3629.2350178 wall=30.0 min，待续
+[2027-01-01 03:38:47] START Ti8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=2 restart=True mem~0.17GB
+[2027-01-01 04:08:55] CHUNK Ti8Nb8_O_e60k4 第 2 片 E=-3629.254319 wall=30.1 min，待续
+[2027-01-01 04:08:55] 预算用尽，停止起新任务
+[2027-01-01 04:08:55] 结束 —— 完成 221/260
+[2027-01-01 04:08:55] 预算/轮次到点，正常返回 0
