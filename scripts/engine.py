@@ -144,7 +144,13 @@ def make_input(task, restart=False):
         species = list(host_species) if host_species else [el] * len(host)
         pos = list(host)
         if task.get("site"):
-            site_frac = interstitial(task["site"], n)
+            if task.get("h_frac") is not None:
+                hf = task["h_frac"]
+                if len(hf) != 3:
+                    raise RuntimeError(f"{task['tag']}: h_frac 必须为 3 个分数坐标")
+                site_frac = tuple(float(x) % 1.0 for x in hf)
+            else:
+                site_frac = interstitial(task["site"], n)
             A = cell[0][0]
             dmin = 1e9
             for hp in host:
