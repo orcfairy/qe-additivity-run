@@ -33,7 +33,7 @@
     0.5
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "O",
    "_orbit_size": 3,
    "_nbr": "Ti2",
@@ -71,7 +71,7 @@
     0.5
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "O",
    "_orbit_size": 3,
    "_nbr": "V2",
@@ -109,7 +109,7 @@
     0.25
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "O",
    "_orbit_size": 8,
    "_nbr": "Ti1V1",
@@ -147,7 +147,7 @@
     0.5
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "T",
    "_orbit_size": 12,
    "_nbr": "Ti2V2",
@@ -185,7 +185,7 @@
     0.5
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "O",
    "_orbit_size": 3,
    "_nbr": "Ti2",
@@ -223,7 +223,7 @@
     0.5
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "O",
    "_orbit_size": 3,
    "_nbr": "Nb2",
@@ -261,7 +261,7 @@
     0.25
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "O",
    "_orbit_size": 8,
    "_nbr": "Nb1Ti1",
@@ -299,7 +299,7 @@
     0.5
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "T",
    "_orbit_size": 12,
    "_nbr": "Nb2Ti2",
@@ -337,7 +337,7 @@
     0.5
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "O",
    "_orbit_size": 3,
    "_nbr": "Nb2",
@@ -375,7 +375,7 @@
     0.5
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "O",
    "_orbit_size": 3,
    "_nbr": "V2",
@@ -413,7 +413,7 @@
     0.25
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "O",
    "_orbit_size": 8,
    "_nbr": "Nb1V1",
@@ -451,7 +451,7 @@
     0.5
    ],
    "fix_host": true,
-   "_fam": "site_4atom",
+   "_fam": "site_2atom",
    "_site_kind": "T",
    "_orbit_size": 12,
    "_nbr": "Nb2V2",
