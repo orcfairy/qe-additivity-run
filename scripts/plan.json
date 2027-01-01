@@ -1,5 +1,5 @@
 {
- "_note": "公开仓库：2026-12-25 恢复自动触发；A=GitHub Actions 剩余任务（按预估耗时升序，≤4h 优先，>4h 置后）；B 云电脑 9 项 SCF 已完成并合并；13 项阻塞任务已移入 plan_deferred_public_20261225.json（Ti54_O 289 片未收敛且每次 restart=False，12 项缺 PBEsol/USPP 赝势）。 | 2026-12-29: 13 个与云电脑已完成任务物理参数完全一致的标签已直接标记 done，不再公开仓重算。 | 2026-12-29: 队列重排，优先完成 Figure 1c 的 O-config 采样：38 项待办 O config 全部前置并按 V8Ti8/V8Nb8/Ti8Nb8 轮转均衡。",
+ "_note": "公开仓库：2026-12-25 恢复自动触发；A=GitHub Actions 剩余任务（按预估耗时升序，≤4h 优先，>4h 置后）；B 云电脑 9 项 SCF 已完成并合并；13 项阻塞任务已移入 plan_deferred_public_20261225.json（Ti54_O 289 片未收敛且每次 restart=False，12 项缺 PBEsol/USPP 赝势）。 | 2026-12-29: 13 个与云电脑已完成任务物理参数完全一致的标签已直接标记 done，不再公开仓重算。 | 2026-12-29: 队列重排，优先完成 Figure 1c 的 O-config 采样：38 项待办 O config 全部前置并按 V8Ti8/V8Nb8/Ti8Nb8 轮转均衡。 | 2027-01-01: 12 volref_O tasks delegated from cloud placed before pending legacy cfg_auto; legacy remains at tail, not deleted.",
  "tasks": [
   {
    "tag": "VNb_4atom_B2",
@@ -3702,6 +3702,204 @@
    },
    "_why": "精度层上界",
    "_fam": "precision"
+  },
+  {
+   "element": "V",
+   "n": 2,
+   "a0": 3.13,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference V@3.13 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "V16_host_a313",
+   "calc": "relax",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "V",
+   "n": 2,
+   "a0": 3.13,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference V@3.13 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "V16_O_a313",
+   "calc": "relax",
+   "site": "O",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "Ti",
+   "n": 2,
+   "a0": 3.13,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference Ti@3.13 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "Ti16_host_a313",
+   "calc": "relax",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "Ti",
+   "n": 2,
+   "a0": 3.13,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference Ti@3.13 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "Ti16_O_a313",
+   "calc": "relax",
+   "site": "O",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "V",
+   "n": 2,
+   "a0": 3.16,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference V@3.16 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "V16_host_a316",
+   "calc": "relax",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "V",
+   "n": 2,
+   "a0": 3.16,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference V@3.16 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "V16_O_a316",
+   "calc": "relax",
+   "site": "O",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "Nb",
+   "n": 2,
+   "a0": 3.16,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference Nb@3.16 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "Nb16_host_a316",
+   "calc": "relax",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "Nb",
+   "n": 2,
+   "a0": 3.16,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference Nb@3.16 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "Nb16_O_a316",
+   "calc": "relax",
+   "site": "O",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "Ti",
+   "n": 2,
+   "a0": 3.276,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference Ti@3.276 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "Ti16_host_a3276",
+   "calc": "relax",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "Ti",
+   "n": 2,
+   "a0": 3.276,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference Ti@3.276 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "Ti16_O_a3276",
+   "calc": "relax",
+   "site": "O",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "Nb",
+   "n": 2,
+   "a0": 3.276,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference Nb@3.276 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "Nb16_host_a3276",
+   "calc": "relax",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
+  },
+  {
+   "element": "Nb",
+   "n": 2,
+   "a0": 3.276,
+   "ecut": 50,
+   "k": [
+    2,
+    2,
+    2
+   ],
+   "_fam": "volref_O",
+   "_why": "same-volume elemental reference Nb@3.276 A; 12-task volume-matched O residual set per 2026-12-31 consensus",
+   "tag": "Nb16_O_a3276",
+   "calc": "relax",
+   "site": "O",
+   "_source": "delegated from cloud 2027-01-01: volref_O before legacy cfg_auto"
   },
   {
    "tag": "cfg_V8Ti8_O_cfg0",
