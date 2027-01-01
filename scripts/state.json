@@ -1035,6 +1035,10 @@
     "V8Nb8_O_e60k4": {
       "etot_ry": -3835.85017529,
       "chunks": 6
+    },
+    "Ti8Nb8_O_e60k4": {
+      "etot_ry": -3629.28124237,
+      "chunks": 9
     }
   },
   "failed": {},
@@ -1209,7 +1213,8 @@
     "VNb_4atom_V1Nb3": 1,
     "V16_O_ck4": 3,
     "V8Nb8_O_e60k4": 6,
-    "Ti8Nb8_O_e60k4": 2
+    "Ti8Nb8_O_e60k4": 9,
+    "cfg_V8Ti8_O_cfg0": 5
   },
   "started_at": "2026-12-07T15:06:00.034630"
 }

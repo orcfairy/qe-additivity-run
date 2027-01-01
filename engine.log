@@ -1723,3 +1723,31 @@
 [2027-01-01 04:08:55] 预算用尽，停止起新任务
 [2027-01-01 04:08:55] 结束 —— 完成 221/260
 [2027-01-01 04:08:55] 预算/轮次到点，正常返回 0
+[2027-01-01 06:43:42] pw.x = /home/runner/qeinst/bin/pw.x; queue size=260 done=221 budget=330 min
+[2027-01-01 06:43:42] START Ti8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=3 restart=False mem~0.17GB
+[2027-01-01 07:13:44] CHUNK Ti8Nb8_O_e60k4 第 3 片 E=-3629.2350178 wall=30.0 min，待续
+[2027-01-01 07:13:44] START Ti8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=4 restart=True mem~0.17GB
+[2027-01-01 07:43:45] CHUNK Ti8Nb8_O_e60k4 第 4 片 E=-3629.254319 wall=30.0 min，待续
+[2027-01-01 07:43:45] START Ti8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=5 restart=True mem~0.17GB
+[2027-01-01 08:13:46] CHUNK Ti8Nb8_O_e60k4 第 5 片 E=-3629.27585709 wall=30.0 min，待续
+[2027-01-01 08:13:46] START Ti8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=6 restart=True mem~0.17GB
+[2027-01-01 08:43:46] CHUNK Ti8Nb8_O_e60k4 第 6 片 E=-3629.2791183 wall=30.0 min，待续
+[2027-01-01 08:43:46] START Ti8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=7 restart=True mem~0.17GB
+[2027-01-01 09:13:54] CHUNK Ti8Nb8_O_e60k4 第 7 片 E=-3629.28054948 wall=30.1 min，待续
+[2027-01-01 09:13:54] START Ti8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=8 restart=True mem~0.17GB
+[2027-01-01 09:43:54] CHUNK Ti8Nb8_O_e60k4 第 8 片 E=-3629.28118362 wall=30.0 min，待续
+[2027-01-01 09:43:54] START Ti8Nb8_O_e60k4 nat=17 ecut=60 k=[4, 4, 4] 片=9 restart=True mem~0.17GB
+[2027-01-01 09:55:59] DONE Ti8Nb8_O_e60k4 E=-3629.28124237 Ry 共 9 片 wall=12.1 min
+[2027-01-01 09:55:59] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=1 restart=False mem~0.13GB
+[2027-01-01 10:26:00] CHUNK cfg_V8Ti8_O_cfg0 第 1 片 E=-2115.60158241 wall=30.0 min，待续
+[2027-01-01 10:26:00] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=2 restart=True mem~0.13GB
+[2027-01-01 10:56:01] CHUNK cfg_V8Ti8_O_cfg0 第 2 片 E=-2115.64100884 wall=30.0 min，待续
+[2027-01-01 10:56:01] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=3 restart=True mem~0.13GB
+[2027-01-01 11:26:01] CHUNK cfg_V8Ti8_O_cfg0 第 3 片 E=-2115.68322739 wall=30.0 min，待续
+[2027-01-01 11:26:01] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=4 restart=True mem~0.13GB
+[2027-01-01 11:56:02] CHUNK cfg_V8Ti8_O_cfg0 第 4 片 E=-2115.69192456 wall=30.0 min，待续
+[2027-01-01 11:56:02] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=5 restart=True mem~0.13GB
+[2027-01-01 12:26:03] CHUNK cfg_V8Ti8_O_cfg0 第 5 片 E=-2115.69361384 wall=30.0 min，待续
+[2027-01-01 12:26:03] 预算用尽，停止起新任务
+[2027-01-01 12:26:03] 结束 —— 完成 222/260
+[2027-01-01 12:26:03] 预算/轮次到点，正常返回 0
