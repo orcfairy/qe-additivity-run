@@ -1115,6 +1115,98 @@
     "TiV_4atom_B2_T1": {
       "etot_ry": -529.80621152,
       "chunks": 1
+    },
+    "TiV_4atom_B2_T2": {
+      "etot_ry": -529.80485682,
+      "chunks": 1
+    },
+    "TiV_4atom_B2_T3": {
+      "etot_ry": -529.80673915,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_O1": {
+      "etot_ry": -529.75530729,
+      "chunks": 2
+    },
+    "TiV_4atom_AABB_O2": {
+      "etot_ry": -529.77087681,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_O3": {
+      "etot_ry": -529.5961691,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_O4": {
+      "etot_ry": -529.67442605,
+      "chunks": 2
+    },
+    "TiV_4atom_AABB_O5": {
+      "etot_ry": -529.77615331,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_O6": {
+      "etot_ry": -529.75862361,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_O7": {
+      "etot_ry": -529.65298718,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_T1": {
+      "etot_ry": -529.79857521,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_T2": {
+      "etot_ry": -529.7939912,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_T3": {
+      "etot_ry": -529.79975721,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_T4": {
+      "etot_ry": -529.80423707,
+      "chunks": 1
+    },
+    "TiV_4atom_AABB_T5": {
+      "etot_ry": -529.80875567,
+      "chunks": 1
+    },
+    "TiV_4atom_Ti3V1_O1": {
+      "etot_ry": -503.92119852,
+      "chunks": 2
+    },
+    "TiV_4atom_Ti3V1_O2": {
+      "etot_ry": -503.93967288,
+      "chunks": 1
+    },
+    "TiV_4atom_Ti3V1_O3": {
+      "etot_ry": -503.92830071,
+      "chunks": 2
+    },
+    "TiV_4atom_Ti3V1_O4": {
+      "etot_ry": -503.92735645,
+      "chunks": 1
+    },
+    "TiV_4atom_Ti3V1_O5": {
+      "etot_ry": -503.92892003,
+      "chunks": 1
+    },
+    "TiV_4atom_Ti3V1_O6": {
+      "etot_ry": -503.85319892,
+      "chunks": 2
+    },
+    "TiV_4atom_Ti3V1_O7": {
+      "etot_ry": -503.91548368,
+      "chunks": 1
+    },
+    "TiV_4atom_Ti3V1_O8": {
+      "etot_ry": -503.95028757,
+      "chunks": 1
+    },
+    "TiV_4atom_Ti3V1_T1": {
+      "etot_ry": -503.96609099,
+      "chunks": 1
     }
   },
   "failed": {},
@@ -1290,7 +1382,48 @@
     "V16_O_ck4": 3,
     "V8Nb8_O_e60k4": 6,
     "Ti8Nb8_O_e60k4": 9,
-    "cfg_V8Ti8_O_cfg0": 16
+    "cfg_V8Ti8_O_cfg0": 16,
+    "TiV_2atom_B2_O1": 1,
+    "TiV_2atom_B2_O2": 1,
+    "TiV_2atom_B2_O3": 1,
+    "TiV_2atom_B2_T1": 1,
+    "TiNb_2atom_B2_O1": 1,
+    "TiNb_2atom_B2_O2": 1,
+    "TiNb_2atom_B2_O3": 1,
+    "TiNb_2atom_B2_T1": 1,
+    "NbV_2atom_B2_O1": 1,
+    "NbV_2atom_B2_O2": 1,
+    "NbV_2atom_B2_O3": 1,
+    "NbV_2atom_B2_T1": 1,
+    "TiV_4atom_B2_O1": 1,
+    "TiV_4atom_B2_O2": 1,
+    "TiV_4atom_B2_O3": 1,
+    "TiV_4atom_B2_O4": 1,
+    "TiV_4atom_B2_O5": 1,
+    "TiV_4atom_B2_T1": 1,
+    "TiV_4atom_B2_T2": 1,
+    "TiV_4atom_B2_T3": 1,
+    "TiV_4atom_AABB_O1": 2,
+    "TiV_4atom_AABB_O2": 1,
+    "TiV_4atom_AABB_O3": 1,
+    "TiV_4atom_AABB_O4": 2,
+    "TiV_4atom_AABB_O5": 1,
+    "TiV_4atom_AABB_O6": 1,
+    "TiV_4atom_AABB_O7": 1,
+    "TiV_4atom_AABB_T1": 1,
+    "TiV_4atom_AABB_T2": 1,
+    "TiV_4atom_AABB_T3": 1,
+    "TiV_4atom_AABB_T4": 1,
+    "TiV_4atom_AABB_T5": 1,
+    "TiV_4atom_Ti3V1_O1": 2,
+    "TiV_4atom_Ti3V1_O2": 1,
+    "TiV_4atom_Ti3V1_O3": 2,
+    "TiV_4atom_Ti3V1_O4": 1,
+    "TiV_4atom_Ti3V1_O5": 1,
+    "TiV_4atom_Ti3V1_O6": 2,
+    "TiV_4atom_Ti3V1_O7": 1,
+    "TiV_4atom_Ti3V1_O8": 1,
+    "TiV_4atom_Ti3V1_T1": 1
   },
   "started_at": "2026-12-07T15:06:00.034630"
 }

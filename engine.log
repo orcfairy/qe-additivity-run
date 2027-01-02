@@ -1751,29 +1751,125 @@
 [2027-01-01 12:26:03] 预算用尽，停止起新任务
 [2027-01-01 12:26:03] 结束 —— 完成 222/260
 [2027-01-01 12:26:03] 预算/轮次到点，正常返回 0
-[2027-01-02 01:26:15] pw.x = /home/runner/qeinst/bin/pw.x; queue size=422 done=222 budget=330 min
-[2027-01-02 01:26:15] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=6 restart=False mem~0.13GB
-[2027-01-02 01:56:16] CHUNK cfg_V8Ti8_O_cfg0 第 6 片 E=-2115.60158241 wall=30.0 min，待续
-[2027-01-02 01:56:16] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=7 restart=True mem~0.13GB
-[2027-01-02 02:26:17] CHUNK cfg_V8Ti8_O_cfg0 第 7 片 E=-2115.64100884 wall=30.0 min，待续
-[2027-01-02 02:26:17] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=8 restart=True mem~0.13GB
-[2027-01-02 02:56:20] CHUNK cfg_V8Ti8_O_cfg0 第 8 片 E=-2115.68532268 wall=30.1 min，待续
-[2027-01-02 02:56:20] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=9 restart=True mem~0.13GB
-[2027-01-02 03:26:21] CHUNK cfg_V8Ti8_O_cfg0 第 9 片 E=-2115.69234739 wall=30.0 min，待续
-[2027-01-02 03:26:21] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=10 restart=True mem~0.13GB
-[2027-01-02 03:56:22] CHUNK cfg_V8Ti8_O_cfg0 第 10 片 E=-2115.69512961 wall=30.0 min，待续
-[2027-01-02 03:56:22] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=11 restart=True mem~0.13GB
-[2027-01-02 04:26:22] CHUNK cfg_V8Ti8_O_cfg0 第 11 片 E=-2115.69740855 wall=30.0 min，待续
-[2027-01-02 04:26:22] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=12 restart=True mem~0.13GB
-[2027-01-02 04:56:23] CHUNK cfg_V8Ti8_O_cfg0 第 12 片 E=-2115.69919976 wall=30.0 min，待续
-[2027-01-02 04:56:23] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=13 restart=True mem~0.13GB
-[2027-01-02 05:26:24] CHUNK cfg_V8Ti8_O_cfg0 第 13 片 E=-2115.70126974 wall=30.0 min，待续
-[2027-01-02 05:26:24] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=14 restart=True mem~0.13GB
-[2027-01-02 05:56:25] CHUNK cfg_V8Ti8_O_cfg0 第 14 片 E=-2115.70293497 wall=30.0 min，待续
-[2027-01-02 05:56:25] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=15 restart=True mem~0.13GB
-[2027-01-02 06:26:26] CHUNK cfg_V8Ti8_O_cfg0 第 15 片 E=-2115.70362747 wall=30.0 min，待续
-[2027-01-02 06:26:26] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=16 restart=True mem~0.13GB
-[2027-01-02 06:56:27] CHUNK cfg_V8Ti8_O_cfg0 第 16 片 E=-2115.70442917 wall=30.0 min，待续
-[2027-01-02 06:56:27] 预算用尽，停止起新任务
-[2027-01-02 06:56:27] 结束 —— 完成 222/422
-[2027-01-02 06:56:27] 预算/轮次到点，正常返回 0
+[2027-01-01 19:50:38] pw.x = /home/runner/qeinst/bin/pw.x; queue size=422 done=222 budget=330 min
+[2027-01-01 19:50:38] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=6 restart=False mem~0.13GB
+[2027-01-01 20:20:39] CHUNK cfg_V8Ti8_O_cfg0 第 6 片 E=-2115.60158241 wall=30.0 min，待续
+[2027-01-01 20:20:39] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=7 restart=True mem~0.13GB
+[2027-01-01 20:50:42] CHUNK cfg_V8Ti8_O_cfg0 第 7 片 E=-2115.68322759 wall=30.1 min，待续
+[2027-01-01 20:50:42] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=8 restart=True mem~0.13GB
+[2027-01-01 21:20:42] CHUNK cfg_V8Ti8_O_cfg0 第 8 片 E=-2115.69234747 wall=30.0 min，待续
+[2027-01-01 21:20:42] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=9 restart=True mem~0.13GB
+[2027-01-01 21:50:43] CHUNK cfg_V8Ti8_O_cfg0 第 9 片 E=-2115.69571786 wall=30.0 min，待续
+[2027-01-01 21:50:43] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=10 restart=True mem~0.13GB
+[2027-01-01 22:20:44] CHUNK cfg_V8Ti8_O_cfg0 第 10 片 E=-2115.69877431 wall=30.0 min，待续
+[2027-01-01 22:20:44] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=11 restart=True mem~0.13GB
+[2027-01-01 22:50:45] CHUNK cfg_V8Ti8_O_cfg0 第 11 片 E=-2115.70111669 wall=30.0 min，待续
+[2027-01-01 22:50:45] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=12 restart=True mem~0.13GB
+[2027-01-01 23:20:45] CHUNK cfg_V8Ti8_O_cfg0 第 12 片 E=-2115.70302776 wall=30.0 min，待续
+[2027-01-01 23:20:45] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=13 restart=True mem~0.13GB
+[2027-01-01 23:50:46] CHUNK cfg_V8Ti8_O_cfg0 第 13 片 E=-2115.70412779 wall=30.0 min，待续
+[2027-01-01 23:50:46] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=14 restart=True mem~0.13GB
+[2027-01-02 00:20:46] CHUNK cfg_V8Ti8_O_cfg0 第 14 片 E=-2115.70506623 wall=30.0 min，待续
+[2027-01-02 00:20:46] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=15 restart=True mem~0.13GB
+[2027-01-02 00:50:47] CHUNK cfg_V8Ti8_O_cfg0 第 15 片 E=-2115.70542783 wall=30.0 min，待续
+[2027-01-02 00:50:47] START cfg_V8Ti8_O_cfg0 nat=17 ecut=50 k=[2, 2, 2] 片=16 restart=True mem~0.13GB
+[2027-01-02 01:00:08] DONE cfg_V8Ti8_O_cfg0 E=-2115.7056576 Ry 共 16 片 wall=9.4 min
+[2027-01-02 01:00:08] START TiV_2atom_B2_O1 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:00:36] DONE TiV_2atom_B2_O1 E=-265.44531036 Ry 共 1 片 wall=0.5 min
+[2027-01-02 01:00:36] START TiV_2atom_B2_O2 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:01:08] DONE TiV_2atom_B2_O2 E=-265.48551065 Ry 共 1 片 wall=0.5 min
+[2027-01-02 01:01:08] START TiV_2atom_B2_O3 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:02:00] DONE TiV_2atom_B2_O3 E=-265.3285323 Ry 共 1 片 wall=0.9 min
+[2027-01-02 01:02:00] START TiV_2atom_B2_T1 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:04:29] DONE TiV_2atom_B2_T1 E=-265.50243155 Ry 共 1 片 wall=2.5 min
+[2027-01-02 01:04:29] START TiNb_2atom_B2_O1 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:04:54] DONE TiNb_2atom_B2_O1 E=-454.67210424 Ry 共 1 片 wall=0.4 min
+[2027-01-02 01:04:54] START TiNb_2atom_B2_O2 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:05:14] DONE TiNb_2atom_B2_O2 E=-454.6535986 Ry 共 1 片 wall=0.3 min
+[2027-01-02 01:05:14] START TiNb_2atom_B2_O3 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:06:03] DONE TiNb_2atom_B2_O3 E=-454.52802968 Ry 共 1 片 wall=0.8 min
+[2027-01-02 01:06:03] START TiNb_2atom_B2_T1 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:08:31] DONE TiNb_2atom_B2_T1 E=-454.7007594 Ry 共 1 片 wall=2.5 min
+[2027-01-02 01:08:31] START NbV_2atom_B2_O1 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:08:47] DONE NbV_2atom_B2_O1 E=-480.42265807 Ry 共 1 片 wall=0.3 min
+[2027-01-02 01:08:47] START NbV_2atom_B2_O2 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:09:09] DONE NbV_2atom_B2_O2 E=-480.49629362 Ry 共 1 片 wall=0.4 min
+[2027-01-02 01:09:09] START NbV_2atom_B2_O3 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:09:53] DONE NbV_2atom_B2_O3 E=-480.30280607 Ry 共 1 片 wall=0.7 min
+[2027-01-02 01:09:53] START NbV_2atom_B2_T1 nat=3 ecut=50 k=[6, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:12:00] DONE NbV_2atom_B2_T1 E=-480.50536587 Ry 共 1 片 wall=2.1 min
+[2027-01-02 01:12:00] START TiV_4atom_B2_O1 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:13:39] DONE TiV_4atom_B2_O1 E=-529.74871212 Ry 共 1 片 wall=1.6 min
+[2027-01-02 01:13:39] START TiV_4atom_B2_O2 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:14:43] DONE TiV_4atom_B2_O2 E=-529.78874188 Ry 共 1 片 wall=1.1 min
+[2027-01-02 01:14:43] START TiV_4atom_B2_O3 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:18:07] DONE TiV_4atom_B2_O3 E=-529.63181367 Ry 共 1 片 wall=3.4 min
+[2027-01-02 01:18:07] START TiV_4atom_B2_O4 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:18:48] DONE TiV_4atom_B2_O4 E=-529.75128845 Ry 共 1 片 wall=0.7 min
+[2027-01-02 01:18:48] START TiV_4atom_B2_O5 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:20:03] DONE TiV_4atom_B2_O5 E=-529.78893179 Ry 共 1 片 wall=1.2 min
+[2027-01-02 01:20:03] START TiV_4atom_B2_T1 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 01:25:36] DONE TiV_4atom_B2_T1 E=-529.80621152 Ry 共 1 片 wall=5.6 min
+[2027-01-02 01:25:36] 预算用尽，停止起新任务
+[2027-01-02 01:25:36] 结束 —— 完成 241/422
+[2027-01-02 01:25:36] 预算/轮次到点，正常返回 0
+[2027-01-02 06:56:45] pw.x = /home/runner/qeinst/bin/pw.x; queue size=422 done=241 budget=330 min
+[2027-01-02 06:56:45] START TiV_4atom_B2_T2 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 07:06:39] DONE TiV_4atom_B2_T2 E=-529.80485682 Ry 共 1 片 wall=9.9 min
+[2027-01-02 07:06:39] START TiV_4atom_B2_T3 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 07:15:23] DONE TiV_4atom_B2_T3 E=-529.80673915 Ry 共 1 片 wall=8.7 min
+[2027-01-02 07:15:23] START TiV_4atom_AABB_O1 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 07:45:24] CHUNK TiV_4atom_AABB_O1 第 1 片 E=-529.75309143 wall=30.0 min，待续
+[2027-01-02 07:45:24] START TiV_4atom_AABB_O1 nat=5 ecut=50 k=[3, 6, 6] 片=2 restart=True mem~0.01GB
+[2027-01-02 08:11:57] DONE TiV_4atom_AABB_O1 E=-529.75530729 Ry 共 2 片 wall=26.5 min
+[2027-01-02 08:11:57] START TiV_4atom_AABB_O2 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 08:15:00] DONE TiV_4atom_AABB_O2 E=-529.77087681 Ry 共 1 片 wall=3.1 min
+[2027-01-02 08:15:00] START TiV_4atom_AABB_O3 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 08:16:39] DONE TiV_4atom_AABB_O3 E=-529.5961691 Ry 共 1 片 wall=1.6 min
+[2027-01-02 08:16:39] START TiV_4atom_AABB_O4 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 08:46:39] CHUNK TiV_4atom_AABB_O4 第 1 片 E=-529.62610379 wall=30.0 min，待续
+[2027-01-02 08:46:39] START TiV_4atom_AABB_O4 nat=5 ecut=50 k=[3, 6, 6] 片=2 restart=True mem~0.01GB
+[2027-01-02 08:58:21] DONE TiV_4atom_AABB_O4 E=-529.67442605 Ry 共 2 片 wall=11.7 min
+[2027-01-02 08:58:21] START TiV_4atom_AABB_O5 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 09:00:41] DONE TiV_4atom_AABB_O5 E=-529.77615331 Ry 共 1 片 wall=2.3 min
+[2027-01-02 09:00:41] START TiV_4atom_AABB_O6 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 09:04:02] DONE TiV_4atom_AABB_O6 E=-529.75862361 Ry 共 1 片 wall=3.3 min
+[2027-01-02 09:04:02] START TiV_4atom_AABB_O7 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 09:06:17] DONE TiV_4atom_AABB_O7 E=-529.65298718 Ry 共 1 片 wall=2.3 min
+[2027-01-02 09:06:17] START TiV_4atom_AABB_T1 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 09:20:20] DONE TiV_4atom_AABB_T1 E=-529.79857521 Ry 共 1 片 wall=14.0 min
+[2027-01-02 09:20:20] START TiV_4atom_AABB_T2 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 09:21:39] DONE TiV_4atom_AABB_T2 E=-529.7939912 Ry 共 1 片 wall=1.3 min
+[2027-01-02 09:21:39] START TiV_4atom_AABB_T3 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 09:30:33] DONE TiV_4atom_AABB_T3 E=-529.79975721 Ry 共 1 片 wall=8.9 min
+[2027-01-02 09:30:33] START TiV_4atom_AABB_T4 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 09:43:57] DONE TiV_4atom_AABB_T4 E=-529.80423707 Ry 共 1 片 wall=13.4 min
+[2027-01-02 09:43:57] START TiV_4atom_AABB_T5 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 09:45:08] DONE TiV_4atom_AABB_T5 E=-529.80875567 Ry 共 1 片 wall=1.2 min
+[2027-01-02 09:45:08] START TiV_4atom_Ti3V1_O1 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 10:15:09] CHUNK TiV_4atom_Ti3V1_O1 第 1 片 E=-503.91928694 wall=30.0 min，待续
+[2027-01-02 10:15:09] START TiV_4atom_Ti3V1_O1 nat=5 ecut=50 k=[3, 6, 6] 片=2 restart=True mem~0.01GB
+[2027-01-02 10:42:05] DONE TiV_4atom_Ti3V1_O1 E=-503.92119852 Ry 共 2 片 wall=26.9 min
+[2027-01-02 10:42:05] START TiV_4atom_Ti3V1_O2 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 10:44:37] DONE TiV_4atom_Ti3V1_O2 E=-503.93967288 Ry 共 1 片 wall=2.5 min
+[2027-01-02 10:44:37] START TiV_4atom_Ti3V1_O3 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 11:14:37] CHUNK TiV_4atom_Ti3V1_O3 第 1 片 E=-503.76671644 wall=30.0 min，待续
+[2027-01-02 11:14:37] START TiV_4atom_Ti3V1_O3 nat=5 ecut=50 k=[3, 6, 6] 片=2 restart=True mem~0.01GB
+[2027-01-02 11:32:34] DONE TiV_4atom_Ti3V1_O3 E=-503.92830071 Ry 共 2 片 wall=17.9 min
+[2027-01-02 11:32:34] START TiV_4atom_Ti3V1_O4 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 11:33:57] DONE TiV_4atom_Ti3V1_O4 E=-503.92735645 Ry 共 1 片 wall=1.4 min
+[2027-01-02 11:33:57] START TiV_4atom_Ti3V1_O5 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 11:35:52] DONE TiV_4atom_Ti3V1_O5 E=-503.92892003 Ry 共 1 片 wall=1.9 min
+[2027-01-02 11:35:52] START TiV_4atom_Ti3V1_O6 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 12:05:52] CHUNK TiV_4atom_Ti3V1_O6 第 1 片 E=-503.79732024 wall=30.0 min，待续
+[2027-01-02 12:05:52] START TiV_4atom_Ti3V1_O6 nat=5 ecut=50 k=[3, 6, 6] 片=2 restart=True mem~0.01GB
+[2027-01-02 12:19:46] DONE TiV_4atom_Ti3V1_O6 E=-503.85319892 Ry 共 2 片 wall=13.9 min
+[2027-01-02 12:19:46] START TiV_4atom_Ti3V1_O7 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 12:21:10] DONE TiV_4atom_Ti3V1_O7 E=-503.91548368 Ry 共 1 片 wall=1.4 min
+[2027-01-02 12:21:10] START TiV_4atom_Ti3V1_O8 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 12:23:27] DONE TiV_4atom_Ti3V1_O8 E=-503.95028757 Ry 共 1 片 wall=2.3 min
+[2027-01-02 12:23:27] START TiV_4atom_Ti3V1_T1 nat=5 ecut=50 k=[3, 6, 6] 片=1 restart=False mem~0.01GB
+[2027-01-02 12:38:00] DONE TiV_4atom_Ti3V1_T1 E=-503.96609099 Ry 共 1 片 wall=14.6 min
+[2027-01-02 12:38:00] 预算用尽，停止起新任务
+[2027-01-02 12:38:00] 结束 —— 完成 264/422
+[2027-01-02 12:38:00] 预算/轮次到点，正常返回 0
