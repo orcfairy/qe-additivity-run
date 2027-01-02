@@ -1039,6 +1039,82 @@
     "Ti8Nb8_O_e60k4": {
       "etot_ry": -3629.28124237,
       "chunks": 9
+    },
+    "cfg_V8Ti8_O_cfg0": {
+      "etot_ry": -2115.7056576,
+      "chunks": 16
+    },
+    "TiV_2atom_B2_O1": {
+      "etot_ry": -265.44531036,
+      "chunks": 1
+    },
+    "TiV_2atom_B2_O2": {
+      "etot_ry": -265.48551065,
+      "chunks": 1
+    },
+    "TiV_2atom_B2_O3": {
+      "etot_ry": -265.3285323,
+      "chunks": 1
+    },
+    "TiV_2atom_B2_T1": {
+      "etot_ry": -265.50243155,
+      "chunks": 1
+    },
+    "TiNb_2atom_B2_O1": {
+      "etot_ry": -454.67210424,
+      "chunks": 1
+    },
+    "TiNb_2atom_B2_O2": {
+      "etot_ry": -454.6535986,
+      "chunks": 1
+    },
+    "TiNb_2atom_B2_O3": {
+      "etot_ry": -454.52802968,
+      "chunks": 1
+    },
+    "TiNb_2atom_B2_T1": {
+      "etot_ry": -454.7007594,
+      "chunks": 1
+    },
+    "NbV_2atom_B2_O1": {
+      "etot_ry": -480.42265807,
+      "chunks": 1
+    },
+    "NbV_2atom_B2_O2": {
+      "etot_ry": -480.49629362,
+      "chunks": 1
+    },
+    "NbV_2atom_B2_O3": {
+      "etot_ry": -480.30280607,
+      "chunks": 1
+    },
+    "NbV_2atom_B2_T1": {
+      "etot_ry": -480.50536587,
+      "chunks": 1
+    },
+    "TiV_4atom_B2_O1": {
+      "etot_ry": -529.74871212,
+      "chunks": 1
+    },
+    "TiV_4atom_B2_O2": {
+      "etot_ry": -529.78874188,
+      "chunks": 1
+    },
+    "TiV_4atom_B2_O3": {
+      "etot_ry": -529.63181367,
+      "chunks": 1
+    },
+    "TiV_4atom_B2_O4": {
+      "etot_ry": -529.75128845,
+      "chunks": 1
+    },
+    "TiV_4atom_B2_O5": {
+      "etot_ry": -529.78893179,
+      "chunks": 1
+    },
+    "TiV_4atom_B2_T1": {
+      "etot_ry": -529.80621152,
+      "chunks": 1
     }
   },
   "failed": {},
@@ -1214,7 +1290,25 @@
     "V16_O_ck4": 3,
     "V8Nb8_O_e60k4": 6,
     "Ti8Nb8_O_e60k4": 9,
-    "cfg_V8Ti8_O_cfg0": 5
+    "cfg_V8Ti8_O_cfg0": 16,
+    "TiV_2atom_B2_O1": 1,
+    "TiV_2atom_B2_O2": 1,
+    "TiV_2atom_B2_O3": 1,
+    "TiV_2atom_B2_T1": 1,
+    "TiNb_2atom_B2_O1": 1,
+    "TiNb_2atom_B2_O2": 1,
+    "TiNb_2atom_B2_O3": 1,
+    "TiNb_2atom_B2_T1": 1,
+    "NbV_2atom_B2_O1": 1,
+    "NbV_2atom_B2_O2": 1,
+    "NbV_2atom_B2_O3": 1,
+    "NbV_2atom_B2_T1": 1,
+    "TiV_4atom_B2_O1": 1,
+    "TiV_4atom_B2_O2": 1,
+    "TiV_4atom_B2_O3": 1,
+    "TiV_4atom_B2_O4": 1,
+    "TiV_4atom_B2_O5": 1,
+    "TiV_4atom_B2_T1": 1
   },
   "started_at": "2026-12-07T15:06:00.034630"
 }
